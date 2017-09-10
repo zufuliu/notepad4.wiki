@@ -1,4 +1,4 @@
-# Building Notepad2 and metapath
+# Build Notepad2 and metapath
 
 ## Visual Studio 2017
 Open `build/VS2017/Notepad2.sln`, select project, configuration and platform to build. The build output directory is `build/bin/${Configuration}/${Platform}`.
