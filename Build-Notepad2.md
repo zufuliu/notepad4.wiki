@@ -1,0 +1,41 @@
+# Building Notepad2 and metapath
+
+## Visual Studio 2017
+Open `build/VS2017/Notepad2.sln`, select project, configuration and platform to build. The build output directory is `build/bin/${Configuration}/${Platform}`.
+
+Please install "Windows XP support for C++" if you want to build Win32 program.
+
+## Visual Studio 2015
+Visual Studio 2015 solution file is placed in `build/VS2015/`, the build step is almost the same as Visual Studio 2017.
+
+## Visual C++ Command Line Build
+For Visual Studio 2017, `VS_PATH` environment variable must set to the install path, something like `C:\Program Files (x86)\Microsoft Visual Studio 2017`.
+
+| Batch File | Usage |
+|----------|-------|
+| build_x64.bat | build x64 release |
+| build_win32.bat | build Win32 release |
+| build.bat | build.bat [Action] [Platform] [Configuration] |
+| | Action: Help, Build (the default), Clean, Rebuild |
+| | Platform: all (the default), x86, x64 |
+| | Configuration: all, Release (the default), Debug |
+
+## GCC
+Suggest using latest MinGW-w64 GCC (currently 7.1.0, 7.2.0-1 in MYSY2) `x86_64-posix-seh` for x64 build and `i686-posix-dwarf` for Win32 build. They can be downloaded directly from SourceForge https://sourceforge.net/projects/mingw-w64/files/ or installed inside MSYS2 using [pacman](https://github.com/msys2/msys2/wiki/Using-packages):
+
+```shell
+pacman -Sy
+# x64 build
+pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-gdb
+
+# Win32 build
+pacman -S mingw-w64-i686-gcc mingw-w64-i686-gdb
+```
+
+## CodeLite and GCC
+Download and install CodeLite from https://www.codelite.org/. Add GCC to build settings (`Menu -> Settings -> Build Settings`).
+
+Open `build/CodeLite/Notepad2.workspace`, in Workspace panel, select project and configuration to build. The output directory is `build/bin/$(ConfigurationName)`.
+
+## Other Systems
+C99 and C++11 is required.
