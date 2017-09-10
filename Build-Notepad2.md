@@ -26,10 +26,10 @@ Suggest using latest MinGW-w64 GCC (currently 7.1.0, 7.2.0-1 in MYSY2) `x86_64-p
 ```shell
 pacman -Sy
 # x64 build
-pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-gdb
+pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-gdb mingw-w64-x86_64-make
 
 # Win32 build
-pacman -S mingw-w64-i686-gcc mingw-w64-i686-gdb
+pacman -S mingw-w64-i686-gcc mingw-w64-i686-gdb mingw-w64-x86_64-make
 ```
 
 ## CodeLite and GCC
