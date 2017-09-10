@@ -8,7 +8,7 @@ Please install "Windows XP support for C++" if you want to build Win32 program.
 ## Visual Studio 2015
 Visual Studio 2015 solution file is placed in `build/VS2015/`, the build step is almost the same as Visual Studio 2017.
 
-## Visual C++ Command Line Build
+## Visual C++ Command Line Build (MSBuild)
 For Visual Studio 2017, `VS_PATH` environment variable must set to the install path, something like `C:\Program Files (x86)\Microsoft Visual Studio 2017`.
 
 | Batch File | Usage |
