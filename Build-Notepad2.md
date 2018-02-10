@@ -21,7 +21,7 @@ For Visual Studio 2017, `VS_PATH` environment variable must set to the install p
 | | Configuration: all, Release (the default), Debug |
 
 ## GCC
-Suggest using latest MinGW-w64 GCC (currently 7.1.0, 7.2.0-1 in MYSY2) `x86_64-posix-seh` for x64 build and `i686-posix-dwarf` for Win32 build. They can be downloaded directly from SourceForge https://sourceforge.net/projects/mingw-w64/files/ or installed inside MSYS2 using [pacman](https://github.com/msys2/msys2/wiki/Using-packages):
+Suggest using latest MinGW-w64 GCC (currently 7.2.0, 7.3.0-1 in MSYS2) `x86_64-posix-seh` for x64 build and `i686-posix-dwarf` for Win32 build. They can be downloaded directly from SourceForge https://sourceforge.net/projects/mingw-w64/files/ or installed inside MSYS2 using [pacman](https://github.com/msys2/msys2/wiki/Using-packages):
 
 ```shell
 pacman -Sy
@@ -40,4 +40,4 @@ Open `build/CodeLite/Notepad2.workspace`, in Workspace panel, select project and
 Note: C and C++ language standard is not specified in `C Compiler Options` and `C++ Compiler Options`, if you GCC's default C standard is not gnu99 or later, default C++ standard is not gnu++11 or later, please add language standard (such as `-std=gnu11` for C and `-std=gnu++14` for C++) to compiler options in `Project Settings`.
 
 ## Other Systems
-Currently compiler support C99 and C++11 is required, however since [Scintilla](http://www.scintilla.org/) is going to use C++14 and C++17, an recent compiler maybe required in near future.
+Currently compiler support C99 and C++17 is required.
