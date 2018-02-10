@@ -40,4 +40,4 @@ Open `build/CodeLite/Notepad2.workspace`, in Workspace panel, select project and
 Note: C and C++ language standard is not specified in `C Compiler Options` and `C++ Compiler Options`, if you GCC's default C standard is not gnu99 or later, default C++ standard is not gnu++17 or later, please add language standard (such as `-std=gnu11` for C and `-std=gnu++17` for C++) to compiler options in `Project Settings`.
 
 ## Other Systems
-Currently compiler support C99 and C++17 is required.
+Currently compiler support for C99 and C++17 is required.
