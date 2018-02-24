@@ -24,7 +24,7 @@ For Visual Studio 2017, `VS_PATH` environment variable must set to the install p
 Suggest using latest MinGW-w64 GCC (currently 7.2.0, 7.3.0-1 in MSYS2) `x86_64-posix-seh` for x64 build and `i686-posix-dwarf` for Win32 build. They can be downloaded directly from SourceForge https://sourceforge.net/projects/mingw-w64/files/ or installed inside MSYS2 using [pacman](https://github.com/msys2/msys2/wiki/Using-packages):
 
 ```shell
-pacman -Sy
+pacman -Syuu
 # x64 build
 pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-gdb mingw-w64-x86_64-make
 
