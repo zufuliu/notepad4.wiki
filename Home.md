@@ -1,4 +1,4 @@
-Welcome to the Notepad2 wiki!
+Welcome to the Notepad2 Wiki!
 
 Contents:
 * [Build Notepad2 and metapath](https://github.com/zufuliu/notepad2/wiki/Build-Notepad2)
