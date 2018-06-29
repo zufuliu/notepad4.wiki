@@ -19,7 +19,7 @@ In C family languages, it only has effects in comment and string.
 7. Auto add &grave; after type <kbd>&grave;</bbd>.
 
 ## Auto Complete Words
-Auto show word list match current input, not every word bundled with current scheme is shown, assembler instructions and registers in C/C++ and D is ignored.
+Auto show word list that match current input, not every word bundled with current scheme (keywords, types, functions, etc.) is shown, assembler instructions and registers in C/C++ and D is ignored.
 
 If "Include Document Words" is checked, words in current document will be scanned to find match words.
 
