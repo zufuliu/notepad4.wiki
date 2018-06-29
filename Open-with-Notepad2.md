@@ -1,4 +1,4 @@
-# Add "Open with Notepad2" to Windows Explorer Context Menu
+# Add "Open with Notepad2" to Windows Explorer's Context Menu
 
 Please edit Notepad2.reg with Notepad2 or other Editor, change the path for Notepad2.exe in last line. please note that directories is spited by double backslash.
 ```
