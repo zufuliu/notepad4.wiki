@@ -1,0 +1,40 @@
+# Auto Completion in Notepad2
+
+## Auto Indent Text
+1. Auto insert space after type <kbd>,</kbd>. **This need improved to handle digit group sign.**
+2. Auto move cursor to next line and indent after type <kbd>Enter</kbd> on line ends with `{`, `[`, `(` and `:` or  line starts with keywords that start a code block, like `if` in many language.
+
+## Auto Close HTML/XML Tags
+Auto complete none void tag's end tag after type start tag's `>`. e.g. after type <kbd>&gt;</kbd> in body tag (`<body>`), the end tag `</body>` will be added after `>`.
+
+In C family languages, it only has effects in comment and string.
+
+## Auto Close Braces/Quotes
+1. Auto add `)` after type <kbd>(</kbd>.
+2. Auto add `}` after type <kbd>{</kbd>.
+3. Auto add `]` after type <kbd>[</kbd> in languages except Android Smali and Java bytecode (jasmin and javap), where `[` is used to indicate array type.
+4. Auto add `>` in C++, C#, Java after type <kbd>&lt;</kbd> when `<>` is used in geriatric type/template.
+5. Auto add `"` after type <kbd>"</kbd> when `"` isn't used as a character literal.
+6. Auto add `'` after type <kbd>'</kbd> where `'` isn't used as a character literal in languages except plain text, HTML, XML, VB and VBScript (line comment), Verilog (preprocessor), C++ (digit separator), List (operator). ***This need some improvement.***
+7. Auto add &grave; after type <kbd>&grave;</bbd>.
+
+## Auto Complete Words
+Auto show word list match current input, not every word bundled with current scheme is shown, assembler instructions and registers in C/C++ and D is ignored.
+
+If "Include Document Words" is checked, words in current document will be scanned to find match words.
+
+## Settings
+The menu "Settings" -> "Auto Complete" has some settings to configure auto completion behavior. May be it's better to add a dialog to configure each function/item like Notepad++'s *Auto-Completion* settings.
+
+Other settings not available in the menu (all in "Settings2" section of Notepad2.ini):
+1. `AutoCDefaultShowItemCount`, displayed/visible item count in auto completion list box, default is 15.
+2. `AutoCMinWordLength`, minimum word length to trigger auto completion, default is 1.
+3. `AutoCMinNumberLength`, minimum length for a number literal (word starts with `0`-`9`) to trigger auto completion, default is 3.
+
+## TODO
+1. Handle auto indent when comma is used as digit group sign.
+2. Improve auto completion for single quote.
+3. Add a flag to enable case insensitive auto completion, currently only number literal is case insensitive compared.
+4. Use contains method to match input other than starts with method, the is future is found in many modern IDE.
+5. Support external API files like SciTE and many other editor.
+6. Use approximate string match method, the is future is found in many modern powerful IDE.
