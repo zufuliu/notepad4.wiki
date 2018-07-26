@@ -1,9 +1,9 @@
 # Build Notepad2 and metapath
 
 ## Visual Studio 2017
-Open `build/VS2017/Notepad2.sln`, select project, configuration and platform to build. The build output directory is `build/bin/${Configuration}/${Platform}`.
+Open `build/VS2017/Notepad2.sln`, select appreciate project, configuration and platform to build. The build output directory is `build/bin/${Configuration}/${Platform}`.
 
-Please install "Windows XP support for C++" if you want to build Win32 program.
+Please install "Windows XP support for C++" or change *Platform Toolset* in *Project Property Pages* to other none XP one if you want to build Win32 program.
 
 ## Visual Studio 2015
 Visual Studio 2015 solution file is placed in `build/VS2015/`, the build step is almost the same as Visual Studio 2017.
@@ -38,9 +38,9 @@ pacman -S mingw-w64-i686-gcc mingw-w64-i686-gdb mingw-w64-x86_64-make
 ## CodeLite and GCC
 Download and install CodeLite from https://www.codelite.org/. Add GCC to build settings (`Menu -> Settings -> Build Settings`).
 
-Open `build/CodeLite/Notepad2.workspace`, in Workspace panel, select project and configuration to build. The output directory is `build/bin/$(ConfigurationName)`.
+Open `build/CodeLite/Notepad2.workspace`, in Workspace panel, select appreciate project and configuration to build. The output directory is `build/bin/$(ConfigurationName)`.
 
 Note: C and C++ language standard is not specified in `C Compiler Options` and `C++ Compiler Options`, if you GCC's default C standard is not gnu99 or later, default C++ standard is not gnu++17 or later, please add language standard (such as `-std=gnu11` for C and `-std=gnu++17` for C++) to compiler options in `Project Settings`.
 
 ## Other Systems
-Currently compiler supporting for C99 and C++17 is required.
+Currently compiler supporting for C99 and C++17 (which imply C11) is required.
