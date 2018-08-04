@@ -7,6 +7,7 @@ Please install "Windows XP support for C++" or change *Platform Toolset* in *Pro
 
 ## Visual Studio 2015
 Visual Studio 2015 solution file is placed in `build/VS2015/`, the build step is almost the same as Visual Studio 2017.
+*Visual Studio 2015 can't build latest code (lacking `string_view` and others), the project and solution files is is no longer maintained.*
 
 ## Visual C++ Command Line Build (MSBuild)
 For Visual Studio 2017, `VS_PATH` environment variable must set to the install path, something like `C:\Program Files (x86)\Microsoft Visual Studio 2017`.
