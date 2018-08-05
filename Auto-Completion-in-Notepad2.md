@@ -15,7 +15,7 @@ In C family languages, it only has effects in comment and string.
 3. Auto add `]` after type <kbd>[</kbd> in languages except Android Smali and Java bytecode (jasmin and javap), where `[` is used to indicate array type.
 4. Auto add `>` in C++, C#, Java after type <kbd>&lt;</kbd> when `<>` is used in geriatric type/template.
 5. Auto add `"` after type <kbd>"</kbd> when `"` isn't used as a character literal.
-6. Auto add `'` after type <kbd>'</kbd> where `'` isn't used as a character literal in languages except plain text, HTML, XML, VB and VBScript (line comment), Verilog (preprocessor), C++ (digit separator), Lisp (operator). ***This need some improvement.***
+6. Auto add `'` after type <kbd>'</kbd> where `'` isn't used as a character literal in languages except plain text, HTML, XML, VB and VBScript (line comment), Verilog (preprocessor), C++ (digit separator), Lisp (operator). ***This need some improvements.***
 7. Auto add &grave; after type <kbd>&grave;</bbd>.
 
 ## Auto Complete Words
@@ -35,6 +35,6 @@ Other settings not available in the menu (all in "Settings2" section of Notepad2
 1. Handle auto indent when comma is used as digit group sign.
 2. Improve auto completion for single quote.
 3. Add a flag to enable case insensitive auto completion, currently only number literal is case insensitive compared.
-4. Use contains method to match input other than starts with method, the is future is found in many modern IDE.
-5. Support external API files like SciTE and many other editor.
-6. Use approximate string match method, the is future is found in many modern powerful IDE.
+4. Use contains method to match input other than starts with method, this future is found in many modern IDEs.
+5. Support external API files like SciTE and many other editors.
+6. Use approximate string match method, the is future is found in many modern powerful IDEs.
