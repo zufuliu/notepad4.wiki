@@ -33,7 +33,7 @@ If word `foo` is followed by left parenthesis and `foo` is not a type, and not i
 4. Only list LaTex and Texinfo commands after <kbd>\\</kbd>.
 5. Only list Java and PHP document comment tags after <kbd>@</kbd>.
 6. Only list Doxygen document tags after <kbd>@</kbd> or <kbd>\\</kbd>.
-7. Only list C# document comment tags after <kbd>@</kbd>.
+7. Only list C# document comment tags after <kbd>&lt;</kbd>.
 8. Only list variables in Makefile, Perl, PHP and Ruby after <kbd>$</kbd>.
 
 ## Settings
