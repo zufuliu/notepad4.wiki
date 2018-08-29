@@ -45,4 +45,19 @@ Open `build/CodeLite/Notepad2.workspace`, in Workspace panel, select appreciate 
 Note: C and C++ language standard is not specified in `C Compiler Options` and `C++ Compiler Options`, if you GCC's default C standard is not gnu99 or later, default C++ standard is not gnu++17 or later, please add language standard (such as `-std=gnu11` for C and `-std=gnu++17` for C++) to compiler options in `Project Settings`.
 
 ## Other Systems
-Currently compiler supporting for C99 and C++17 (which imply C11) is required.
+Currently compiler supporting for C99 and C++17 (which implied C11) is required.
+
+## Build 32-bit Notepad2 and metapath for old CPU without SSE2
+[SSE2](https://en.wikipedia.org/wiki/SSE2) is introduced since Pentium 4 in 2000, [SSE](https://en.wikipedia.org/wiki/SSE) is introduced since Pentium III in 1999. If you need to use Notepad2 and matapath on system with old CPU not support them, you need to build Notepad2 and matapath manually.
+
+### Visual Studio Solution
+Open project *Property Pages* for *Release* configuration for *Win32* platform, click "C/C++", then "Code Generation", Change "Enable Enhanced Instruction Set" to "Not Set" or "Streaming SIMD Extensions (/arch:SSE)".
+
+Or you can open *Notepad2.vcxproj* and *metapath.vcxproj* using some text editor, remove the line `<EnableEnhancedInstructionSet>StreamingSIMDExtensions2</EnableEnhancedInstructionSet>` directly from the project file.
+
+### CodeLite Workspace
+Open the *Project Settings* dialog for Notepad2 and metapath, Select "Release_Win32", click "Compiler", In "C++ Compiler Options" and "C Compiler Options" fields, remove `-msse2;-mfpmath=sse;`.
+
+Or you can open *Notepad2.workspace* and *metapath.project* using some text editor, remove `-msse2;-mfpmath=sse;` directly from the project file.
+
+
