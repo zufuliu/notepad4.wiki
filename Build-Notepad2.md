@@ -47,7 +47,7 @@ Note: C and C++ language standard is not specified in `C Compiler Options` and `
 ## Other Systems
 Currently compiler supporting for C99 and C++17 (which implied C11) is required.
 
-## Build 32-bit Notepad2 and metapath for old CPU without SSE2
+## Old CPU without SSE2 and Windows 2000
 [SSE2](https://en.wikipedia.org/wiki/SSE2) is introduced since Pentium 4 in 2000, [SSE](https://en.wikipedia.org/wiki/SSE) is introduced since Pentium III in 1999. If you need to use Notepad2 and matapath on system with old CPU not support them, you need to build Notepad2 and matapath manually.
 
 ### Visual Studio Solution
@@ -60,4 +60,9 @@ Open the *Project Settings* dialog for Notepad2 and metapath, Select "Release_Wi
 
 Or you can open *Notepad2.workspace* and *metapath.project* using some text editor, remove `-msse2;-mfpmath=sse;` directly from the project file.
 
+### Windows 2000
+Code before [Cleanup LoadLibrary() and GetModuleHandle() for Windows 2000](https://github.com/zufuliu/notepad2/commit/69fe4435b0bc42910e63fa15d83e6fec4e6cb060) support build for Window 2000 (may require some tweaks).
+Tweak current code for Windows 2000 need more work and test, though used Windows XP and above only function is very small.
+
+Please note that [GdiAlphaBlend()](https://docs.microsoft.com/en-us/windows/desktop/api/wingdi/nf-wingdi-gdialphablend) is used other than [AlphaBlend()](https://docs.microsoft.com/en-us/windows/desktop/api/wingdi/nf-wingdi-alphablend), some old compiler (like MinGW, see https://sourceforge.net/p/scintilla/bugs/1923/) doen't has this function in SDK headers.
 
