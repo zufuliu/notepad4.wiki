@@ -37,7 +37,7 @@ If word `foo` is followed by left parenthesis and `foo` is not a type, and not i
 8. Only list variables in Makefile, Perl, PHP and Ruby after <kbd>$</kbd>.
 
 ## Settings
-The menu "Settings" -> "Auto Complete" has some settings to configure auto completion behavior. May be it's better to add a dialog to configure each function/item like Notepad++'s *Auto-Completion* settings.
+The menu "Settings" -> "Auto Completion" has some settings to configure auto completion behavior. May be it's better to add a dialog to configure each function/item like Notepad++'s *Auto-Completion* settings.
 
 Other settings not available in the menu (all in "Settings2" section of Notepad2.ini):
 1. `AutoCDefaultShowItemCount`, displayed/visible item count in auto completion list box, default is 15.
