@@ -1,5 +1,5 @@
 ## Table of Contents
-1. [C++](#c)
+1. [C/C++](#c)
 2. [C#](#c-1)
 3. [Java](#java)
 4. [PHP](#php)
@@ -7,7 +7,7 @@
 6. [Ruby](#ruby)
 7. [HTML](#html)
 
-## C++
+## C/C++
 [[https://github.com/zufuliu/notepad2/blob/master/doc/screenshots/CPP1.png|alt=C++]]
 [[https://github.com/zufuliu/notepad2/blob/master/doc/screenshots/CPP2.png|alt=C++]]
 
