@@ -1,6 +1,6 @@
 ## Table of Contents
 1. [C/C++](#cc)
-    1. [Objective C/C++](#objective)
+    1. [Objective C/C++](#objective-cc)
 2. [C#](#c)
 3. [Java](#java)
 4. [PHP](#php)
@@ -8,7 +8,7 @@
 6. [Ruby](#ruby)
 7. [HTML](#html)
 8. [XML](#xml)
-9. [Android Smali](#android)
+9. [Android Smali](#android-smali)
 10. [Assembler](#assembler)
 11. [Batch](#batch)
 12. [CMake](#cmake)
@@ -16,9 +16,9 @@
 14. [GraphViz](#graphviz)
 15. [Julia](#julia)
 16. [Makefile](#makefile)
-17. [MATLAB/Octave](#matlab)
+17. [MATLAB/Octave](#matlaboctave)
 18. [Perl](#perl)
-19. [Shell Script](#shell)
+19. [Shell Script](#shell-script)
 20. [TCL](#tcl)
 
 ## C/C++
