@@ -1,6 +1,6 @@
 ## Table of Contents
-1. [C/C++](#c)
-2. [C#](#c-1)
+1. [C/C++](#cc)
+2. [C#](#c)
 3. [Java](#java)
 4. [PHP](#php)
 5. [Python](#python)
