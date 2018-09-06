@@ -1,11 +1,11 @@
 ## Table of Contents
-1. [C++](#C++)
-2. [C#](#C#)
-3. [Java](#Java)
-4. [PHP](#PHP)
-5. [Python](#Python)
-6. [Ruby](#Ruby)
-7. [HTML](#HTML)
+1. [C++](#c)
+2. [C#](#c-1)
+3. [Java](#java)
+4. [PHP](#php)
+5. [Python](#python)
+6. [Ruby](#ruby)
+7. [HTML](#html)
 
 ## C++
 [[https://github.com/zufuliu/notepad2/blob/master/doc/screenshots/CPP1.png|alt=C++]]
