@@ -5,12 +5,12 @@
 2. Auto move cursor to next line and indent after type <kbd>Enter</kbd> on line ends with `{`, `[`, `(` and `:` or  line starts with keywords that start a code block, like `if` in many language.
 3. Auto continue next line for document comment block starts with `/**` or `/*!`.
 
-## Auto Close HTML/XML Tags
+## Auto Close HTML and XML Tags
 Auto complete none void tag's end tag after type start tag's `>`. e.g. after type <kbd>&gt;</kbd> in body tag (`<body>`), the end tag `</body>` will be added after `>`.
 
 In C family languages, it only has effects in comment and string.
 
-## Auto Close Braces/Quotes
+## Auto Close Braces and Quotes
 1. Auto add `)` after type <kbd>(</kbd>.
 2. Auto add `}` after type <kbd>{</kbd>.
 3. Auto add `]` after type <kbd>[</kbd> in languages except Android Smali and Java bytecode (jasmin and javap), where `[` is used to indicate array type.
