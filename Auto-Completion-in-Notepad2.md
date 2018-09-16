@@ -39,7 +39,7 @@ If word `foo` is followed by left parenthesis and `foo` is not a type, and not i
 ## Settings
 The menu "Settings" -> "Auto Completion" has some settings to configure auto completion behavior. May be it's better to add a dialog to configure each function/item like Notepad++'s *Auto-Completion* settings.
 
-Other settings not available in the menu (all in "Settings2" section of Notepad2.ini):
+Other settings not available in the menu (all in "Settings" section of Notepad2.ini):
 1. `AutoCDefaultShowItemCount`, displayed/visible item count in auto completion list box, default is 15.
 2. `AutoCMinWordLength`, minimum word length to trigger auto completion, default is 1.
 3. `AutoCMinNumberLength`, minimum length for a number literal (word starts with `0`-`9`) to trigger auto completion, default is 3.
