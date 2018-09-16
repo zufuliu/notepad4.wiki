@@ -26,6 +26,9 @@ If "Include Document Words" is checked, words in current document will be scanne
 
 If word `foo` is followed by left parenthesis and `foo` is not a type, and not inside preprocessor line, then `foo()` will be listed in the auto-completion list instead of `foo`.
 
+## Auto Complete Words Only in English IME Mode
+Modern IME in native mode (Chinese, Japanese, Korean, etc.) can let user select English words, when this option is enabled, the selected word will trigger auto-completion.
+
 ## Context-Based Auto Completion
 1. Only list preprocessor directives after the starting character, that is <kbd>#</kbd> in most languages.
 2. Only list Objective C/C++ keywords, Java annotations, Python decorators, Cobra directives after <kbd>@</kbd>.
