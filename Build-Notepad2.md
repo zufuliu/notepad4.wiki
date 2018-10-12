@@ -25,6 +25,9 @@ For Visual Studio 2017, `VS_PATH` environment variable must set to the install p
 ## Visual Studio and LLVM clang-cl
 Install LLVM from http://llvm.org/builds/, for Visual Studio 2017, install *LLVM for Visual Studio 2017* from https://github.com/zufuliu/llvm-utils. Then select `LLVMDebug` or `LLVMRelease` build configuration to build.
 
+If you already installed "LLVM Compiler Toolchain" from [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=LLVMExtensions.llvm-toolchain), you can change "Platform Toolset" from "LLVM v141" or "LLVM v141_xp" to "LLVM" to use this extension.
+
+
 ## GCC
 Suggest using latest MinGW-w64 GCC (currently 8.1.0, 8.2.0-1 in MSYS2) `x86_64-posix-seh` for x64 build and `i686-posix-dwarf` for Win32 build. They can be downloaded directly from SourceForge https://sourceforge.net/projects/mingw-w64/files/ or installed inside MSYS2 using [pacman](https://github.com/msys2/msys2/wiki/Using-packages):
 
