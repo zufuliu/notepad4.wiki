@@ -1,3 +1,8 @@
+All screenshots is made by Notepad2 [built from master code](https://github.com/zufuliu/notepad2/wiki/Build-Notepad2), has three differences compared to screenshots with [latest release](https://github.com/zufuliu/notepad2/releases):
+* The "Toggle Folds" toolbar button is changed to a drop-down button, with menu items from *View* -> *Toggle Folds*.
+* Zoom level is displayed at right bottom corner (will become clickable, see [issue #69](https://github.com/zufuliu/notepad2/issues/69)).
+* Folder marker is changed to filled, folder line is changed to use light blue color (will become configurable).
+
 ## Table of Contents
 1. [C/C++](#cc)
     1. [Objective C/C++](#objective-cc)
