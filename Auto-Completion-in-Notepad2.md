@@ -14,7 +14,7 @@ In C family languages, it only has effects in comment and string.
 1. Auto add `)` after typing <kbd>(</kbd>.
 2. Auto add `}` after typing <kbd>{</kbd>.
 3. Auto add `]` after typing <kbd>[</kbd> in languages except Android Smali and Java bytecode (jasmin and javap), where `[` is used to indicate array type.
-4. Auto add `>` in C++, C#, Java after entering <kbd>&lt;</kbd> when `<>` is used in geriatric type/template.
+4. Auto add `>` in C++, C#, Java after entering <kbd>&lt;</kbd> when `<>` is used in generic type/template.
 5. Auto add `"` after typing <kbd>"</kbd> when `"` isn't used as a character literal.
 6. Auto add `'` after typing <kbd>'</kbd> where `'` isn't used as a character literal in languages except plain text, HTML, XML, VB and VBScript (line comment), Verilog (preprocessor), C++ (digit separator), Lisp (operator). ***This need some improvements.***
 7. Auto add &grave; after typing <kbd>&grave;</kbd>.
