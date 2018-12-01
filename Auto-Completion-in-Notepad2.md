@@ -17,7 +17,7 @@ In C family languages, it only has effects in comment and string.
 4. Auto add `>` in C++, C#, Java after type <kbd>&lt;</kbd> when `<>` is used in geriatric type/template.
 5. Auto add `"` after type <kbd>"</kbd> when `"` isn't used as a character literal.
 6. Auto add `'` after type <kbd>'</kbd> where `'` isn't used as a character literal in languages except plain text, HTML, XML, VB and VBScript (line comment), Verilog (preprocessor), C++ (digit separator), Lisp (operator). ***This need some improvements.***
-7. Auto add &grave; after type <kbd>&grave;</bbd>.
+7. Auto add &grave; after type <kbd>&grave;</kbd>.
 
 ## Auto Complete Words and Functions
 Auto show word list that match current input, not every word bundled with current scheme (keywords, types, functions, etc.) is shown, assembler instructions and registers in C/C++ and D is ignored.
@@ -43,9 +43,9 @@ Modern IME in native mode (Chinese, Japanese, Korean, etc.) may let user select 
 The menu "Settings" -> "Auto Completion" has some settings to configure auto completion behavior. May be it's better to add a dialog to configure each function/item like Notepad++'s *Auto-Completion* settings.
 
 Other settings not available in the menu (all in "Settings" section of Notepad2.ini):
-1. `AutoCDefaultShowItemCount`, displayed/visible item count in auto completion list box, default is 15.
+1. `AutoCDefaultShowItemCount`, displayed/visible item count in auto completion list box, default is 16.
 2. `AutoCMinWordLength`, minimum word length to trigger auto completion, default is 1.
-3. `AutoCMinNumberLength`, minimum length for a number literal (word starts with `0`-`9`) to trigger auto completion, default is 3.
+3. `AutoCMinNumberLength`, minimum length (without prefix) for a number literal (word starts with `0`-`9`) to trigger auto completion, default is 3.
 
 ## TODO
 1. Handle auto indent when comma is used as digit group sign.
