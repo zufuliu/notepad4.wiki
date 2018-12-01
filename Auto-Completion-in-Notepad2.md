@@ -1,7 +1,12 @@
 # Auto Completion in Notepad2
 
+## Settings
+Open menu "Settings" -> "Auto Completion Settings".
+
+[[https://github.com/zufuliu/notepad2/blob/master/doc/screenshots/AutoCompletion.png|alt="Auto Completion Settings"]]
+
 ## Auto Indent Text
-1. Auto move caret to next line with same indentation after pressing <kbd>Enter</kbd>. If current line ends with `{`, `[`, `(` or `:` or it starts with keywords that start a code block (like `if` in many language), caret in next line is indented one more level than current line, keywords that used to end the code block may added in third line in later case.
+1. Auto move caret to next line with same indentation after pressing <kbd>Enter</kbd>. If current line ends with `{`, `[`, `(` or `:` or it starts with keywords that start a code block (like `if` in many script language), caret in next line is indented one more level than current line, keywords that used to end the code block may added in third line in later case.
 2. Auto continue next line for document comment block starts with `/**` or `/*!`.
 
 ## Auto Close HTML and XML Tags
@@ -13,7 +18,7 @@ In C family languages, it only has effects in comment and string.
 1. Auto add `)` after typing <kbd>(</kbd>.
 2. Auto add `}` after typing <kbd>{</kbd>.
 3. Auto add `]` after typing <kbd>[</kbd> in languages except Android Smali and Java bytecode (Jasmin and javap), where `[` is used to indicate array type.
-4. Auto add `>` in C++, C#, Java after entering <kbd>&lt;</kbd> when `<>` is used in generics / template.
+4. Auto add `>` in C++, C#, Java after typing <kbd>&lt;</kbd> when `<>` is used in generics / template.
 5. Auto add `"` after typing <kbd>"</kbd> when `"` is used to quote string / bytes.
 6. Auto add `'` after typing <kbd>'</kbd> when `'` is used to quote string / bytes. ***This need some improvements.***
 7. Auto add &grave; after typing <kbd>&grave;</kbd>.
@@ -22,7 +27,7 @@ In C family languages, it only has effects in comment and string.
 ## Auto Complete Words and Functions
 Auto show word list that match current input, not every word bundled with current scheme (keywords, types, functions, etc.) is shown, assembler instructions and registers in C/C++ and D is ignored.
 
-If "Include Document Words" is checked, words in current document will be scanned to find matching words.
+If "Scan words in current document" is checked, words in current document will be scanned to find matching words.
 
 If word `foo` is followed by left parenthesis and `foo` is not a type, and not inside preprocessor line, then `foo()` will be listed in the auto-completion list instead of `foo`.
 
@@ -39,14 +44,9 @@ Modern IME in native mode (Chinese, Japanese, Korean, etc.) may let user select 
 7. Only list C# document comment tags after <kbd>&lt;</kbd>.
 8. Only list variables in Makefile, Perl, PHP and Ruby after <kbd>$</kbd>.
 
-## Settings
-Open menu "Settings" -> "Auto Completion Settings".
-
-[[https://github.com/zufuliu/notepad2/blob/master/doc/screenshots/AutoCompletion.png|alt="Auto Completion Settings"]]
-
 ## TODO
 1. Handle auto insertion when comma is used as digit group sign.
-2. Improve auto completion for single quote.
+2. Improve auto insertion for single quote.
 3. Add a flag to enable case insensitive auto completion, currently only number literal is case insensitive compared.
 4. Use contains method to match input other than starts with method, this feature is found in many modern IDEs.
 5. Support external API files like SciTE and many other editors.
