@@ -1,28 +1,28 @@
 # Auto Completion in Notepad2
 
 ## Auto Indent Text
-1. Auto insert space after type <kbd>,</kbd>. **This need improved to handle digit group sign.**
-2. Auto move cursor to next line and indent after type <kbd>Enter</kbd> on line ends with `{`, `[`, `(` and `:` or  line starts with keywords that start a code block, like `if` in many language.
+1. Auto insert space after entering <kbd>,</kbd>. **This need improved to handle digit group sign.**
+2. Auto move cursor to next line and indent after entering <kbd>Enter</kbd> on line ends with `{`, `[`, `(` and `:` or  line starts with keywords that start a code block, like `if` in many language.
 3. Auto continue next line for document comment block starts with `/**` or `/*!`.
 
 ## Auto Close HTML and XML Tags
-Auto complete none void tag's end tag after type start tag's `>`. e.g. after type <kbd>&gt;</kbd> in body tag (`<body>`), the end tag `</body>` will be added after `>`.
+Auto complete none void tag's end tag after entering start tag's `>`. e.g. after type <kbd>&gt;</kbd> in body tag (`<body>`), the end tag `</body>` will be added after `>`.
 
 In C family languages, it only has effects in comment and string.
 
 ## Auto Close Braces and Quotes
-1. Auto add `)` after type <kbd>(</kbd>.
-2. Auto add `}` after type <kbd>{</kbd>.
-3. Auto add `]` after type <kbd>[</kbd> in languages except Android Smali and Java bytecode (jasmin and javap), where `[` is used to indicate array type.
-4. Auto add `>` in C++, C#, Java after type <kbd>&lt;</kbd> when `<>` is used in geriatric type/template.
-5. Auto add `"` after type <kbd>"</kbd> when `"` isn't used as a character literal.
-6. Auto add `'` after type <kbd>'</kbd> where `'` isn't used as a character literal in languages except plain text, HTML, XML, VB and VBScript (line comment), Verilog (preprocessor), C++ (digit separator), Lisp (operator). ***This need some improvements.***
-7. Auto add &grave; after type <kbd>&grave;</kbd>.
+1. Auto add `)` after entering <kbd>(</kbd>.
+2. Auto add `}` after entering <kbd>{</kbd>.
+3. Auto add `]` after entering <kbd>[</kbd> in languages except Android Smali and Java bytecode (jasmin and javap), where `[` is used to indicate array type.
+4. Auto add `>` in C++, C#, Java after entering <kbd>&lt;</kbd> when `<>` is used in geriatric type/template.
+5. Auto add `"` after entering <kbd>"</kbd> when `"` isn't used as a character literal.
+6. Auto add `'` after entering <kbd>'</kbd> where `'` isn't used as a character literal in languages except plain text, HTML, XML, VB and VBScript (line comment), Verilog (preprocessor), C++ (digit separator), Lisp (operator). ***This need some improvements.***
+7. Auto add &grave; after entering <kbd>&grave;</kbd>.
 
 ## Auto Complete Words and Functions
 Auto show word list that match current input, not every word bundled with current scheme (keywords, types, functions, etc.) is shown, assembler instructions and registers in C/C++ and D is ignored.
 
-If "Include Document Words" is checked, words in current document will be scanned to find match words.
+If "Include Document Words" is checked, words in current document will be scanned to find matching words.
 
 If word `foo` is followed by left parenthesis and `foo` is not a type, and not inside preprocessor line, then `foo()` will be listed in the auto-completion list instead of `foo`.
 
