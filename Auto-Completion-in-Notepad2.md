@@ -6,7 +6,7 @@ Open menu "Settings" -> "Auto Completion Settings".
 [[https://github.com/zufuliu/notepad2/blob/master/doc/screenshots/AutoCompletion.png|alt="Auto Completion Settings"]]
 
 ## Auto Indent Text
-1. Auto move caret to next line with same indentation after pressing <kbd>Enter</kbd>. If current line ends with `{`, `[`, `(` or `:` or it starts with keywords that start a code block (like `if` in many script language), caret in next line is indented one more level than current line, keywords that used to end the code block may added in third line in later case.
+1. Auto move caret to next line with same indentation after pressing <kbd>Enter</kbd>. If current line ends with `{`, `[`, `(` or `:` or it starts with keywords that start a code block (such as `if` and `function` in many language), caret in next line is indented one level more than current line, keywords that used to end the code block may added in third line in later case.
 2. Auto continue next line for document comment block starts with `/**` or `/*!`.
 
 ## Auto Close HTML and XML Tags
@@ -26,6 +26,8 @@ In C family languages, it only has effects in comment and string.
 
 ## Auto Complete Words and Functions
 Auto show word list that match current input, not every word bundled with current scheme (keywords, types, functions, etc.) is shown, assembler instructions and registers in C/C++ and D is ignored.
+
+If "Minimum length for number" is zero, then number is ignored.
 
 If "Scan words in current document" is checked, words in current document will be scanned to find matching words.
 
