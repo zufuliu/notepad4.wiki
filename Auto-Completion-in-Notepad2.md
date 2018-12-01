@@ -1,23 +1,23 @@
 # Auto Completion in Notepad2
 
 ## Auto Indent Text
-1. Auto insert space after typing <kbd>,</kbd>. **This need improved to handle digit group sign.**
-2. Auto move cursor to next line and indent after pressing <kbd>Enter</kbd> on line ends with `{`, `[`, `(` and `:` or  line starts with keywords that start a code block, like `if` in many language.
-3. Auto continue next line for document comment block starts with `/**` or `/*!`.
+1. Auto move caret to next line with same indentation after pressing <kbd>Enter</kbd>. If current line ends with `{`, `[`, `(` or `:` or it starts with keywords that start a code block (like `if` in many language), caret in next line is indented one more level than current line, keywords that used to end the code block may added in third line in later case.
+2. Auto continue next line for document comment block starts with `/**` or `/*!`.
 
 ## Auto Close HTML and XML Tags
 Auto complete none void tag's end tag after typing start tag's `>`. e.g. after type <kbd>&gt;</kbd> in body tag (`<body>`), the end tag `</body>` will be added after `>`.
 
 In C family languages, it only has effects in comment and string.
 
-## Auto Close Braces and Quotes
+## Auto Insert Text
 1. Auto add `)` after typing <kbd>(</kbd>.
 2. Auto add `}` after typing <kbd>{</kbd>.
-3. Auto add `]` after typing <kbd>[</kbd> in languages except Android Smali and Java bytecode (jasmin and javap), where `[` is used to indicate array type.
-4. Auto add `>` in C++, C#, Java after entering <kbd>&lt;</kbd> when `<>` is used in generic type/template.
-5. Auto add `"` after typing <kbd>"</kbd> when `"` isn't used as a character literal.
-6. Auto add `'` after typing <kbd>'</kbd> where `'` isn't used as a character literal in languages except plain text, HTML, XML, VB and VBScript (line comment), Verilog (preprocessor), C++ (digit separator), Lisp (operator). ***This need some improvements.***
+3. Auto add `]` after typing <kbd>[</kbd> in languages except Android Smali and Java bytecode (Jasmin and javap), where `[` is used to indicate array type.
+4. Auto add `>` in C++, C#, Java after entering <kbd>&lt;</kbd> when `<>` is used in generics / template.
+5. Auto add `"` after typing <kbd>"</kbd> when `"` is used to quote string / bytes.
+6. Auto add `'` after typing <kbd>'</kbd> when `'` is used to quote string / bytes. ***This need some improvements.***
 7. Auto add &grave; after typing <kbd>&grave;</kbd>.
+8. Auto insert space after typing <kbd>,</kbd>. **This need improved to handle digit group sign.**
 
 ## Auto Complete Words and Functions
 Auto show word list that match current input, not every word bundled with current scheme (keywords, types, functions, etc.) is shown, assembler instructions and registers in C/C++ and D is ignored.
@@ -26,7 +26,7 @@ If "Include Document Words" is checked, words in current document will be scanne
 
 If word `foo` is followed by left parenthesis and `foo` is not a type, and not inside preprocessor line, then `foo()` will be listed in the auto-completion list instead of `foo`.
 
-## Auto Complete Words Only in English IME Mode
+## Auto Complete Words in English IME Mode Only
 Modern IME in native mode (Chinese, Japanese, Korean, etc.) may let user select English words, when this option is enabled, the selected word will NOT trigger auto-completion.
 
 ## Context-Based Auto Completion
@@ -40,12 +40,9 @@ Modern IME in native mode (Chinese, Japanese, Korean, etc.) may let user select 
 8. Only list variables in Makefile, Perl, PHP and Ruby after <kbd>$</kbd>.
 
 ## Settings
-The menu "Settings" -> "Auto Completion" has some settings to configure auto completion behavior. May be it's better to add a dialog to configure each function/item like Notepad++'s *Auto-Completion* settings.
+Open menu "Settings" -> "Auto Completion Settings".
 
-Other settings not available in the menu (all in "Settings" section of Notepad2.ini):
-1. `AutoCDefaultShowItemCount`, displayed/visible item count in auto completion list box, default is 16.
-2. `AutoCMinWordLength`, minimum word length to trigger auto completion, default is 1.
-3. `AutoCMinNumberLength`, minimum length (without prefix) for a number literal (word starts with `0`-`9`) to trigger auto completion, default is 3.
+[[https://github.com/zufuliu/notepad2/blob/master/doc/screenshots/AutoCompletion.png|alt="Auto Completion Settings"]]
 
 ## TODO
 1. Handle auto insertion when comma is used as digit group sign.
