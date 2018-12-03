@@ -22,7 +22,7 @@ In C family languages, it only has effects in comment and string.
 5. Auto add `"` after typing <kbd>"</kbd> when `"` is used to quote string / bytes.
 6. Auto add `'` after typing <kbd>'</kbd> when `'` is used to quote string / bytes. ***This need some improvements.***
 7. Auto add &grave; after typing <kbd>&grave;</kbd>.
-8. Auto insert space after typing <kbd>,</kbd>. **This need improved to handle digit group sign.**
+8. Auto insert space after typing <kbd>,</kbd> when appropriate. **This need improved to handle digit group sign.**
 
 ## Auto Complete Words and Functions
 Auto show word list that match current input, not every word bundled with current scheme (keywords, types, functions, etc.) is shown, assembler instructions and registers in C/C++ and D is ignored.
