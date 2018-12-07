@@ -68,8 +68,11 @@ Open the *Project Settings* dialog for Notepad2 and metapath, Select "Release_Wi
 Or you can open *Notepad2.workspace* and *metapath.project* using some text editor, remove `-msse2;-mfpmath=sse;` directly from the project file.
 
 ### Windows 2000
-Code before [Cleanup LoadLibrary() and GetModuleHandle() for Windows 2000](https://github.com/zufuliu/notepad2/commit/69fe4435b0bc42910e63fa15d83e6fec4e6cb060) support build for Window 2000 (may require some tweaks).
+Code before [Cleanup LoadLibrary() and GetModuleHandle() for Windows 2000](https://github.com/zufuliu/notepad2/commit/69fe4435b0bc42910e63fa15d83e6fec4e6cb060) support build for Window 2000 (may require some tweaks). Legacy code for Windows 2000 is completely removed by commit [626becd](https://github.com/zufuliu/notepad2/commit/626becdbc1362709fa3e539954ef1a630f485289).
+
 Tweak current code for Windows 2000 need more work and test, though used Windows XP and above only function is very small.
 
-Please note that [GdiAlphaBlend()](https://docs.microsoft.com/en-us/windows/desktop/api/wingdi/nf-wingdi-gdialphablend) is used other than [AlphaBlend()](https://docs.microsoft.com/en-us/windows/desktop/api/wingdi/nf-wingdi-alphablend), some old compiler (like MinGW, see https://sourceforge.net/p/scintilla/bugs/1923/) doen't has this function in SDK headers.
+Other broken changes for Windows 2000:
+* *uxtheme.dll* (not available on Windows 2000) is directly linked instead of dynamic loaded at runtime since commit [c951b0b](https://github.com/zufuliu/notepad2/commit/c951b0b7fffc8c6137955dced69c754880e1517c).
+* [GdiAlphaBlend()](https://docs.microsoft.com/en-us/windows/desktop/api/wingdi/nf-wingdi-gdialphablend) is used other than [AlphaBlend()](https://docs.microsoft.com/en-us/windows/desktop/api/wingdi/nf-wingdi-alphablend), some old compiler (such as MinGW, see https://sourceforge.net/p/scintilla/bugs/1923/) doen't has this function in SDK headers.
 
