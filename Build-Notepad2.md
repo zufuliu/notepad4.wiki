@@ -29,7 +29,7 @@ If you already installed "LLVM Compiler Toolchain" from [Visual Studio Marketpla
 
 
 ## GCC
-Suggest using latest MinGW-w64 GCC (currently 8.1.0, 8.2.0-1 in MSYS2) `x86_64-posix-seh` for x64 build and `i686-posix-dwarf` for Win32 build. They can be downloaded directly from SourceForge https://sourceforge.net/projects/mingw-w64/files/ or installed inside MSYS2 using [pacman](https://github.com/msys2/msys2/wiki/Using-packages):
+Suggest using latest MinGW-w64 GCC (currently 8.1.0, 8.2.1+20181130-1 in MSYS2) `x86_64-posix-seh` for x64 build and `i686-posix-dwarf` for Win32 build. They can be downloaded directly from SourceForge https://sourceforge.net/projects/mingw-w64/files/ or installed inside MSYS2 using [pacman](https://github.com/msys2/msys2/wiki/Using-packages):
 
 ```shell
 pacman -Syuu
