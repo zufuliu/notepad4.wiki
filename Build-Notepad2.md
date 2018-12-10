@@ -34,10 +34,10 @@ Suggest using latest MinGW-w64 GCC (currently 8.1.0, 8.2.1-1 and 7.4.0-1 in MSYS
 ```shell
 pacman -Syuu
 # x64 build
-pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-gdb mingw-w64-x86_64-make
+pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-gdb mingw-w64-x86_64-make mingw-w64-x86_64-tools-git
 
 # Win32 build
-pacman -S mingw-w64-i686-gcc mingw-w64-i686-gdb mingw-w64-i686-make
+pacman -S mingw-w64-i686-gcc mingw-w64-i686-gdb mingw-w64-i686-make mingw-w64-i686-tools-git
 ```
 
 Old MinGW-w64 GCC (before v6.0.0, released on 2018-09-17) will cause SIGSEGV when you try to enable bidirectional (see [issue #16](https://github.com/zufuliu/notepad2/issues/16)).
