@@ -17,9 +17,10 @@ For Visual Studio 2017, `VS_PATH` environment variable must set to the install p
 |----------|-------|
 | build_x64.bat | build x64 release |
 | build_win32.bat | build Win32 release |
+| build_arm64.bat | build ARM64 release |
 | build.bat | build.bat [Action] [Platform] [Configuration] |
 | | Action: Help, Build (the default), Clean, Rebuild |
-| | Platform: all (the default), x86, x64 |
+| | Platform: all (the default), x86, x64, arm64 |
 | | Configuration: all, Release (the default), Debug |
 
 ## Visual Studio and LLVM clang-cl
