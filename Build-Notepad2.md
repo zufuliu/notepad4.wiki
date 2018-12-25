@@ -8,10 +8,10 @@ Please install "Windows XP support for C++" or change *Platform Toolset* in *Pro
 ## Visual Studio 2015
 Visual Studio 2015 solution file is placed in `build/VS2015/`, the build step is almost the same as Visual Studio 2017.
 
-*Visual Studio 2015 can't build latest code (lacking `string_view` and others), the project and solution files is is no longer maintained.*
+*Visual Studio 2015 can't build latest code (lacking `std::string_view` and others), the project and solution files is is no longer maintained.*
 
 ## Visual C++ Command Line Build (MSBuild)
-For Visual Studio 2017, `VS_PATH` environment variable must set to the install path, something like `C:\Program Files (x86)\Microsoft Visual Studio 2017`.
+For Visual Studio 2017, `VS_PATH` environment variable may need manually set to the installation path (e.g.: `C:\Program Files (x86)\Microsoft Visual Studio\2017\Community`).
 
 | Batch File | Usage |
 |----------|-------|
@@ -21,7 +21,7 @@ For Visual Studio 2017, `VS_PATH` environment variable must set to the install p
 | build.bat | build.bat [Action] [Platform] [Configuration] |
 | | Action: Help, Build (the default), Clean, Rebuild |
 | | Platform: all (the default), x86, x64, arm64 |
-| | Configuration: all, Release (the default), Debug |
+| | Configuration: all (Release and Debug), Release (the default), Debug, LLVMDebug, LLVMRelease |
 
 ## Visual Studio and LLVM clang-cl
 Install LLVM from https://llvm.org/builds/, for Visual Studio 2017, install *LLVM for Visual Studio 2017* from https://github.com/zufuliu/llvm-utils. Then select `LLVMDebug` or `LLVMRelease` build configuration to build.
