@@ -3,7 +3,7 @@
 ## Settings
 Open menu "Settings" -> "Auto Completion Settings".
 
-[[https://github.com/zufuliu/notepad2/blob/master/doc/screenshots/AutoCompletion.png|alt="Auto Completion Settings"]]
+![Auto Completion Settings](screenshots/AutoCompletion.png)
 
 ## Auto Indent Text
 1. Auto move caret to next line with same indentation after pressing <kbd>Enter</kbd>. If current line ends with `{`, `[`, `(` or `:` or it starts with keywords that start a code block (such as `if` and `function` in many language), caret in next line is indented one level more than current line, keywords that used to end the code block may added in third line in later case.
