@@ -27,65 +27,65 @@ All screenshots is made by Notepad2 [built from master code](https://github.com/
 20. [TCL](#tcl)
 
 ## C/C++
-[[https://github.com/zufuliu/notepad2/blob/master/doc/screenshots/CPP1.png|alt=C++]]
-[[https://github.com/zufuliu/notepad2/blob/master/doc/screenshots/CPP2.png|alt=C++]]
+![C++](screenshots/CPP1.png)
+![C++](screenshots/CPP2.png)
 
 ### Objective C/C++
-[[https://github.com/zufuliu/notepad2/blob/master/doc/screenshots/ObjC.png|alt=Objective C/C++]]
+![Objective C/C++](screenshots/ObjC.png)
 
 ## C#
-[[https://github.com/zufuliu/notepad2/blob/master/doc/screenshots/CSharp.png|alt=C#]]
+![C#](screenshots/CSharp.png)
 
 ## Java
-[[https://github.com/zufuliu/notepad2/blob/master/doc/screenshots/Java.png|alt=Java]]
+![Java](screenshots/Java.png)
 
 ## PHP
-[[https://github.com/zufuliu/notepad2/blob/master/doc/screenshots/PHP.png|alt=PHP]]
+![PHP](screenshots/PHP.png)
 
 ## Python
-[[https://github.com/zufuliu/notepad2/blob/master/doc/screenshots/Python.png|alt=Python]]
+![Python](screenshots/Python.png)
 
 ## Ruby
-[[https://github.com/zufuliu/notepad2/blob/master/doc/screenshots/Ruby.png|alt=Ruby]]
+![Ruby](screenshots/Ruby.png)
 
 ## HTML
-[[https://github.com/zufuliu/notepad2/blob/master/doc/screenshots/HTML.png|alt=HTML]]
+![HTML](screenshots/HTML.png)
 
 ## XML
-[[https://github.com/zufuliu/notepad2/blob/master/doc/screenshots/XML.png|alt=XML]]
+![XML](screenshots/XML.png)
 
 ## Android Smali
-[[https://github.com/zufuliu/notepad2/blob/master/doc/screenshots/Smali.png|alt=Android Smali]]
+![Smali](screenshots/Smali.png)
 
 ## Assembler
-[[https://github.com/zufuliu/notepad2/blob/master/doc/screenshots/Asm2.png|alt=Assembler]]
+![Assembler](screenshots/Assembler.png)
 
 ## Batch
-[[https://github.com/zufuliu/notepad2/blob/master/doc/screenshots/Batch.png|alt=Batch]]
+![Batch](screenshots/Batch.png)
 
 ## CMake
-[[https://github.com/zufuliu/notepad2/blob/master/doc/screenshots/CMake.png|alt=CMake]]
+![CMake](screenshots/CMake.png)
 
 ## Gradle
-[[https://github.com/zufuliu/notepad2/blob/master/doc/screenshots/Gradle.png|alt=Gradle]]
+![Gradle](screenshots/Gradle.png)
 
 ## GraphViz
-[[https://github.com/zufuliu/notepad2/blob/master/doc/screenshots/GraphViz.png|alt=GraphViz]]
+![GraphViz](screenshots/GraphViz.png)
 
 ## Julia
-[[https://github.com/zufuliu/notepad2/blob/master/doc/screenshots/Julia.png|alt=Julia]]
+![Julia](screenshots/Julia.png)
 
 ## Makefile
-[[https://github.com/zufuliu/notepad2/blob/master/doc/screenshots/Makefile.png|alt=Makefile]]
+![Makefile](screenshots/Makefile.png)
 
 ## MATLAB/Octave
-[[https://github.com/zufuliu/notepad2/blob/master/doc/screenshots/Octave.png|alt=Octave]]
+![Octave](screenshots/Octave.png)
 
 ## Perl
-[[https://github.com/zufuliu/notepad2/blob/master/doc/screenshots/Perl.png|alt=Perl]]
+![Perl](screenshots/Perl.png)
 
 ## Shell Script
-[[https://github.com/zufuliu/notepad2/blob/master/doc/screenshots/Bash.png|alt=Bash]]
+![Shell](screenshots/Shell.png)
 
 ## TCL
-[[https://github.com/zufuliu/notepad2/blob/master/doc/screenshots/Tcl.png|alt=TCL]]
+![TCL](screenshots/TCL.png)
