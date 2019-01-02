@@ -26,7 +26,7 @@ For Visual Studio 2017, `VS_PATH` environment variable may need manually set to 
 ## Visual Studio and LLVM clang-cl
 Install LLVM from https://llvm.org/builds/, for Visual Studio 2017, install *LLVM for Visual Studio 2017* from https://github.com/zufuliu/llvm-utils. Then select `LLVMDebug` or `LLVMRelease` build configuration to build.
 
-If you already installed "LLVM Compiler Toolchain" from [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=LLVMExtensions.llvm-toolchain), you can change "Platform Toolset" from "LLVM v141" or "LLVM v141_xp" to "LLVM" to use this extension.
+If you already installed "LLVM Compiler Toolchain" from [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=LLVMExtensions.llvm-toolchain), you can change "Platform Toolset" from "LLVM for Visual Studio 2017 (`LLVM_v141`)" or "LLVM for Visual Studio 2017 - Windows XP (`LLVM_v141_xp`)" to `LLVM` to use this extension.
 
 
 ## GCC
