@@ -58,7 +58,7 @@ All screenshots is made by Notepad2 [built from master code](https://github.com/
 ![Smali](screenshots/Smali.png)
 
 ## Assembler
-![Assembler](screenshots/Assembler.png)
+![Assembler](screenshots/Asm2.png)
 
 ## Batch
 ![Batch](screenshots/Batch.png)
@@ -85,7 +85,7 @@ All screenshots is made by Notepad2 [built from master code](https://github.com/
 ![Perl](screenshots/Perl.png)
 
 ## Shell Script
-![Shell](screenshots/Shell.png)
+![Shell](screenshots/Bash.png)
 
 ## TCL
-![TCL](screenshots/TCL.png)
+![TCL](screenshots/Tcl.png)
