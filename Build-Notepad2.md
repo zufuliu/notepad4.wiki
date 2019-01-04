@@ -1,6 +1,6 @@
 # Build Notepad2 and metapath
 
-## Visual Studio 2017
+## Visual Studio 2017 and 2019
 Open `build/VS2017/Notepad2.sln`, select appreciate project, configuration and platform to build. The build output directory is `build/bin/${Configuration}/${Platform}`.
 
 Please install "Windows XP support for C++" or change *Platform Toolset* in *Project Property Pages* to other none XP one if you want to build Win32 program.
@@ -11,7 +11,7 @@ Visual Studio 2015 solution file is placed in `build/VS2015/`, the build step is
 *Visual Studio 2015 can't build latest code (lacking `std::string_view` and others), the project and solution files is is no longer maintained.*
 
 ## Visual C++ Command Line Build (MSBuild)
-For Visual Studio 2017, `VS_PATH` environment variable may need manually set to the installation path (e.g.: `C:\Program Files (x86)\Microsoft Visual Studio\2017\Community`).
+For Visual Studio 2017 or 2019, `VS_PATH` environment variable may need manually set to the installation path (e.g.: `C:\Program Files (x86)\Microsoft Visual Studio\2017\Community`).
 
 | Batch File | Usage |
 |----------|-------|
@@ -24,13 +24,13 @@ For Visual Studio 2017, `VS_PATH` environment variable may need manually set to 
 | | Configuration: all (Release and Debug), Release (the default), Debug, LLVMDebug, LLVMRelease |
 
 ## Visual Studio and LLVM clang-cl
-Install LLVM from https://llvm.org/builds/, for Visual Studio 2017, install *LLVM for Visual Studio 2017* from https://github.com/zufuliu/llvm-utils. Then select `LLVMDebug` or `LLVMRelease` build configuration to build.
+Install LLVM (7.0.0 and later) from http://releases.llvm.org/ or https://llvm.org/builds/. For Visual Studio 2017 and 2019, install *LLVM for Visual Studio* from https://github.com/zufuliu/llvm-utils. Then select `LLVMDebug` or `LLVMRelease` build configuration to build.
 
 If you already installed "LLVM Compiler Toolchain" from [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=LLVMExtensions.llvm-toolchain), you can change "Platform Toolset" from "LLVM for Visual Studio 2017 (`LLVM_v141`)" or "LLVM for Visual Studio 2017 - Windows XP (`LLVM_v141_xp`)" to `LLVM` to use this extension.
 
 
 ## GCC
-Suggest using latest MinGW-w64 GCC (currently 8.1.0, 8.2.1-1 and 7.4.0-1 in MSYS2) `x86_64-posix-seh` for x64 build and `i686-posix-dwarf` for Win32 build. They can be downloaded directly from SourceForge https://sourceforge.net/projects/mingw-w64/files/ or installed inside MSYS2 using [pacman](https://github.com/msys2/msys2/wiki/Using-packages):
+Suggest using latest MinGW-w64 GCC (7.1.0 and later) (currently 8.1.0 for x64 and Win32, 8.2.1-1 for x64 and 7.4.0-1 for Win32 in MSYS2) `x86_64-posix-seh` for x64 build and `i686-posix-dwarf` for Win32 build. They can be downloaded directly from SourceForge https://sourceforge.net/projects/mingw-w64/files/ or installed inside MSYS2 using [pacman](https://github.com/msys2/msys2/wiki/Using-packages):
 
 ```shell
 pacman -Syuu
