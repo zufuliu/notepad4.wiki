@@ -44,7 +44,7 @@ Modern IME in native mode (Chinese, Japanese, Korean, etc.) may let user select 
 5. Only list Java and PHP document comment tags after <kbd>@</kbd>.
 6. Only list Doxygen document tags after <kbd>@</kbd> or <kbd>\\</kbd>.
 7. Only list C# document comment tags after <kbd>&lt;</kbd>.
-8. Only list variables in Makefile, Perl, PHP and Ruby after <kbd>$</kbd>.
+8. Only list variables in Makefile, Perl, PHP, Ruby, TCL, etc. after <kbd>$</kbd>.
 
 ## TODO
 1. Handle auto insertion when comma is used as digit group sign.
