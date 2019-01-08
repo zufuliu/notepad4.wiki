@@ -8,7 +8,7 @@ Contents:
 * [Original Notepad2 and metapath website](http://www.flos-freeware.ch/)
 * [Notepad2-mod website](https://xhmikosr.github.io/notepad2-mod/)
 * [Scintilla website](https://www.scintilla.org/)
-* [Notepad2 FAQs](http://www.flos-freeware.ch/doc/notepad2-FAQs.html) by Florian Balmer, may outdated.
-* [Notepad2 Development Releases FAQs](http://www.flos-freeware.ch/development-releases/notepad2-FAQs.html) by Florian Balmer, may outdated.
-* [Notepad2 Encoding Tutorial](http://www.flos-freeware.ch/doc/notepad2-Encoding.html) by Florian Balmer, may outdated.
+* [Notepad2 FAQs](http://www.flos-freeware.ch/doc/notepad2-FAQs.html) by Florian, may outdated.
+* [Notepad2 Development Releases FAQs](http://www.flos-freeware.ch/development-releases/notepad2-FAQs.html) by Florian, may outdated.
+* [Notepad2 Encoding Tutorial](http://www.flos-freeware.ch/doc/notepad2-Encoding.html) by Florian, may outdated.
 
