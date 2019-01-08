@@ -5,11 +5,6 @@ Open `build/VS2017/Notepad2.sln`, select appreciate project, configuration and p
 
 Please install "Windows XP support for C++" or change *Platform Toolset* in *Project Property Pages* to other none XP one if you want to build Win32 program.
 
-## Visual Studio 2015
-Visual Studio 2015 solution file is placed in `build/VS2015/`, the build step is almost the same as Visual Studio 2017.
-
-*Visual Studio 2015 can't build latest code (lacking `std::string_view` and others), the project and solution files is is no longer maintained.*
-
 ## Visual C++ Command Line Build (MSBuild)
 For Visual Studio 2017 or 2019, `VS_PATH` environment variable may need manually set to the installation path (e.g.: `C:\Program Files (x86)\Microsoft Visual Studio\2017\Community`).
 
