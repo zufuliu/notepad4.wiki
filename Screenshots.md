@@ -1,4 +1,4 @@
-All screenshots is made by Notepad2 [built from master code](https://github.com/zufuliu/notepad2/wiki/Build-Notepad2), has three differences compared to screenshots with [latest release](https://github.com/zufuliu/notepad2/releases):
+All screenshots is made by Notepad2 [v4.19.01r1786](https://github.com/zufuliu/notepad2/releases), has three differences compared to screenshots with previous versions:
 * The "Toggle Folds" toolbar button is changed to a drop-down button, with menu items from *View* -> *Toggle Folds*.
 * Zoom level is displayed at right bottom corner (clickable, see [issue #69](https://github.com/zufuliu/notepad2/issues/69)).
 * Folding marker is changed to filled, folder line is changed to use light blue color (configurable).
