@@ -1,4 +1,4 @@
-All screenshots are made by Notepad2 [v4.19.01r1786](https://github.com/zufuliu/notepad2/releases) using [DejaVu Sans Mono](https://dejavu-fonts.github.io/), have three differences compared to screenshots with previous versions:
+All screenshots are made by Notepad2 [v4.19.01r1786](https://github.com/zufuliu/notepad2/releases) with [DejaVu Sans Mono](https://dejavu-fonts.github.io/) in Direct2D mode, have three differences compared to screenshots with previous versions:
 * The "Toggle Folds" toolbar button is changed to a drop-down button, with menu items from *View* -> *Toggle Folds*.
 * Zoom level is displayed at right bottom corner (clickable, see [issue #69](https://github.com/zufuliu/notepad2/issues/69)).
 * Folding marker is changed to filled, folder line is changed to use light blue color (configurable).
