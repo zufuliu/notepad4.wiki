@@ -27,7 +27,7 @@ If you already installed "LLVM Compiler Toolchain" from [Visual Studio Marketpla
 Right-click "Solution 'Notepad2'" in Solution Explorer or click Visual Studio's Project menu, then click Intel Compiler -> Use Intel C++.
 
 ## GCC
-Suggest using latest MinGW-w64 GCC (7.1.0 and later) (currently 8.1.0 for x64 and Win32, 8.2.1-1 for x64 and 7.4.0-1 for Win32 in MSYS2) `x86_64-posix-seh` for x64 build and `i686-posix-dwarf` for Win32 build. They can be downloaded directly from SourceForge https://sourceforge.net/projects/mingw-w64/files/ or installed inside MSYS2 using [pacman](https://github.com/msys2/msys2/wiki/Using-packages):
+Suggest using latest MinGW-w64 GCC (7.1.0 and later) (currently 8.1.0 for x64 and Win32, 8.3.0-2 for x64 and 7.4.0-1 for Win32 in MSYS2) `x86_64-posix-seh` for x64 build and `i686-posix-dwarf` for Win32 build. They can be downloaded directly from SourceForge https://sourceforge.net/projects/mingw-w64/files/ or installed inside MSYS2 using [pacman](https://github.com/msys2/msys2/wiki/Using-packages):
 
 ```shell
 pacman -Syuu
