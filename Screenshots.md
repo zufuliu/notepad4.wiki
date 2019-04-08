@@ -29,7 +29,7 @@ Most screenshots are made by Notepad2 [v4.19.01r1786](https://github.com/zufuliu
 ## C/C++
 C++ screenshot by v4.19.04.
 ![C++](screenshots/v4.19.04.png)
-Note: bookmark symbol is only visible when "View -> Bookmark/Selection Margin" is checked. Color fonts is only supported on Windows 8.1 and above in Direct2D mode.
+Note: Color fonts is only supported on Windows 8.1 and above in Direct2D mode. Bookmark symbol is only visible when "View -> Bookmark/Selection Margin" is checked, otherwise line background color is used. 
 
 C++ screenshot by v4.19.01.
 ![C++](screenshots/CPP1.png)
