@@ -1,4 +1,4 @@
-All screenshots are made by Notepad2 [v4.19.01r1786](https://github.com/zufuliu/notepad2/releases) with [DejaVu Sans Mono](https://dejavu-fonts.github.io/) in Direct2D mode, have three differences compared to screenshots with previous versions:
+Most screenshots are made by Notepad2 [v4.19.01r1786](https://github.com/zufuliu/notepad2/releases) with [DejaVu Sans Mono](https://dejavu-fonts.github.io/) in Direct2D mode, have three differences compared to screenshots with previous versions:
 * The "Toggle Folds" toolbar button is changed to a drop-down button, with menu items from *View* -> *Toggle Folds*.
 * Zoom level is displayed at right bottom corner (clickable, see [issue #69](https://github.com/zufuliu/notepad2/issues/69)).
 * Folding marker is changed to filled, folder line is changed to use light blue color (configurable).
@@ -27,6 +27,11 @@ All screenshots are made by Notepad2 [v4.19.01r1786](https://github.com/zufuliu/
 20. [TCL](#tcl)
 
 ## C/C++
+C++ screenshot by v4.19.04.
+![C++](screenshots/v4.19.04.png)
+Note: bookmark symbol is only visible when "View -> Bookmark/Selection Margin" is checked. Color fonts is only supported on Windows 8.1 and above in Direct2D mode.
+
+C++ screenshot by v4.19.01.
 ![C++](screenshots/CPP1.png)
 ![C++](screenshots/CPP2.png)
 
