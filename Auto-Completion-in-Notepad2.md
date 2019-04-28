@@ -36,6 +36,9 @@ If word `foo` is followed by left parenthesis and `foo` is not a type, and not i
 ## Auto Complete Words in English IME Mode Only
 Modern IME in native mode (Chinese, Japanese, Korean, etc.) may let user select English words, when this option is enabled, the selected word will NOT trigger auto-completion.
 
+## Case Insensitive Auto Completion
+Check "Settings" -> "Auto Completion Ignore Case".
+
 ## Context-Based Auto Completion
 1. Only list preprocessor directives after the starting character, that is <kbd>#</kbd> in most languages.
 2. Only list Objective C/C++ keywords, Java annotations, Python decorators, Cobra directives after <kbd>@</kbd>.
@@ -49,7 +52,6 @@ Modern IME in native mode (Chinese, Japanese, Korean, etc.) may let user select 
 ## TODO
 1. Handle auto insertion when comma is used as digit group sign.
 2. Improve auto insertion for single quote.
-3. Add a flag to enable case insensitive auto completion, currently only number literal is case insensitive compared.
-4. Use contains method to match input other than starts with method, this feature is found in many modern IDEs.
-5. Support external API files like SciTE and many other editors.
-6. Use approximate string match method, the is future is found in many modern powerful IDEs.
+3. Use contains method to match input other than starts with method, this feature is found in many modern IDEs.
+4. Support external API files like SciTE and many other editors.
+5. Use approximate string match method, the is future is found in many modern powerful IDEs.
