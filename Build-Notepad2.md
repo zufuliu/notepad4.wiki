@@ -53,7 +53,7 @@ Note: C and C++ language standard is not specified in `C Compiler Options` and `
 Currently compiler supporting for C99 and C++17 (which implied C11) is required.
 
 ## Old CPU without SSE2 and Windows 2000
-[SSE2](https://en.wikipedia.org/wiki/SSE2) is introduced since Pentium 4 in 2000, [SSE](https://en.wikipedia.org/wiki/SSE) is introduced since Pentium III in 1999. If you need to use Notepad2 and matapath on system with old CPU not support them, you need to build Notepad2 and matapath manually.
+[SSE2](https://en.wikipedia.org/wiki/SSE2) is introduced since Pentium 4 in 2000, [SSE](https://en.wikipedia.org/wiki/SSE) is introduced since Pentium III in 1999. If you need to use Notepad2 and matapath on system with old CPU not support them, you need to build Notepad2 and matapath manually by set `NP2_USE_SSE2` to 0 (in compiler.h) and change project files before build.
 
 ### Visual Studio Solution
 Open project *Property Pages* for *Release* configuration for *Win32* platform, click "C/C++", then "Code Generation", Change "Enable Enhanced Instruction Set" to "Not Set" or "Streaming SIMD Extensions (/arch:SSE)".
