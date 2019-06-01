@@ -40,7 +40,7 @@ pacman -S mingw-w64-i686-gcc mingw-w64-i686-gdb mingw-w64-i686-make mingw-w64-i6
 
 Old MinGW-w64 GCC (before v6.0.0, released on 2018-09-17) will cause SIGSEGV when you try to enable bidirectional (see [issue #16](https://github.com/zufuliu/notepad2/issues/16)).
 
-Due to LTO, link time for release build is very long, you can remove `-flto` and `-fuse-linker-plugin` from compiler and linker options to use normal method to compile and link.
+LTO (Link Time Optimization) can improve performance and reduce binary size, you can add `-flto` and `-fuse-linker-plugin` to compiler and linker options to use it, but they will cause very long link time and huge memory usage on linking. They are removed by commit [c02cedb](https://github.com/zufuliu/notepad2/commit/c02cedb49671d96ab2bfba9a290f557bef941a76).
 
 ## CodeLite and GCC
 Download and install CodeLite from https://www.codelite.org/. Add GCC to build settings (`Menu -> Settings -> Build Settings`).
