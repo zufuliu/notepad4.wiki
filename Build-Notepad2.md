@@ -26,26 +26,30 @@ If you already installed "LLVM Compiler Toolchain" from [Visual Studio Marketpla
 ## Visual Studio and Intel C++ Compiler
 Right-click "Solution 'Notepad2'" in Solution Explorer or click Visual Studio's Project menu, then click Intel Compiler -> Use Intel C++.
 
-## GCC
+## GCC and Clang
 Suggest using latest MinGW-w64 GCC (7.1.0 or later) `x86_64-posix-seh` for x64 build and `i686-posix-dwarf` for Win32 build. They can be downloaded directly from SourceForge https://sourceforge.net/projects/mingw-w64/files/ or installed inside MSYS2 using [pacman](https://github.com/msys2/msys2/wiki/Using-packages):
 
 ```shell
 pacman -Syuu
 # x64 build
 pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-gdb mingw-w64-x86_64-make mingw-w64-x86_64-tools-git
+# x64 build with Clang
+pacman -S mingw-w64-x86_64-clang
 
 # Win32 build
 pacman -S mingw-w64-i686-gcc mingw-w64-i686-gdb mingw-w64-i686-make mingw-w64-i686-tools-git
+# Win32 build with Clang
+pacman -S mingw-w64-i686-clang
 ```
 
 Old MinGW-w64 GCC (before v6.0.0, released on 2018-09-17) will cause SIGSEGV when you try to enable bidirectional (see [issue #16](https://github.com/zufuliu/notepad2/issues/16)).
 
 LTO (Link Time Optimization) can improve performance and reduce binary size, you can add `-flto` and `-fuse-linker-plugin` (possible, `-fno-devirtualize` too) to compiler and linker options to use it, but they will cause very long link time and huge memory usage on linking. LTO is unreliable for building 64-bit binary (see https://sourceforge.net/p/mingw-w64/bugs/644/ and https://sourceforge.net/p/mingw-w64/bugs/557/), they are removed by commit [c02cedb](https://github.com/zufuliu/notepad2/commit/c02cedb49671d96ab2bfba9a290f557bef941a76).
 
-## CodeLite and GCC
-Download and install CodeLite from https://www.codelite.org/. Add GCC to build settings (`Menu -> Settings -> Build Settings`).
+## CodeLite
+Download and install CodeLite from https://www.codelite.org/. Add GCC (and/or Clang) to build settings (`Menu -> Settings -> Build Settings`).
 
-Open `build/CodeLite/Notepad2.workspace`, in Workspace panel, select appreciate project and configuration to build. The output directory is `build/bin/$(ConfigurationName)`.
+Open `build/CodeLite/Notepad2.workspace`, in Workspace panel, select appreciate project and configuration to build. The output directory is `build/bin/$(ConfigurationName)`. You can change project settings by right-click project folder in Workspace panel, then click "Settings...". More document for CodeLite can be fount at https://wiki.codelite.org/.
 
 Note: C and C++ language standard is not specified in `C Compiler Options` and `C++ Compiler Options`, if you GCC's default C standard is not gnu99 or later, default C++ standard is not gnu++17 or later, please add language standard (such as `-std=gnu11` for C and `-std=gnu++17` for C++) to compiler options in `Project Settings`.
 
