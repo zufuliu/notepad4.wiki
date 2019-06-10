@@ -3,6 +3,7 @@ Most screenshots are made by Notepad2 [v4.19.01r1786](https://github.com/zufuliu
 * Zoom level is displayed at right bottom corner (clickable, see [issue #69](https://github.com/zufuliu/notepad2/issues/69)).
 * Folding marker is changed to filled, folder line is changed to use light blue color (configurable).
 * Since [v4.19.04](https://github.com/zufuliu/notepad2/releases), horizontal folding line is default hidden, instead boxed ellipsis is shown at right of folded text.
+* Since [v4.19.06](https://github.com/zufuliu/notepad2/releases), long line marker is default hidden.
 
 ## Table of Contents
 1. [C/C++](#cc)
@@ -28,8 +29,8 @@ Most screenshots are made by Notepad2 [v4.19.01r1786](https://github.com/zufuliu
 20. [TCL](#tcl)
 
 ## C/C++
-C++ screenshot by v4.19.04 with dark theme.
-![C++ v4.19.04](screenshots/v4.19.04.png)
+C++ screenshot by v4.19.06 with dark theme.
+![C++ v4.19.06](screenshots/v4.19.06.png)
 Note: Color font is only supported on Windows 8.1 and above in Direct2D mode. Bookmark symbol is only visible when "View -> Bookmark/Selection Margin" is checked, otherwise line background color is used. 
 
 C++ screenshots by v4.19.01.
