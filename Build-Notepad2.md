@@ -34,17 +34,19 @@ pacman -Syuu
 # x64 build
 pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-gdb mingw-w64-x86_64-make mingw-w64-x86_64-tools-git
 # x64 build with Clang
-pacman -S mingw-w64-x86_64-clang
+pacman -S mingw-w64-x86_64-clang mingw-w64-x86_64-lld
 
 # Win32 build
 pacman -S mingw-w64-i686-gcc mingw-w64-i686-gdb mingw-w64-i686-make mingw-w64-i686-tools-git
 # Win32 build with Clang
-pacman -S mingw-w64-i686-clang
+pacman -S mingw-w64-i686-clang mingw-w64-i686-lld
 ```
 
 Old MinGW-w64 GCC (before v6.0.0, released on 2018-09-17) will cause SIGSEGV when you try to enable bidirectional (see [issue #16](https://github.com/zufuliu/notepad2/issues/16)).
 
 LTO (Link Time Optimization) can improve performance and reduce binary size, you can add `-flto` and `-fuse-linker-plugin` (possible, `-fno-devirtualize` too) to compiler and linker options to use it, but they will cause very long link time and huge memory usage on linking. LTO is unreliable for building 64-bit binary (see https://sourceforge.net/p/mingw-w64/bugs/644/ and https://sourceforge.net/p/mingw-w64/bugs/557/), they are removed by commit [c02cedb](https://github.com/zufuliu/notepad2/commit/c02cedb49671d96ab2bfba9a290f557bef941a76).
+
+To use Clang with LTO, `-flto` and `-fuse-ld=lld` is required for compiler and linker, `--output-format=res` is required for resource compiler (windres).
 
 ## CodeLite
 Download and install CodeLite from https://www.codelite.org/. Add GCC (and/or Clang) to build settings (`Menu -> Settings -> Build Settings`).
