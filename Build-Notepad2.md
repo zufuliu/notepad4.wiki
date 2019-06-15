@@ -44,7 +44,7 @@ pacman -S mingw-w64-i686-clang mingw-w64-i686-lld
 
 Old MinGW-w64 GCC (before v6.0.0, released on 2018-09-17) will cause SIGSEGV when you try to enable bidirectional (see [issue #16](https://github.com/zufuliu/notepad2/issues/16)).
 
-LTO (Link Time Optimization) can improve performance and reduce binary size, you can add `-flto` and `-fuse-linker-plugin` (possible, `-fno-devirtualize` too) to compiler and linker options to use it, but they will cause very long link time and huge memory usage on linking. LTO is unreliable for building 64-bit binary (see https://sourceforge.net/p/mingw-w64/bugs/644/ and https://sourceforge.net/p/mingw-w64/bugs/557/), they are removed by commit [c02cedb](https://github.com/zufuliu/notepad2/commit/c02cedb49671d96ab2bfba9a290f557bef941a76).
+LTO (Link Time Optimization) can improve performance and reduce binary size, you can add `-flto` and `-fuse-linker-plugin` (possible, `-fno-devirtualize` too) to compiler and linker options to use it, but they will cause very long link time and huge memory usage on linking. GCC LTO (with `-static-libstdc++`) is unreliable for building 64-bit binary (see https://sourceforge.net/p/mingw-w64/bugs/644/ and https://sourceforge.net/p/mingw-w64/bugs/557/), they are removed by commit [c02cedb](https://github.com/zufuliu/notepad2/commit/c02cedb49671d96ab2bfba9a290f557bef941a76).
 
 To use Clang with LTO, `-flto` and `-fuse-ld=lld` is required for compiler and linker, `--output-format=res` is required for resource compiler (windres).
 
