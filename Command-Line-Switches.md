@@ -9,5 +9,9 @@ The most useful command line switch for configuring Notepad2 as external tool fo
 ### Visual Studio
 The argument is `/g $(CurLine),$(CurCol) $(ItemPath)`.
 
+![Visual Studio](screenshots/ext-VS2017.png)
+
 ### Cppcheck
 The parameter is `/g (line) (file)`.
+
+![Cppcheck](screenshots/ext-Cppcheck.png)
