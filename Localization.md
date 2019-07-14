@@ -3,7 +3,7 @@
 * Read the document for [Resource Files](https://docs.microsoft.com/en-us/cpp/windows/resource-files-visual-studio) and [Pragma Directives](https://docs.microsoft.com/en-us/windows/win32/menurc/pragma-directives).
 * Change code page (`#pragma code_page(1252)`) of Notepad2.rc and metapath.rc to target locale [code page](https://docs.microsoft.com/en-us/windows/win32/intl/code-page-identifiers). The file it self need to be saved in different encodings:
   * Visual C++, Intel C++ or Clang target Visual C++, save resource file in target code page.
-  * GCC or Clang target GCC, save save resource file in UTF-8. Clang LTO requires resource file been compiled with `--output-format=res` flag.
+  * GCC or Clang target GCC, save save resource file in UTF-8 (without BOM). Clang LTO requires resource file been compiled with `--output-format=res` flag.
 * Enable `NP2_GET_LEXER_STYLE_NAME_FROM_RES` (in EditLexer.h), add string table for lexers and strings.
 * Add string table for lexers name in `Style_GetCurrentLexerName()` function (in Styles.c).
 * Optionally, you can enable `NP2_ENABLE_CUSTOMIZE_TOOLBAR_LABELS` (in Notepad2.c and metapath.c), but I think it's not useful for localized program.
