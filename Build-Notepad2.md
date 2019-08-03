@@ -58,8 +58,15 @@ Note: C and C++ language standard is not specified in `C Compiler Options` and `
 ## Other Systems
 Currently compiler supporting for C99 and C++17 (which implied C11) is required.
 
+## SSE2 and AVX2
+Some functions (encoding validating, line endings detection, etc.) in Notepad2 are optimized for [SSE2](https://en.wikipedia.org/wiki/SSE2) and [AVX2](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions), they can be enabled by editing `scintilla\include\VectorISA.h`, and set `NP2_USE_SSE2` or `NP2_USE_AVX2` to 1.
+The AVX2 build require target CPU additional support [POPCNT](https://docs.microsoft.com/en-us/cpp/intrinsics/popcnt16-popcnt-popcnt64), [LZCNT](https://docs.microsoft.com/en-us/cpp/intrinsics/lzcnt16-lzcnt-lzcnt64) and TZCNT (which behaviors mostly same as [_BitScanForward](https://docs.microsoft.com/en-us/cpp/intrinsics/bitscanforward-bitscanforward64)); beware that on CPU that not support LZCNT, BSR ([_BitScanReverse](https://docs.microsoft.com/en-us/cpp/intrinsics/bitscanreverse-bitscanreverse64)) is executed, which will yield unexpected behavior.
+
+Clang and GCC need using `-mavx2 -mpopcnt -mlzcnt -mbmi` compiler options to enable full AVX2 build.
+MSVC can optional enable `/arch:AVX2` (in project *Property Pages*, C/C++ -> Code Generation -> Enable Enhanced Instruction Set).
+
 ## Old CPU without SSE2 and Windows 2000
-[SSE2](https://en.wikipedia.org/wiki/SSE2) is introduced since Pentium 4 in 2000, [SSE](https://en.wikipedia.org/wiki/SSE) is introduced since Pentium III in 1999. If you need to use Notepad2 and matapath on system with old CPU not support them, you need to build Notepad2 and matapath manually by set `NP2_USE_SSE2` to 0 (in compiler.h) and change project files before build.
+[SSE2](https://en.wikipedia.org/wiki/SSE2) is introduced since Pentium 4 in 2000, [SSE](https://en.wikipedia.org/wiki/SSE) is introduced since Pentium III in 1999. If you need to use Notepad2 and matapath on system with old CPU not support them, you need to build Notepad2 and matapath manually by set `NP2_USE_SSE2` to 0 and change project files before build.
 
 ### Visual Studio Solution
 Open project *Property Pages* for *Release* configuration for *Win32* platform, click "C/C++", then "Code Generation", Change "Enable Enhanced Instruction Set" to "Not Set" or "Streaming SIMD Extensions (/arch:SSE)".
