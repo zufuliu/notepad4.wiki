@@ -13,13 +13,14 @@ For Visual Studio 2017 or 2019, `VS_PATH` environment variable may need manually
 | build_x64.bat | build x64 release |
 | build_win32.bat | build Win32 release |
 | build_arm64.bat | build ARM64 release |
+| build_avx2.bat | build x64 AVX2 release |
 | build.bat | build.bat [Action] [Platform] [Configuration] |
 | | Action: Help, Build (the default), Clean, Rebuild |
-| | Platform: all (the default), x86, Win32, x64, ARM64 |
+| | Platform: all (the default), x86, Win32, x64, ARM64, AVX2 |
 | | Configuration: all (Release and Debug), Release (the default), Debug, LLVMDebug, LLVMRelease |
 
 ## Visual Studio and LLVM clang-cl
-Install LLVM (7.0.0 and later) from http://releases.llvm.org/ or https://llvm.org/builds/. For Visual Studio 2017 and 2019, install *LLVM for Visual Studio* from https://github.com/zufuliu/llvm-utils. Then select `LLVMDebug` or `LLVMRelease` build configuration to build.
+Install LLVM (7.0.0 and later) from http://releases.llvm.org/ or https://llvm.org/builds/. For Visual Studio 2017 and 2019, install *LLVM for Visual Studio* from https://github.com/zufuliu/llvm-utils. Then select `LLVMDebug`, `LLVMRelease`, `AVX2LLVMDebug` or `AVX2LLVMRelease` build configuration to build.
 
 If you already installed "LLVM Compiler Toolchain" from [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=LLVMExtensions.llvm-toolchain), you can change "Platform Toolset" from "LLVM for Visual Studio 2019 (`LLVM_v142`)", "LLVM for Visual Studio 2017 (`LLVM_v141`)" or "LLVM for Visual Studio 2017 - Windows XP (`LLVM_v141_xp`)" to `LLVM` to use this extension.
 
@@ -60,7 +61,7 @@ Currently compiler supporting for C99 and C++17 (which implied C11) is required.
 
 ## SSE2 and AVX2
 Some functions (encoding validating, line endings detection, etc.) in Notepad2 are optimized for [SSE2](https://en.wikipedia.org/wiki/SSE2) and [AVX2](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions), they can be enabled by editing `scintilla\include\VectorISA.h`, and set `NP2_USE_SSE2` or `NP2_USE_AVX2` to 1.
-The AVX2 build require target CPU additional support [AMB and BMI1](https://en.wikipedia.org/wiki/Bit_Manipulation_Instruction_Sets) - specifically [POPCNT](https://docs.microsoft.com/en-us/cpp/intrinsics/popcnt16-popcnt-popcnt64), [LZCNT](https://docs.microsoft.com/en-us/cpp/intrinsics/lzcnt16-lzcnt-lzcnt64) and TZCNT (which behaviors mostly same as [_BitScanForward](https://docs.microsoft.com/en-us/cpp/intrinsics/bitscanforward-bitscanforward64)); beware that on CPU that not support LZCNT, BSR ([_BitScanReverse](https://docs.microsoft.com/en-us/cpp/intrinsics/bitscanreverse-bitscanreverse64)) is executed, which will yield unexpected behavior.
+The AVX2 build works for Windows 7 and above (64-bit only), requires target CPU additional support [AMB and BMI1](https://en.wikipedia.org/wiki/Bit_Manipulation_Instruction_Sets) - specifically [POPCNT](https://docs.microsoft.com/en-us/cpp/intrinsics/popcnt16-popcnt-popcnt64), [LZCNT](https://docs.microsoft.com/en-us/cpp/intrinsics/lzcnt16-lzcnt-lzcnt64) and TZCNT (which behaviors mostly same as [_BitScanForward](https://docs.microsoft.com/en-us/cpp/intrinsics/bitscanforward-bitscanforward64)); beware that on CPU that not support LZCNT, BSR ([_BitScanReverse](https://docs.microsoft.com/en-us/cpp/intrinsics/bitscanreverse-bitscanreverse64)) is executed, which will yield unexpected behavior.
 
 Clang and GCC need using `-mavx2 -mpopcnt -mlzcnt -mbmi` (see https://gcc.gnu.org/onlinedocs/gcc/x86-Options.html) compiler options to enable full AVX2 build.
 MSVC can optional enable `/arch:AVX2` (in project *Property Pages*, C/C++ -> Code Generation -> Enable Enhanced Instruction Set).
