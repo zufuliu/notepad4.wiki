@@ -20,7 +20,7 @@ For Visual Studio 2017 or 2019, `VS_PATH` environment variable may need manually
 | | Configuration: all (Release and Debug), Release (the default), Debug, LLVMDebug, LLVMRelease |
 
 ## Visual Studio and LLVM clang-cl
-Install LLVM (7.0.0 and later) from http://releases.llvm.org/ or https://llvm.org/builds/. For Visual Studio 2017 and 2019, install *LLVM for Visual Studio* from https://github.com/zufuliu/llvm-utils. Then select `LLVMDebug`, `LLVMRelease`, `AVX2LLVMDebug` or `AVX2LLVMRelease` build configuration to build.
+Install LLVM (7.0.0 and later) from http://releases.llvm.org/ or https://llvm.org/builds/. For Visual Studio 2017 and 2019, install *LLVM for Visual Studio* from https://github.com/zufuliu/llvm-utils. Then select `LLVMDebug`, `LLVMRelease`, `AVX2LLVMDebug` or `AVX2LLVMRelease` build configuration to build. The build output directory is `build/bin/LLVM$(Configuration)/$(Platform)`.
 
 If you already installed "LLVM Compiler Toolchain" from [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=LLVMExtensions.llvm-toolchain), you can change "Platform Toolset" from "LLVM for Visual Studio 2019 (`LLVM_v142`)", "LLVM for Visual Studio 2017 (`LLVM_v141`)" or "LLVM for Visual Studio 2017 - Windows XP (`LLVM_v141_xp`)" to `LLVM` to use this extension.
 
@@ -52,7 +52,7 @@ To use Clang with LTO, `-flto` and `-fuse-ld=lld` is required for compiler and l
 ## CodeLite
 Download and install CodeLite from https://www.codelite.org/. Add GCC (and/or Clang) to build settings (`Menu -> Settings -> Build Settings`).
 
-Open `build/CodeLite/Notepad2.workspace`, in Workspace panel, select appreciate project and configuration to build. The output directory is `build/bin/$(ConfigurationName)`. You can change project settings by right-click project folder in Workspace panel, then click "Settings...". More document for CodeLite can be fount at https://wiki.codelite.org/.
+Open `build/CodeLite/Notepad2.workspace`, in Workspace panel, select appreciate project and configuration to build. The output directory is `build/bin/GCC$(Configuration)/$(Platform)`. You can change project settings by right-click project folder in Workspace panel, then click "Settings...". More document for CodeLite can be fount at https://wiki.codelite.org/.
 
 Note: C and C++ language standard is not specified in `C Compiler Options` and `C++ Compiler Options`, if you GCC's default C standard is not gnu99 or later, default C++ standard is not gnu++17 or later, please add language standard (such as `-std=gnu11` for C and `-std=gnu++17` for C++) to compiler options in `Project Settings`.
 
