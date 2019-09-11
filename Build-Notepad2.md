@@ -52,7 +52,7 @@ To use Clang with LTO, `-flto` and `-fuse-ld=lld` is required for compiler and l
 ## CodeLite
 Download and install CodeLite from https://www.codelite.org/. Add GCC (and/or Clang) to build settings (`Menu -> Settings -> Build Settings`).
 
-Open `build/CodeLite/Notepad2.workspace`, in Workspace panel, select appreciate project and configuration to build. The output directory is `build/bin/$(Configuration)_$(Platform)`. You can change project settings by right-click project folder in Workspace panel, then click "Settings...". More document for CodeLite can be fount at https://wiki.codelite.org/.
+Open `build/CodeLite/Notepad2.workspace`, in Workspace panel, select appreciate project and configuration to build. The output directory is `build/bin/$(Configuration)_$(Platform)` or `build/CodeLite/build_$(Configuration)_$(Platform)/bin`, depends on CodeLite version. You can change project settings by right-click project folder in Workspace panel, then click "Settings...". More document for CodeLite can be fount at https://wiki.codelite.org/.
 
 Note: C and C++ language standard is not specified in `C Compiler Options` and `C++ Compiler Options`, if you GCC's default C standard is not gnu99 or later, default C++ standard is not gnu++17 or later, please add language standard (such as `-std=gnu11` for C and `-std=gnu++17` for C++) to compiler options in `Project Settings`.
 
