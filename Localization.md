@@ -4,7 +4,7 @@
 * Change language `LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US` to [target language](https://docs.microsoft.com/en-us/windows/win32/menurc/language-statement).
 * DON'T change the code page (`#pragma code_page(65001)`) to [target code page](https://docs.microsoft.com/en-us/windows/win32/menurc/pragma-directives) like `#pragma code_page(1252)`. The file MUST be saved in UTF-8 (without BOM). Some notes:
   * Visual C++'s [rc.exe](https://docs.microsoft.com/en-us/windows/win32/menurc/resource-compiler) supports ANSI, UTF-8 (without BOM), UTF-16LE (with BOM), while GCC's [windres.exe](https://sourceware.org/binutils/docs/binutils/windres.html) supports ANSI, UTF-8 (with or without BOM). For portable reason, it's not suggested to save file in ANSI encoding.
-  * When using build with MSYS2's Clang with LTO, resource files MUST been compiled (by `windres.exe`) with `--output-format=res` flag.
+  * When building with MSYS2's Clang with LTO, resource files MUST been compiled (by `windres.exe`) with `--output-format=res` flag.
 * Enable `NP2_GET_LEXER_STYLE_NAME_FROM_RES` (in EditLexer.h), add string table for lexers and strings.
 * Add string table for lexers name in `Style_GetCurrentLexerName()` function (in Styles.c).
 * Optionally, you can enable `NP2_ENABLE_CUSTOMIZE_TOOLBAR_LABELS` (in Notepad2.c and metapath.c), but I think it's not useful for localized program.
