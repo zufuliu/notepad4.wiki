@@ -23,4 +23,5 @@ String like `%d` or `%s` are [format specifiers](https://docs.microsoft.com/en-u
 ## Available Localization
 After you localized Notepad2 and/or metapath, you can make a new issue to add link for you localization to here and in readme.md.
 
-* Korean localization at https://teus.me/category/IT/Notepad2
+* 한국어 (Korean) localization at https://teus.me/category/IT/Notepad2
+* 简体中文 (Simplified Chinese) localization at https://github.com/yfdyh000/notepad2
