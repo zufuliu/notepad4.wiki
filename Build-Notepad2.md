@@ -12,11 +12,12 @@ For Visual Studio 2017 or 2019, `VS_PATH` environment variable may need manually
 |----------|-------|
 | build_x64.bat | build x64 release |
 | build_win32.bat | build Win32 release |
+| build_arm.bat | build ARM32 release |
 | build_arm64.bat | build ARM64 release |
-| build_avx2.bat | build x64 AVX2 release |
+| build_avx2.bat | build x64 release with AVX2 instructions |
 | build.bat | build.bat [Action] [Platform] [Configuration] |
 | | Action: Help, Build (the default), Clean, Rebuild |
-| | Platform: all (the default), x86, Win32, x64, ARM64, AVX2 |
+| | Platform: all (the default), x86, Win32, x64, AVX2, ARM64, ARM |
 | | Configuration: all (Release and Debug), Release (the default), Debug, LLVMDebug, LLVMRelease |
 
 ## Visual Studio and LLVM clang-cl
