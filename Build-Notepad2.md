@@ -64,8 +64,9 @@ Currently compiler supporting for C99 and C++17 (which implied C11) is required.
 Some functions (encoding validating, line endings detection, etc.) in Notepad2 are optimized for [SSE2](https://en.wikipedia.org/wiki/SSE2) and [AVX2](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions), they can be enabled by editing `scintilla\include\VectorISA.h`, and set `NP2_USE_SSE2` or `NP2_USE_AVX2` to 1.
 The AVX2 build works for Windows 7 SP1 (or Windows Server 2008 R2 SP1) and above (64-bit only), requires target CPU additional support for [POPCNT](https://en.wikipedia.org/wiki/Bit_Manipulation_Instruction_Sets).
 
-Clang and GCC need using `-mavx2 -mpopcnt -mlzcnt -mbmi` (see https://gcc.gnu.org/onlinedocs/gcc/x86-Options.html) compiler options to enable full AVX2 build.
-MSVC can optional enable `/arch:AVX2` (in project *Property Pages*, C/C++ -> Code Generation -> Enable Enhanced Instruction Set).
+Clang and GCC need using `-mavx2 -mpopcnt` (see https://gcc.gnu.org/onlinedocs/gcc/x86-Options.html) compiler options to enable full AVX2 build. `-mbmi` can also be used to get [TZCNT](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions) instead of [_BitScanForward()](https://docs.microsoft.com/en-us/cpp/intrinsics/bitscanforward-bitscanforward64).
+
+MSVC need enable `/arch:AVX2` (in project *Property Pages*, C/C++ -> Code Generation -> Enable Enhanced Instruction Set) when build for AVX2.
 
 ## Old CPU without SSE2 and Windows 2000
 [SSE2](https://en.wikipedia.org/wiki/SSE2) is introduced since Pentium 4 in 2000, [SSE](https://en.wikipedia.org/wiki/SSE) is introduced since Pentium III in 1999. If you need to use Notepad2 and matapath on system with old CPU not support them, you need to build Notepad2 and matapath manually by set `NP2_USE_SSE2` to 0 and change project files before build.
