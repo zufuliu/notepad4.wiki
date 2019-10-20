@@ -25,8 +25,9 @@ Most screenshots are made by Notepad2 [v4.19.01r1786](https://github.com/zufuliu
 16. [Makefile](#makefile)
 17. [MATLAB/Octave](#matlaboctave)
 18. [Perl](#perl)
-19. [Shell Script](#shell-script)
-20. [TCL](#tcl)
+19. [Rust](#rust)
+20. [Shell Script](#shell-script)
+21. [TCL](#tcl)
 
 ## C/C++
 C++ screenshot by v4.19.06 with dark theme.
@@ -90,6 +91,9 @@ C++ screenshots by v4.19.01.
 
 ## Perl
 ![Perl](screenshots/Perl.png)
+
+## Rust
+![Rust](screenshots/Rust.png)
 
 ## Shell Script
 ![Shell](screenshots/Bash.png)
