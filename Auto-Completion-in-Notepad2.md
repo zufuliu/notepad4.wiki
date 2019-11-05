@@ -41,10 +41,10 @@ Check "Settings" -> "Auto Completion Ignore Case".
 
 ## Context-Based Auto Completion
 1. Only list preprocessor directives after the starting character, that is <kbd>#</kbd> in most languages.
-2. Only list Objective C/C++ keywords, Java annotations, Python decorators, Cobra directives after <kbd>@</kbd>.
+2. Only list Objective C/C++ keywords, Java/Kotlin annotations, Julia macros, Python decorators, Cobra directives after <kbd>@</kbd>.
 3. Only list HTML and XML tags after <kbd>&lt;</kbd> or <kbd>&lt;/</kbd>.
 4. Only list LaTex and Texinfo commands after <kbd>\\</kbd>.
-5. Only list Java and PHP document comment tags after <kbd>@</kbd>.
+5. Only list Java, Kotlin and PHP document comment tags after <kbd>@</kbd>.
 6. Only list Doxygen document tags after <kbd>@</kbd> or <kbd>\\</kbd>.
 7. Only list C# document comment tags after <kbd>&lt;</kbd>.
 8. Only list variables in Makefile, Perl, PHP, Ruby, TCL, etc. after <kbd>$</kbd>.
