@@ -5,7 +5,7 @@
 * DON'T change the code page (`#pragma code_page(65001)`) to [target code page](https://docs.microsoft.com/en-us/windows/win32/menurc/pragma-directives) like `#pragma code_page(1252)`. The file MUST be saved in UTF-8 (without BOM). Some notes:
   * Visual C++'s [rc.exe](https://docs.microsoft.com/en-us/windows/win32/menurc/resource-compiler) supports ANSI, UTF-8 (without BOM), UTF-16LE (with BOM), while GCC's [windres.exe](https://sourceware.org/binutils/docs/binutils/windres.html) supports ANSI, UTF-8 (with or without BOM). For portable reason, it's not suggested to save file in ANSI encoding.
   * When building with MSYS2's Clang with LTO, resource files MUST be compiled (by `windres.exe`) with `--output-format=res` flag.
-* *[Optional]* enable `NP2_GET_LEXER_STYLE_NAME_FROM_RES` (in EditLexer.h), add string table for lexers and styles with corresponding `rid` like `NP2LEX_CPP` (in EditLexer.h) or `NP2STYLE_Keyword` (in EditStyle.h).
+* *[Optional]* enable `NP2_GET_LEXER_STYLE_NAME_FROM_RES` (in EditLexer.h), add string table for lexers and styles with corresponding resource id like `NP2LEX_CPP` (in EditLexer.h) or `NP2STYLE_Keyword` (in EditStyle.h). EditStyleX.h contains all style name, search `EDITLEXER_HOLE` to get all lexer name.
 * *[Optional]* add string table for hard-coded lexers name in `Style_GetCurrentLexerName()` function (in Styles.c).
 * *[Optional]* you can enable `NP2_ENABLE_CUSTOMIZE_TOOLBAR_LABELS` (in Notepad2.c and metapath.c), but I think it's not useful for localized program.
 * After translated all strings, build and test each program, ensure translated strings not been truncated. You may need to re-translate those long string or adjust UI control's width.
