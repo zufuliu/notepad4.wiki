@@ -7,7 +7,8 @@
   * When building with MSYS2's Clang with LTO, resource files MUST be compiled (by `windres.exe`) with `--output-format=res` flag.
 * *[Optional]* Localize Version Information Resource: Notepad2.ver and metapath.ver
   * Localize hard-coded string in version.h
-  * Change 0x409 in `VALUE "Translation", 0x409, 1200` to target language id found on https://docs.microsoft.com/en-us/windows/win32/menurc/versioninfo-resource
+  * Change `0x409` in `VALUE "Translation", 0x409, 1200` to target language id found on https://docs.microsoft.com/en-us/windows/win32/menurc/versioninfo-resource;
+  * Change `0409` in `BLOCK "040904b0"` to target language id without `0x` prefix.
 * *[Optional]* enable `NP2_GET_LEXER_STYLE_NAME_FROM_RES` (in EditLexer.h), add string table for lexers and styles with corresponding resource id like `NP2LEX_CPP` (in EditLexer.h) or `NP2STYLE_Keyword` (in EditStyle.h). EditLexer.h contains all lexer name, EditStyleX.h contains all style name.
 * *[Optional]* add string table for hard-coded lexers name in `Style_GetCurrentLexerName()` function (in Styles.c).
 * *[Optional]* you can enable `NP2_ENABLE_CUSTOMIZE_TOOLBAR_LABELS` (in Notepad2.c and metapath.c), but I think it's not useful for localized program.
