@@ -61,6 +61,7 @@ C++ screenshots by v4.19.01.
 
 ## XML
 ![XML](screenshots/XML.png)
+![DTD](screenshots/DTD.png)
 
 ## Android Smali
 ![Smali](screenshots/Smali.png)
