@@ -23,7 +23,7 @@ For Visual Studio 2017 or 2019, `VS_PATH` environment variable may need manually
 ## Visual Studio and LLVM clang-cl
 Install LLVM (7.0.0 and later) from https://releases.llvm.org/ or https://llvm.org/builds/. For Visual Studio 2017 and 2019, install *LLVM for Visual Studio* from https://github.com/zufuliu/llvm-utils. Then select `LLVMDebug`, `LLVMRelease`, `AVX2LLVMDebug` or `AVX2LLVMRelease` build configuration to build. The build output directory is `build/bin/LLVM$(Configuration)/$(Platform)`.
 
-If you already installed "LLVM Compiler Toolchain" from [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=LLVMExtensions.llvm-toolchain), you can change "Platform Toolset" from "LLVM for Visual Studio 2019 (`LLVM_v142`)", "LLVM for Visual Studio 2017 (`LLVM_v141`)" or "LLVM for Visual Studio 2017 - Windows XP (`LLVM_v141_xp`)" to `LLVM` to use this extension.
+If you already installed "LLVM Compiler Toolchain" from [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=LLVMExtensions.llvm-toolchain), you can change "Platform Toolset" from "LLVM for Visual Studio 2019 (`LLVM_v142`)", "LLVM for Visual Studio 2017 (`LLVM_v141`)" or "LLVM for Visual Studio 2017 - Windows XP (`LLVM_v141_xp`)" to `LLVM` (or `LLVM (clang-cl)`) to use this extension.
 
 ## Visual Studio and Intel C++ Compiler
 Right-click "Solution 'Notepad2'" in Solution Explorer or click Visual Studio's Project menu, then click Intel Compiler -> Use Intel C++.
