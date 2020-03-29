@@ -38,9 +38,9 @@ BEGIN
     // others
     NP2STYLE_CallTips           "CallTips"
 
-    NP2StyleX_Default           "Default"
-    NP2StyleX_Comment           "Comment"
-    NP2StyleX_Keyword           "Keyword"
+    NP2STYLE_Default            "Default"
+    NP2STYLE_Comment            "Comment"
+    NP2STYLE_Keyword            "Keyword"
     // others
 END
 ```
