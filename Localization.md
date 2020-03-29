@@ -9,11 +9,43 @@
   * Localize hard-coded string in version.h
   * Change `0x409` in `VALUE "Translation", 0x409, 1200` to target language id found on https://docs.microsoft.com/en-us/windows/win32/menurc/versioninfo-resource;
   * Change `0409` in `BLOCK "040904b0"` to target language id without `0x` prefix.
-* *[Optional]* enable `NP2_GET_LEXER_STYLE_NAME_FROM_RES` (in EditLexer.h), add string table for lexers and styles with corresponding resource id like `NP2LEX_CPP` (in EditLexer.h) or `NP2STYLE_Keyword` (in EditStyle.h). EditLexer.h contains all lexer name, EditStyleX.h contains all style name.
-* *[Optional]* add string table for hard-coded lexers name in `Style_GetCurrentLexerName()` function (in Styles.c).
 * *[Optional]* you can enable `NP2_ENABLE_CUSTOMIZE_TOOLBAR_LABELS` (in Notepad2.c and metapath.c), but I think it's not useful for localized program.
 * After translated all strings, build and test each program, ensure translated strings not been truncated. You may need to re-translate those long string or adjust UI control's width.
 * Fix bugs you found. It's better to make a issue when you find a bug.
+
+## Localize Lexer and Style Names
+* *[Optional]* enable `NP2_GET_LEXER_STYLE_NAME_FROM_RES` (in Styles.h), add string table for lexers and styles with corresponding resource id like `NP2LEX_CPP` (in EditLexer.h) or `NP2STYLE_Keyword` (in EditStyle.h). EditLexer.h contains all lexer name, EditStyleX.h contains all style name.
+```cpp
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+#include "EditLexer.h"              // resource id for lexers
+#include "EditLexers/EditStyle.h"   // resource id for styles
+
+STRINGTABLE
+BEGIN
+    // string table for lexers
+    NP2LEX_TEXTFILE             "Text File"
+    NP2LEX_CPP                  "C/C++ Source"
+    // others
+    NP2LEX_2NDTEXTFILE          "2nd Text File"
+    NP2LEX_ANSI                 "ANSI Art"
+    NP2LEX_2NDGLOBAL            "2nd Global Styles"
+    NP2LEX_GLOBAL               "Global Styles"
+
+    // string table for styles, see EditLexers/EditStyleX.h
+    NP2STYLE_MarginLineNumber   "Margin and Line Number"
+    // others
+    NP2STYLE_CallTips           "CallTips"
+
+    NP2StyleX_Default           "Default"
+    NP2StyleX_Comment           "Comment"
+    NP2StyleX_Keyword           "Keyword"
+    // others
+END
+```
+
+* *[Optional]* add string table for hard-coded lexers name in `Style_GetCurrentLexerName()` function (in Styles.c).
 
 ## Format Specifiers
 String like `%d` or `%s` are [format specifiers](https://docs.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-wsprintfa), don't translate them. Exchange order of format specifiers will need to change corresponding code that use the string, otherwise program may crash or produce undesired result.
