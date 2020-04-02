@@ -20,7 +20,7 @@ Click menu "Schemes" ->  "Favorite Schemes..."
 
 Click checkbox before each scheme to add or remove it from Favorite Schemes. Drag & drop is supported on scheme tree, you can drag scheme into Favorite Schemes, or reorder existing favorite schemes.
 
-![Drag & Drop for Favorite Schemes](screenshots/FavoriteSchemes_DragDrop.png)
+![Drag & Drop for Favorite Schemes](screenshots/FavoriteSchemes_DragDrop.gif)
 
 ## How to Add New Scheme
 TBD.
