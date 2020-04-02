@@ -3,24 +3,34 @@ Click menu "Schemes" ->  "Select Scheme..." or "Select Scheme" toolbar button.
 
 ![Select Scheme](screenshots/SelectScheme.png)
 
-## Customize Schemes
-Click menu "Schemes" ->  "Customize Schemes..." or "Customize Schemes" toolbar button.
-
-![Customize Schemes](screenshots/CustomizeSchemes.png)
-
-Drag & drop is supported on scheme tree, you can drag style settings (copy) to other styles.
-
 ## Favorite Schemes
 Click menu "Schemes" ->  "Favorite Schemes..."
 
 ![Favorite Schemes](screenshots/FavoriteSchemes.png)
 
-Click checkbox before each scheme to add or remove it from Favorite Schemes. Drag & drop is supported on scheme tree, you can drag scheme into Favorite Schemes, or reorder existing favorite schemes.
+When "Auto-select by filename extension." is enabled, filename extension is matched in following order:
+1. Text File
+2. 2nd Text File
+3. Favorite schemes, in the order configured on this dialog
+4. Other general schemes, in alphabetical order (case insensitive) 
+
+Because Notepad2 supports many schemes, some of them you may never use, it's better to select your own favorite schemes (maximum 31). You can click checkbox before each scheme to add or remove it from Favorite Schemes.
+
+Drag & drop is supported on scheme tree, you can drag schemes into Favorite Schemes, or reorder existing favorite schemes by drag & drop.
 
 ![Drag & Drop for Favorite Schemes](screenshots/FavoriteSchemes_DragDrop.gif)
 
-### Scheme Style Format
+## Customize Schemes
+Click menu "Schemes" ->  "Customize Schemes..." or "Customize Schemes" toolbar button.
+
+![Customize Schemes](screenshots/CustomizeSchemes.png)
+
+Drag & drop is supported on scheme tree, you can copy style settings to other styles by drag & drop.
+
+## Scheme Style Format
 TBD.
+
+## Global Styles
 
 ## How to Add New Scheme
 TBD.
