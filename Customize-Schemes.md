@@ -1,10 +1,10 @@
 ## Select Scheme
-Click menu "Schemes" ->  "Select Scheme...".
+Click menu "Schemes" ->  "Select Scheme..." or "Select Scheme" toolbar button.
 
 ![Select Scheme](screenshots/SelectScheme.png)
 
 ## Customize Schemes
-Click menu "Schemes" ->  "Customize Schemes..."
+Click menu "Schemes" ->  "Customize Schemes..." or "Customize Schemes" toolbar button.
 
 ![Customize Schemes](screenshots/CustomizeSchemes.png)
 
