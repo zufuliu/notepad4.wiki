@@ -31,6 +31,7 @@ Drag & drop is supported on scheme tree, you can copy style settings to other st
 TBD.
 
 ## Global Styles
+TBD.
 
 ## How to Add New Scheme
 TBD.
