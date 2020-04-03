@@ -33,19 +33,28 @@ TBD.
 | --- | -- |
 
 ## Global Styles
-TBD.
-
 | Style| Description |
 | --- | -- |
 | Default Code Style | -- |
 | Default Text Style | -- |
-| Margin and Line Number | -- |
-| Margin and Line Number | -- |
-| Margin and Line Number | -- |
-| Margin and Line Number | -- |
-| Margin and Line Number | -- |
-| Margin and Line Number | -- |
-| Margin and Line Number | -- |
+| Margin and Line Number | Style for line number margin. |
+| Matching Brace | Style for paired braces, brackets or angles. |
+| Matching Brace Error | Style for unpaired braces, brackets or angles. |
+| Control Character | Set font size for control character (drawn as white on black). |
+| Indentation Guide | Set foreground color indentation guide dash line. |
+| Selected Text | -- |
+| Whitespace | Set size and foreground color for space (drawn as dot) and tab (drawn as right arrow). |
+| Current Line | -- |
+| Caret | Set foreground color for caret. Caret style is set via View -> Caret Style. |
+| Long Line Marker | Set foreground and background colors for long line marker. |
+| Extra Line Spacing | Set extra ascent to `size - size/2`, extra descent to `size/2`. |
+| Folding Marker | -- |
+| Mark Occurrences | -- |
+| Fold Ellipsis | Style for ellipsis draw after code folding. |
+| IME Indicator | Set foreground color for inline IME indicators.  |
+| Bookmark | -- |
+| CallTips | -- |
+
 ## How to Add New Scheme
 TBD.
 
