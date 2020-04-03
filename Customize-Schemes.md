@@ -40,14 +40,14 @@ TBD.
 | Margin and Line Number | Style for line number margin. |
 | Matching Brace | Style for paired braces, brackets or angles. |
 | Matching Brace Error | Style for unpaired braces, brackets or angles. |
-| Control Character | Set font size for control character (drawn as white on black). |
+| Control Character | Set font size for control character (drawn as white on black or black on white based on default foreground and background colors.). |
 | Indentation Guide | Set foreground color indentation guide dash line. |
 | Selected Text | -- |
 | Whitespace | Set size and foreground color for space (drawn as dot) and tab (drawn as right arrow). |
 | Current Line | -- |
 | Caret | Set foreground color for caret. Caret style is set via View -> Caret Style. |
 | Long Line Marker | Set foreground and background colors for long line marker. |
-| Extra Line Spacing | Set extra ascent to `size - size/2`, extra descent to `size/2`. This setting is not applied for ANSI Art. |
+| Extra Line Spacing | Set extra ascent to `size - size/2`, extra descent to `size/2`. This setting has no effect for ANSI Art. |
 | Folding Marker | -- |
 | Mark Occurrences | -- |
 | Fold Ellipsis | Style for ellipsis draw after code folding. |
