@@ -47,7 +47,7 @@ TBD.
 | Current Line | -- |
 | Caret | Set foreground color for caret. Caret style is set via View -> Caret Style. |
 | Long Line Marker | Set foreground and background colors for long line marker. |
-| Extra Line Spacing | Set extra ascent to `size - size/2`, extra descent to `size/2`. |
+| Extra Line Spacing | Set extra ascent to `size - size/2`, extra descent to `size/2`. This setting is not applied for ANSI Art. |
 | Folding Marker | -- |
 | Mark Occurrences | -- |
 | Fold Ellipsis | Style for ellipsis draw after code folding. |
