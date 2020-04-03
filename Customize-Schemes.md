@@ -4,7 +4,7 @@ Click menu "Schemes" ->  "Select Scheme..." or "Select Scheme" toolbar button.
 ![Select Scheme](screenshots/SelectScheme.png)
 
 ## Favorite Schemes
-Click menu "Schemes" ->  "Favorite Schemes..."
+Click menu "Schemes" ->  "Favorite Schemes...".
 
 ![Favorite Schemes](screenshots/FavoriteSchemes.png)
 
@@ -29,10 +29,23 @@ Drag & drop is supported on scheme tree, you can copy style settings to other st
 
 ## Scheme Style Format
 TBD.
+| Style| Description |
+| --- | -- |
 
 ## Global Styles
 TBD.
 
+| Style| Description |
+| --- | -- |
+| Default Code Style | -- |
+| Default Text Style | -- |
+| Margin and Line Number | -- |
+| Margin and Line Number | -- |
+| Margin and Line Number | -- |
+| Margin and Line Number | -- |
+| Margin and Line Number | -- |
+| Margin and Line Number | -- |
+| Margin and Line Number | -- |
 ## How to Add New Scheme
 TBD.
 
