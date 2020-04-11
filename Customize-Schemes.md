@@ -28,7 +28,7 @@ Click menu "Schemes" ->  "Customize Schemes..." or "Customize Schemes" toolbar b
 Drag & drop is supported on scheme tree, you can copy style settings to other styles by drag & drop.
 
 ## Scheme Style Format
-The "Style format" text on Customize Schemes is copyable.
+The "Style format" text on Customize Schemes dialog is copyable.
 ```
 Style format:
 	font:Name; size:[+|-]nn.mm; weight:nnn; bold; italic; underline; strike;
@@ -36,7 +36,7 @@ Style format:
 	fore:#ffffff; back:#bbbbbb; alpha:aa; outline:aa; eolfilled;
 ```
 
-| Style| Description |
+| Property | Description |
 | --- | -- |
 | font<sup>[1]</sup> | case insensitive font face name like `Source Code Pro Semibold` or `DejaVu Serif Condensed`. |
 | size<sup>[1]</sup> | font size in point like 11.5. When prefixed by plus or minus sign, the value is a relative value to font size set in scheme's Default style. See below for other meanings in global styles. |
@@ -50,13 +50,18 @@ Style format:
 | case | force text to displayed in specific case. e.g. SQL scheme can set `case:Upper` to Keyword style to display keywords in upper case. |
 | fore<sup>[2]</sup> | text foreground color. See below for other usage in global styles. |
 | back<sup>[2]</sup> | text background color. See below for other usage in global styles. |
-| alpha<sup>[3]</sup> | color transparency alpha in [0, 256]. See below for other usage in global styles. |
-| outline<sup>[3]</sup> | indicator outline transparency alpha in [0, 256]. See below for other usage in global styles. |
+| alpha<sup>[3]</sup> | color transparency in [0, 256]. See below for other usage in global styles. |
+| outline<sup>[3]</sup> | indicator outline transparency in [0, 256]. See below for other usage in global styles. |
 | eolfilled | color background to right edge (near scroll bar) of editor window. Only a few styles support this property. |
 
 * [1] values for these basic font properties are set automatically after choosing a font.
 * [2] color value is in hexadecimal format `#RRGGBB`, and is set automatically after pick a color.
-* [3] transparency alpha value is between 0 (completely transparent) and 255 (opaque); 256 is for no transparency.
+* [3] transparency value is between 0 (completely transparent) and 255 (opaque); 256 is for no transparency.
+* [4] property name is case sensitive, must in lower case.
+
+### Style Groups
+* Font Styles: font, size, weight, bold, italic, underline, strike, charset, locale; Font quality is set via `View -> Font Quality`, default is ClearType.
+* Indicator Styles: fore, alpha, outline. Indicator is draw over or under text, `fore` and `alpha` set the foreground color and transparency; `outline` set the transparency for outline (border).
 
 ## Global Styles
 Styles are applied in inherited order:
@@ -71,22 +76,22 @@ Following table shows global styles, individual styles are defined by it's lexer
 | Default Code Style | global style when `Scheme > Use Default Code Style` is checked. |
 | Default Text Style | global style when `Scheme > Use Default Code Style` is not checked. |
 | Margin and Line Number | Style (font styles, foreground and background colors) for line number margin. |
-| Matching Brace | Indicator styles (fore, alpha, outline) for paired braces, brackets or angles. |
-| Matching Brace Error | Indicator styles (fore, alpha, outline) for unpaired braces, brackets or angles. |
-| Control Character | Set font size for control character (drawn with inverted text/background color, e.g. white on black or black on white based on theme.). |
-| Indentation Guide | Set foreground and background colors indentation guide dash line. |
+| Matching Brace | Indicator styles for paired braces, brackets or angles. |
+| Matching Brace Error | Indicator styles for unpaired braces, brackets or angles. |
+| Control Character | Set font styles for control character (drawn with inverted text and background color, e.g. white on black or black on white based on theme.). |
+| Indentation Guide | Set foreground and background colors for indentation guide dash line. |
 | Selected Text | -- |
 | Whitespace | Set size (in pixel), foreground and background colors for space (drawn as dot) and tab (drawn as right arrow). The foreground color is also used to draw line warp symbol. |
 | Current Block | set foreground color for current block highlighting on folding margin, default is red. |
 | Current Line | -- |
-| Caret | `fore` set foreground color for main caret. `back` set foreground color for additional caret in multi-selection. Caret style is set via View -> Caret Style. |
+| Caret | `fore` set foreground color for main caret. `back` set foreground color for additional caret in multi-selection. Caret style is set via `View -> Caret Style`. |
 | Long Line Marker | Set foreground and background colors for long line marker. |
 | Extra Line Spacing | size in pixel, set extra ascent to `size - size/2`, extra descent to `size/2`. |
-| Folding Marker | -- |
-| Mark Occurrences | -- |
-| Fold Ellipsis | Style for ellipsis draw after code folding. |
+| Folding Marker | `fore` set line color, `back` set fill color for plus/minus box. |
+| Mark Occurrences | Indicator styles. |
+| Fold Ellipsis | Style for ellipsis draw after folded text. |
 | IME Indicator | Set foreground color for inline IME indicators.  |
-| Bookmark | -- |
+| Bookmark | `fore` set bookmark color on bookmark margin; `back` and `alpha` set bookmark background color and transparency when bookmark margin is hidden. |
 | CallTip | Styles for CallTip. CallTip (function, variables, etc.) is not yet implemented, currently used for notifications like a binary file is accidentally opened. |
 
 ## How to Add New Scheme
