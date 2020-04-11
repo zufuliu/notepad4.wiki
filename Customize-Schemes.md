@@ -39,7 +39,7 @@ Style format:
 | Property | Description |
 | --- | -- |
 | font<sup>[1]</sup> | case insensitive font face name like `Source Code Pro Semibold` or `DejaVu Serif Condensed`. |
-| size<sup>[1]</sup> | font size in point like 11.5. When prefixed by plus or minus sign, the value is a relative value to font size set in scheme's Default style. See below for other meanings in global styles. |
+| size<sup>[1]</sup> | font size in point like 11.5. When prefixed by plus or minus sign, the value is a relative value to font size set in scheme's Default style. See below for other usages in global styles. |
 | weight<sup>[1]</sup> | font weight. see `lfWeight` at https://docs.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-logfonta for typical values (some of them don't apply to CJK fonts). |
 | bold<sup>[1]</sup> | bold font weight, equals to `weight:700`. |
 | italic<sup>[1]</sup> | italic font style. |
@@ -48,9 +48,9 @@ Style format:
 | charset<sup>[1]</sup> | font character set, default to `DEFAULT_CHARSET`. See `lfCharSet` at https://docs.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-logfonta |
 | locale | case insensitive [locale name](https://docs.microsoft.com/en-us/windows/win32/intl/locale-names) like `zh-CN`, `zh-TW`, `ja-JP`, `ko-KR`, etc. Used in Direct2D mode for [language dependent glyphs](https://linguistics.stackexchange.com/questions/12251/language-dependent-glyphs-other-than-cjk), default to current user default locale. Noticeable usage is to view document contains [CJK characters](http://en.wikipedia.org/wiki/Han_unification) with appropriate glyphs in specific locale other than current locale. |
 | case | force text to displayed in specific case. e.g. SQL scheme can set `case:Upper` to Keyword style to display keywords in upper case. |
-| fore<sup>[2]</sup> | text foreground color. See below for other usage in global styles. |
-| back<sup>[2]</sup> | text background color. See below for other usage in global styles. |
-| alpha<sup>[3]</sup> | color transparency in [0, 256]. See below for other usage in global styles. |
+| fore<sup>[2]</sup> | text foreground color. See below for other usages in global styles. |
+| back<sup>[2]</sup> | text background color. See below for other usages in global styles. |
+| alpha<sup>[3]</sup> | color transparency in [0, 256]. See below for other usages in global styles. |
 | outline<sup>[3]</sup> | indicator outline transparency in [0, 256]. See below for other usage in global styles. |
 | eolfilled | color background to right edge (near scroll bar) of editor window. Only a few styles support this property. |
 
@@ -60,9 +60,9 @@ Style format:
 * [4] property name is case sensitive, must in lower case.
 
 ### Style Groups
-1. Font Styles: `font`, `size`, `weight`, `bold`, `italic`, `underline`, `strike`, `charset`, `locale`.
+1. Font Styles: `font`, `size`, `weight`, `bold`, `italic`, `underline`, `strike`, `charset` and `locale`.
 Font quality is set via `View -> Font Quality`, default is ClearType.
-2. Indicator Styles: `fore`, `alpha`, `outline`.
+2. Indicator Styles: `fore`, `alpha` and `outline`.
 Indicator is draw over or under text, `fore` and `alpha` set the foreground color and transparency; `outline` set the transparency for outline (border).
 
 ## Global Styles
@@ -75,8 +75,8 @@ Following table shows global styles, individual styles are defined by it's lexer
 
 | Style| Description |
 | --- | -- |
-| Default Code Style | global style when `Scheme -> Use Default Code Style` is checked. |
-| Default Text Style | global style when `Scheme -> Use Default Code Style` is not checked. |
+| Default Code Style | Uses as global style when `Scheme -> Use Default Code Style` is checked. |
+| Default Text Style | Used as global style when `Scheme -> Use Default Code Style` is not checked. |
 | Margin and Line Number | Styles (font styles, foreground and background colors) for line number margin. |
 | Matching Brace | Indicator styles for paired braces, brackets or angles. |
 | Matching Brace Error | Indicator styles for unpaired braces, brackets or angles. |
@@ -86,7 +86,7 @@ Following table shows global styles, individual styles are defined by it's lexer
 | Whitespace | Set size (in pixel), foreground and background colors for space (drawn as dot) and tab (drawn as right arrow). The foreground color is also used to draw line warp symbol. |
 | Current Block | set line color for current block highlighting on folding margin, default is red. |
 | Current Line | `back` and `alpha` set current line background color and transparency when `View -> Highlight Line -> Background Color` is checked; `size`, `fore` and `outline` set outline frame size, color and transparency when `View -> Highlight Line -> Outline Frame` is checked. |
-| Caret | `fore` set foreground color for main caret. `back` set foreground color for additional caret in multiple selections. Caret styles are set via `View -> Caret Style`. |
+| Caret | `fore` set foreground color for main caret. `back` set foreground color for additional caret in multiple selections. Caret styles are set via `View -> Caret Style`. Caret blink time can be configured by `CaretBlinkPeriod` property (in milliseconds) in `Settings` section in *Notepad2.ini*; when the value is negative, system default blink time will be used; when it's zero, caret will not blinking; when the value is positive, caret will blinking with this value as period. |
 | Long Line Marker | `fore` set foreground when `Show edge line` is enabled on long line settings dialog. `back` set background color when `Change background color` is enabled. |
 | Extra Line Spacing | size in pixel, set extra ascent to `size - size/2`, extra descent to `size/2`. |
 | Folding Marker | `fore` set line color, `back` set fill color for plus/minus box. |
