@@ -38,21 +38,23 @@ Style format:
 
 | Style| Description |
 | --- | -- |
-| font | font face name, auto set after choosing font. |
-| size | font size in point like 11.5, auto set after choosing font. When prefixed by plus or minus sign, the value is a relative value to font size set in scheme's Default style. See below for other meanings in global styles. |
-| weight | font weight, auto set after choosing font. see `lfWeight` at https://docs.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-logfonta for typical values (some of them don't apply to CJK fonts). |
-| bold | bold font, auto set after choosing font, equals to `weight:700`. |
-| italic | italic font style, auto set after choosing font. |
-| underline | underline font style, auto set after choosing font. |
-| strike | strike through font style, auto set after choosing font. |
-| charset | font character set, auto set after choosing font. See `lfCharSet` at https://docs.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-logfonta |
-| locale | -- |
+| font<sup>[1]</sup> | case insensitive font face name like `Source Code Pro Semibold` or `DejaVu Serif Condensed`. |
+| size<sup>[1]</sup> | font size in point like 11.5. When prefixed by plus or minus sign, the value is a relative value to font size set in scheme's Default style. See below for other meanings in global styles. |
+| weight<sup>[1]</sup> | font weight. see `lfWeight` at https://docs.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-logfonta for typical values (some of them don't apply to CJK fonts). |
+| bold<sup>[1]</sup> | bold font weight, equals to `weight:700`. |
+| italic<sup>[1]</sup> | italic font style. |
+| underline<sup>[1]</sup> | underline font style. |
+| strike<sup>[1]</sup> | strike through font style. |
+| charset<sup>[1]</sup> | font character set, default to `DEFAULT_CHARSET`. See `lfCharSet` at https://docs.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-logfonta |
+| locale | case insensitive [locale name](https://docs.microsoft.com/en-us/windows/win32/intl/locale-names) like `zh-CN`, `zh-TW`, `ja-JP`, `ko-KR`, etc. Used in Direct2D mode for [language dependent glyphs](https://linguistics.stackexchange.com/questions/12251/language-dependent-glyphs-other-than-cjk), default to current user default locale. Noticeable usage is to view document contains [CJK characters](http://en.wikipedia.org/wiki/Han_unification) with appropriate glyphs in specific locale other than current locale. |
 | case | -- |
 | fore | -- |
 | back | -- |
 | alpha | -- |
 | outline | -- |
 | eolfilled | -- |
+
+[1]: value for these basic font attributes is auto set after choosing font.
 
 ## Global Styles
 Styles are applied in inherited order:
