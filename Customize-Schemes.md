@@ -38,13 +38,13 @@ Style format:
 
 | Property | Description |
 | --- | -- |
-| font<sup>[1]</sup> | case insensitive font face name like `Source Code Pro Semibold` or `DejaVu Serif Condensed`. |
+| font<sup>[1]</sup> | case insensitive font face name like `Source Code Pro Semibold` or `DejaVu Serif Condensed`. `$(Code)` and `$(Text)` can be used to refer global default font set in `Default Code Style` and `Default Code Style`. |
 | size<sup>[1]</sup> | font size in point like 11.5. When prefixed by plus or minus sign, the value is a relative value to font size set in scheme's Default style. See below for other usages in global styles. |
 | weight<sup>[1]</sup> | font weight. see `lfWeight` at https://docs.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-logfonta for typical values (some of them don't apply to CJK fonts). |
 | bold<sup>[1]</sup> | bold font weight, equals to `weight:700`. |
 | italic<sup>[1]</sup> | italic font style. |
 | underline<sup>[1]</sup> | underline font style. |
-| strike<sup>[1]</sup> | strike through font style. |
+| strike<sup>[1]</sup> | strike through font style. Ignored when `underline` is also set. |
 | charset<sup>[1]</sup> | font character set, default to `DEFAULT_CHARSET`. See `lfCharSet` at https://docs.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-logfonta |
 | locale | case insensitive [locale name](https://docs.microsoft.com/en-us/windows/win32/intl/locale-names) like `zh-CN`, `zh-TW`, `ja-JP`, `ko-KR`, etc. Used in Direct2D mode for [language dependent glyphs](https://linguistics.stackexchange.com/questions/12251/language-dependent-glyphs-other-than-cjk), default to current user default locale. Noticeable usage is to view document contains [CJK characters](http://en.wikipedia.org/wiki/Han_unification) with appropriate glyphs in specific locale other than current locale. |
 | case | force text to displayed in specific case. e.g. SQL scheme can set `case:Upper` to Keyword style to display keywords in upper case. |
@@ -75,7 +75,7 @@ Following table shows global styles, individual styles are defined by it's lexer
 
 | Style| Description |
 | --- | -- |
-| Default Code Style | Uses as global style when `Scheme -> Use Default Code Style` is checked. |
+| Default Code Style | Used as global style when `Scheme -> Use Default Code Style` is checked. |
 | Default Text Style | Used as global style when `Scheme -> Use Default Code Style` is not checked. |
 | Margin and Line Number | Styles (font styles, foreground and background colors) for line number margin. |
 | Matching Brace | Indicator styles for paired braces, brackets or angles. |
