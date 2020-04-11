@@ -38,14 +38,14 @@ Style format:
 
 | Property | Description |
 | --- | -- |
-| font<sup>[1]</sup> | case insensitive font face name like `Source Code Pro Semibold` or `DejaVu Serif Condensed`. `$(Code)` and `$(Text)` can be used to refer global default font set in `Default Code Style` and `Default Code Style`. |
+| font<sup>[1]</sup> | case insensitive font face name like `Source Code Pro Semibold` or `DejaVu Serif Condensed`. `$(Code)` and `$(Text)` can be used to refer global default font set in `Default Code Style` and `Default Text Style`. |
 | size<sup>[1]</sup> | font size in point like 11.5. When prefixed by plus or minus sign, the value is a relative value to font size set in scheme's Default style. See below for other usages in global styles. |
 | weight<sup>[1]</sup> | font weight. see `lfWeight` at https://docs.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-logfonta for typical values (some of them don't apply to CJK fonts). |
 | bold<sup>[1]</sup> | bold font weight, equals to `weight:700`. |
 | italic<sup>[1]</sup> | italic font style. |
 | underline<sup>[1]</sup> | underline font style. |
-| strike<sup>[1]</sup> | strike through font style. Ignored when `underline` is also set. |
-| charset<sup>[1]</sup> | font character set, default to `DEFAULT_CHARSET`. See `lfCharSet` at https://docs.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-logfonta |
+| strike<sup>[1]</sup> | strike through font style. Strike through is ignored when `underline` is also set. |
+| charset<sup>[1]</sup> | [font character set](https://docs.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-logfonta), default to `DEFAULT_CHARSET`. ⚠*WARNING: set `charset` to character set other than `DEFAULT_CHARSET` may cause strange behavior or data loss when document encoding is ANSI.* |
 | locale | case insensitive [locale name](https://docs.microsoft.com/en-us/windows/win32/intl/locale-names) like `zh-CN`, `zh-TW`, `ja-JP`, `ko-KR`, etc. Used in Direct2D mode for [language dependent glyphs](https://linguistics.stackexchange.com/questions/12251/language-dependent-glyphs-other-than-cjk), default to current user default locale. Noticeable usage is to view document contains [CJK characters](http://en.wikipedia.org/wiki/Han_unification) with appropriate glyphs in specific locale other than current locale. |
 | case | force text to displayed in specific case. e.g. SQL scheme can set `case:Upper` to Keyword style to display keywords in upper case. |
 | fore<sup>[2]</sup> | text foreground color. See below for other usages in global styles. |
@@ -94,7 +94,7 @@ Following table shows global styles, individual styles are defined by it's lexer
 | Fold Ellipsis | Styles for ellipsis draw after folded text. |
 | IME Indicator | Set foreground color for inline IME indicators.  |
 | Bookmark | `fore` set bookmark symbol color on bookmark margin; `back` and `alpha` set background color and transparency for bookmarked lines when bookmark margin is hidden. |
-| CallTip | Styles for CallTip. CallTip (function, variables, etc.) is not yet implemented, currently used for notifications like a binary file is accidentally opened. |
+| CallTip | Styles for CallTip. CallTip (function, variables, etc.) is not yet implemented, currently used for notifications like the notification when a binary file is accidentally opened. |
 
 ## How to Add New Scheme
 TBD.
