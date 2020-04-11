@@ -47,14 +47,16 @@ Style format:
 | strike<sup>[1]</sup> | strike through font style. |
 | charset<sup>[1]</sup> | font character set, default to `DEFAULT_CHARSET`. See `lfCharSet` at https://docs.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-logfonta |
 | locale | case insensitive [locale name](https://docs.microsoft.com/en-us/windows/win32/intl/locale-names) like `zh-CN`, `zh-TW`, `ja-JP`, `ko-KR`, etc. Used in Direct2D mode for [language dependent glyphs](https://linguistics.stackexchange.com/questions/12251/language-dependent-glyphs-other-than-cjk), default to current user default locale. Noticeable usage is to view document contains [CJK characters](http://en.wikipedia.org/wiki/Han_unification) with appropriate glyphs in specific locale other than current locale. |
-| case | -- |
-| fore | -- |
-| back | -- |
-| alpha | -- |
-| outline | -- |
-| eolfilled | -- |
+| case | force text to displayed in specific case. e.g. SQL scheme can set `case:Upper` to Keyword style to display keywords in upper case. |
+| fore<sup>[2]</sup> | text foreground color. See below for other usage in global styles. |
+| back<sup>[2]</sup> | text background color. See below for other usage in global styles. |
+| alpha<sup>[3]</sup> | color transparency alpha in [0, 256]. See below for other usage in global styles. |
+| outline<sup>[3]</sup> | indicator outline transparency alpha in [0, 256]. See below for other usage in global styles. |
+| eolfilled | color background to right edge (near scroll bar) of editor window. Only a few styles support this property. |
 
-[1]: value for these basic font attributes is auto set after choosing font.
+* [1] values for these basic font properties are set automatically after choosing a font.
+* [2] color value is in hexadecimal format `#RRGGBB`, and is set automatically after pick a color.
+* [3] transparency alpha value is between 0 (completely transparent) and 255 (opaque); 256 is for no transparency.
 
 ## Global Styles
 Styles are applied in inherited order:
@@ -66,25 +68,26 @@ Following table shows global styles, individual styles are defined by it's lexer
 
 | Style| Description |
 | --- | -- |
-| Default Code Style | global styles when `Scheme > Use Default Code Style` is checked. |
-| Default Text Style | global styles when `Scheme > Use Default Code Style` is not checked. |
-| Margin and Line Number | Style for line number margin. |
-| Matching Brace | Style for paired braces, brackets or angles. |
-| Matching Brace Error | Style for unpaired braces, brackets or angles. |
-| Control Character | Set font size for control character (drawn as white on black or black on white based on default foreground and background colors.). |
-| Indentation Guide | Set foreground color indentation guide dash line. |
+| Default Code Style | global style when `Scheme > Use Default Code Style` is checked. |
+| Default Text Style | global style when `Scheme > Use Default Code Style` is not checked. |
+| Margin and Line Number | Style (font styles, foreground and background colors) for line number margin. |
+| Matching Brace | Indicator styles (fore, alpha, outline) for paired braces, brackets or angles. |
+| Matching Brace Error | Indicator styles (fore, alpha, outline) for unpaired braces, brackets or angles. |
+| Control Character | Set font size for control character (drawn with inverted text/background color, e.g. white on black or black on white based on theme.). |
+| Indentation Guide | Set foreground and background colors indentation guide dash line. |
 | Selected Text | -- |
-| Whitespace | Set size and foreground color for space (drawn as dot) and tab (drawn as right arrow). |
+| Whitespace | Set size (in pixel), foreground and background colors for space (drawn as dot) and tab (drawn as right arrow). The foreground color is also used to draw line warp symbol. |
+| Current Block | set foreground color for current block highlighting on folding margin, default is red. |
 | Current Line | -- |
-| Caret | Set foreground color for caret. Caret style is set via View -> Caret Style. |
+| Caret | `fore` set foreground color for main caret. `back` set foreground color for additional caret in multi-selection. Caret style is set via View -> Caret Style. |
 | Long Line Marker | Set foreground and background colors for long line marker. |
-| Extra Line Spacing | Set extra ascent to `size - size/2`, extra descent to `size/2`. This setting has no effect for ANSI Art. |
+| Extra Line Spacing | size in pixel, set extra ascent to `size - size/2`, extra descent to `size/2`. |
 | Folding Marker | -- |
 | Mark Occurrences | -- |
 | Fold Ellipsis | Style for ellipsis draw after code folding. |
 | IME Indicator | Set foreground color for inline IME indicators.  |
 | Bookmark | -- |
-| CallTips | -- |
+| CallTip | Styles for CallTip. CallTip (function, variables, etc.) is not yet implemented, currently used for notifications like a binary file is accidentally opened. |
 
 ## How to Add New Scheme
 TBD.
