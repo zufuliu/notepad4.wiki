@@ -60,8 +60,10 @@ Style format:
 * [4] property name is case sensitive, must in lower case.
 
 ### Style Groups
-* Font Styles: font, size, weight, bold, italic, underline, strike, charset, locale; Font quality is set via `View -> Font Quality`, default is ClearType.
-* Indicator Styles: fore, alpha, outline. Indicator is draw over or under text, `fore` and `alpha` set the foreground color and transparency; `outline` set the transparency for outline (border).
+1. Font Styles: `font`, `size`, `weight`, `bold`, `italic`, `underline`, `strike`, `charset`, `locale`.
+Font quality is set via `View -> Font Quality`, default is ClearType.
+2. Indicator Styles: `fore`, `alpha`, `outline`.
+Indicator is draw over or under text, `fore` and `alpha` set the foreground color and transparency; `outline` set the transparency for outline (border).
 
 ## Global Styles
 Styles are applied in inherited order:
