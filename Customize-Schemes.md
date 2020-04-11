@@ -28,15 +28,44 @@ Click menu "Schemes" ->  "Customize Schemes..." or "Customize Schemes" toolbar b
 Drag & drop is supported on scheme tree, you can copy style settings to other styles by drag & drop.
 
 ## Scheme Style Format
-TBD.
+The "Style format" text on Customize Schemes is copyable.
+```
+Style format:
+	font:Name; size:[+|-]nn.mm; weight:nnn; bold; italic; underline; strike;
+	charset:dd; locale:Name; case:[Upper|Lower|Camel];
+	fore:#ffffff; back:#bbbbbb; alpha:aa; outline:aa; eolfilled;
+```
+
 | Style| Description |
 | --- | -- |
+| font | font face name, auto set after choosing font. |
+| size | font size in point like 11.5, auto set after choosing font. When prefixed by plus or minus sign, the value is a relative value to font size set in scheme's Default style. See below for other meanings in global styles. |
+| weight | font weight, auto set after choosing font. see `lfWeight` at https://docs.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-logfonta for typical values (some of them don't apply to CJK fonts). |
+| bold | bold font, auto set after choosing font, equals to `weight:700`. |
+| italic | italic font style, auto set after choosing font. |
+| underline | underline font style, auto set after choosing font. |
+| strike | strike through font style, auto set after choosing font. |
+| charset | font character set, auto set after choosing font. See `lfCharSet` at https://docs.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-logfonta |
+| locale | -- |
+| case | -- |
+| fore | -- |
+| back | -- |
+| alpha | -- |
+| outline | -- |
+| eolfilled | -- |
 
 ## Global Styles
+Styles are applied in inherited order:
+1. One of `Default Code Style` and `Default Text Style` from `Global Styles`. 
+2. The Default style for current Scheme,
+3. Other individual styles in current scheme.
+
+Following table shows global styles, individual styles are defined by it's lexer.
+
 | Style| Description |
 | --- | -- |
-| Default Code Style | -- |
-| Default Text Style | -- |
+| Default Code Style | global styles when `Scheme > Use Default Code Style` is checked. |
+| Default Text Style | global styles when `Scheme > Use Default Code Style` is not checked. |
 | Margin and Line Number | Style for line number margin. |
 | Matching Brace | Style for paired braces, brackets or angles. |
 | Matching Brace Error | Style for unpaired braces, brackets or angles. |
