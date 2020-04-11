@@ -80,18 +80,18 @@ Following table shows global styles, individual styles are defined by it's lexer
 | Matching Brace Error | Indicator styles for unpaired braces, brackets or angles. |
 | Control Character | Set font styles for control character (drawn with inverted text and background color, e.g. white on black or black on white based on theme.). |
 | Indentation Guide | Set foreground and background colors for indentation guide dash line. |
-| Selected Text | -- |
+| Selected Text | `back` and `alpha` set background color and transparency for main selection; `fore` and `outline` set background color and transparency for additional selection in in multiple selections. `eolfilled ` is supported on this style. |
 | Whitespace | Set size (in pixel), foreground and background colors for space (drawn as dot) and tab (drawn as right arrow). The foreground color is also used to draw line warp symbol. |
 | Current Block | set foreground color for current block highlighting on folding margin, default is red. |
-| Current Line | -- |
-| Caret | `fore` set foreground color for main caret. `back` set foreground color for additional caret in multi-selection. Caret style is set via `View -> Caret Style`. |
+| Current Line | `back` and `alpha` set current line background color and transparency when `View -> Highlight Line -> Background Color` is checked; `size`, `fore` and `outline` set outline frame size, color and transparency when `View -> Highlight Line -> Outline Frame` is checked. |
+| Caret | `fore` set foreground color for main caret. `back` set foreground color for additional caret in multiple selections. Caret style is set via `View -> Caret Style`. |
 | Long Line Marker | Set foreground and background colors for long line marker. |
 | Extra Line Spacing | size in pixel, set extra ascent to `size - size/2`, extra descent to `size/2`. |
 | Folding Marker | `fore` set line color, `back` set fill color for plus/minus box. |
 | Mark Occurrences | Indicator styles. |
 | Fold Ellipsis | Style for ellipsis draw after folded text. |
 | IME Indicator | Set foreground color for inline IME indicators.  |
-| Bookmark | `fore` set bookmark color on bookmark margin; `back` and `alpha` set bookmark background color and transparency when bookmark margin is hidden. |
+| Bookmark | `fore` set bookmark symbol color on bookmark margin; `back` and `alpha` set background color and transparency for bookmarked line when bookmark margin is hidden. |
 | CallTip | Styles for CallTip. CallTip (function, variables, etc.) is not yet implemented, currently used for notifications like a binary file is accidentally opened. |
 
 ## How to Add New Scheme
