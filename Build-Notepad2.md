@@ -23,7 +23,9 @@ For Visual Studio 2017 or 2019, `VS_PATH` environment variable may need manually
 ## Visual Studio and LLVM clang-cl
 Install LLVM (7.0.0 and later) from https://releases.llvm.org/ or https://llvm.org/builds/. For Visual Studio 2017 and 2019, install *LLVM for Visual Studio* from https://github.com/zufuliu/llvm-utils. Then select `LLVMDebug`, `LLVMRelease`, `AVX2LLVMDebug` or `AVX2LLVMRelease` build configuration to build. The build output directory is `build/bin/LLVM$(Configuration)/$(Platform)`.
 
-If you already installed "LLVM Compiler Toolchain" from [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=LLVMExtensions.llvm-toolchain), you can change "Platform Toolset" from "LLVM for Visual Studio 2019 (`LLVM_v142`)", "LLVM for Visual Studio 2017 (`LLVM_v141`)" or "LLVM for Visual Studio 2017 - Windows XP (`LLVM_v141_xp`)" to `LLVM` (or `LLVM (clang-cl)`) to use this extension.
+If you already installed "LLVM Compiler Toolchain" from [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=LLVMExtensions.llvm-toolchain), you can change "Platform Toolset" from "LLVM for Visual Studio 2019 (`LLVM_v142`)", "LLVM for Visual Studio 2017 (`LLVM_v141`)" or "LLVM for Visual Studio 2017 - Windows XP (`LLVM_v141_xp`)" to `LLVM` to use this extension.
+
+If you already installed "C++ Clang-cl for v142 build tools" for Visual Studio 2019, you can change "Platform Toolset" to `LLVM (clang-cl)` to use it. See the document at https://docs.microsoft.com/en-us/cpp/build/clang-support-msbuild.
 
 ## Visual Studio and Intel C++ Compiler
 Right-click "Solution 'Notepad2'" in Solution Explorer or click Visual Studio's Project menu, then click Intel Compiler -> Use Intel C++.
@@ -69,7 +71,7 @@ Clang and GCC need using `-mavx2 -mpopcnt` (see https://gcc.gnu.org/onlinedocs/g
 
 MSVC need enable `/arch:AVX2` (in project *Property Pages*, C/C++ -> Code Generation -> Enable Enhanced Instruction Set) when build for AVX2.
 
-## Old CPU without SSE2 and Windows 2000
+## Old CPU without SSE2
 [SSE2](https://en.wikipedia.org/wiki/SSE2) is introduced since Pentium 4 in 2000, [SSE](https://en.wikipedia.org/wiki/SSE) is introduced since Pentium III in 1999. If you need to use Notepad2 and matapath on system with old CPU not support them, you need to build Notepad2 and matapath manually by set `NP2_USE_SSE2` to 0 and change project files before build.
 
 ### Visual Studio Solution
@@ -82,12 +84,12 @@ Open the *Project Settings* dialog for Notepad2 and metapath, Select "Release_Wi
 
 Or you can open *Notepad2.project* and *metapath.project* using some text editor, remove `-msse2;-mfpmath=sse;` directly from the project file.
 
-### Windows 2000
+## Windows 2000
 Code before [Cleanup LoadLibrary() and GetModuleHandle() for Windows 2000](https://github.com/zufuliu/notepad2/commit/69fe4435b0bc42910e63fa15d83e6fec4e6cb060) support build for Window 2000 (may require some tweaks). Legacy code for Windows 2000 is completely removed by commit [626becd](https://github.com/zufuliu/notepad2/commit/626becdbc1362709fa3e539954ef1a630f485289).
 
 Tweak current code for Windows 2000 need more work and test, though used Windows XP and above only function is very small.
 
 Other broken changes for Windows 2000:
 * *uxtheme.dll* (not available on Windows 2000) is directly linked instead of dynamic loaded at runtime since commit [c951b0b](https://github.com/zufuliu/notepad2/commit/c951b0b7fffc8c6137955dced69c754880e1517c).
-* [GdiAlphaBlend()](https://docs.microsoft.com/en-us/windows/desktop/api/wingdi/nf-wingdi-gdialphablend) is used other than [AlphaBlend()](https://docs.microsoft.com/en-us/windows/desktop/api/wingdi/nf-wingdi-alphablend), some old compiler (such as MinGW, see https://sourceforge.net/p/scintilla/bugs/1923/) doen't has this function in SDK headers.
+* [GdiAlphaBlend()](https://docs.microsoft.com/en-us/windows/desktop/api/wingdi/nf-wingdi-gdialphablend) is used other than [AlphaBlend()](https://docs.microsoft.com/en-us/windows/desktop/api/wingdi/nf-wingdi-alphablend), some old compiler (such as originally [MinGW](http://mingw.org/), see https://sourceforge.net/p/scintilla/bugs/1923/) may not has this function in SDK headers.
 
