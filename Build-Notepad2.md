@@ -62,7 +62,8 @@ Currently compiler supporting for C99 and C++17 (which implied C11) is required.
 
 ## SSE2 and AVX2
 Some functions (encoding validating, line endings detection, etc.) in Notepad2 are optimized for [SSE2](https://en.wikipedia.org/wiki/SSE2) and [AVX2](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions), they can be enabled by editing `scintilla\include\VectorISA.h`, and set `NP2_USE_SSE2` or `NP2_USE_AVX2` to 1.
-The AVX2 build works for Windows 7 SP1 (or Windows Server 2008 R2 SP1) and above (64-bit only), requires target CPU additional support for [POPCNT](https://en.wikipedia.org/wiki/Bit_Manipulation_Instruction_Sets).
+
+The AVX2 build works for Windows 7 SP1 (or Windows Server 2008 R2 SP1) and above (64-bit only), requires target CPU additional support for [POPCNT](https://en.wikipedia.org/wiki/Bit_Manipulation_Instruction_Sets), e.g. Intel Haswell,  Haswell E, Broadwell, Broadwell E, Skylake, Kaby Lake, Cannonlake (i.e. i3, i5, i7, i9) and later or AMD Excavator, Zen and later.
 
 Clang and GCC need using `-mavx2 -mpopcnt` (see https://gcc.gnu.org/onlinedocs/gcc/x86-Options.html) compiler options to enable full AVX2 build. `-mbmi` can also be used to get [TZCNT](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions) instead of [_BitScanForward()](https://docs.microsoft.com/en-us/cpp/intrinsics/bitscanforward-bitscanforward64).
 
