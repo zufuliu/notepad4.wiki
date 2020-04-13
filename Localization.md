@@ -9,7 +9,7 @@
   * Localize hard-coded string in version.h
   * Change `0x409` in `VALUE "Translation", 0x409, 1200` to target language id found on https://docs.microsoft.com/en-us/windows/win32/menurc/versioninfo-resource;
   * Change `0409` in `BLOCK "040904b0"` to target language id without `0x` prefix.
-* *[Optional]* you can enable `NP2_ENABLE_CUSTOMIZE_TOOLBAR_LABELS` (in Notepad2.c and metapath.c), but I think it's not useful for localized program.
+* *[Optional]* you can enable `NP2_ENABLE_CUSTOMIZE_TOOLBAR_LABELS` (in config.h), but I think it's not useful for localized program.
 * After translated all strings, build and test each program, ensure translated strings not been truncated. You may need to re-translate those long string or adjust UI control's width.
 * Fix bugs you found. It's better to make a issue when you find a bug.
 
