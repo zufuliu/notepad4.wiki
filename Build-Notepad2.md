@@ -72,7 +72,7 @@ Clang and GCC need using `-mavx2 -mpopcnt` (see https://gcc.gnu.org/onlinedocs/g
 MSVC need enable `/arch:AVX2` (in project *Property Pages*, C/C++ -> Code Generation -> Enable Enhanced Instruction Set) when build for AVX2.
 
 ## Old CPU without SSE2
-[SSE2](https://en.wikipedia.org/wiki/SSE2) is introduced since Pentium 4 in 2000, [SSE](https://en.wikipedia.org/wiki/SSE) is introduced since Pentium III in 1999. If you need to use Notepad2 and matapath on system with old CPU not support them, you need to build Notepad2 and matapath manually by set `NP2_USE_SSE2` to 0 and change project files before build.
+[SSE2](https://en.wikipedia.org/wiki/SSE2) is introduced since Pentium 4 in 2000, [SSE](https://en.wikipedia.org/wiki/SSE) is introduced since Pentium III in 1999. If you need to use Notepad2 and matapath on system with old CPUs that do not support them, you need to build Notepad2 and matapath manually by set `NP2_USE_SSE2` to 0 and change project files before build.
 
 ### Visual Studio Solution
 Open project *Property Pages* for *Release* configuration for *Win32* platform, click "C/C++", then "Code Generation", Change "Enable Enhanced Instruction Set" to "Not Set" or "Streaming SIMD Extensions (/arch:SSE)".
