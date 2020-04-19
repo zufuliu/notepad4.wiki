@@ -68,7 +68,7 @@ Indicator is draw over or under text, `fore` and `alpha` set the foreground colo
 ## Global Styles
 Styles are applied in inherited order:
 1. One of `Default Code Style` and `Default Text Style` from `Global Styles`. 
-2. The Default style for current Scheme,
+2. The Default style for current scheme,
 3. Other individual styles in current scheme.
 
 Following table shows global styles, individual styles are defined by it's lexer.
