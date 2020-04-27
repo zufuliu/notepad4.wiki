@@ -10,6 +10,7 @@
   * Change `0x409` in `VALUE "Translation", 0x409, 1200` to target language id found on https://docs.microsoft.com/en-us/windows/win32/menurc/versioninfo-resource;
   * Change `0409` in `BLOCK "040904b0"` to target language id without `0x` prefix.
 * *[Optional]* you can enable `NP2_ENABLE_CUSTOMIZE_TOOLBAR_LABELS` (in config.h), but I think it's not useful for localized program.
+* *[Optional]* Set `NP2_ENABLE_APP_LOCALIZATION_DLL` (in config.h) to 1 to enable using external localized resource DLLs.
 * After translated all strings, build and test each program, ensure translated strings not been truncated. You may need to re-translate those long string or adjust UI control's width.
 * Fix bugs you found. It's better to make a issue when you find a bug.
 
@@ -59,5 +60,6 @@ String like `%d` or `%s` are [format specifiers](https://docs.microsoft.com/en-u
 ## Available Localization
 After you localized Notepad2 and/or metapath, you can make a new issue to add link for you localization to here and in readme.md.
 
-* 한국어 (Korean) localization at https://teus.me/category/IT/Notepad2
-* 简体中文 (Simplified Chinese) localization at https://github.com/zufuliu/notepad2/tree/master/locale/zh-Hans
+* 한국어 at https://teus.me/category/IT/Notepad2
+* 简体中文 at https://github.com/zufuliu/notepad2/tree/master/locale/zh-Hans
+* 繁體中文 at https://github.com/zufuliu/notepad2/tree/master/locale/zh-Hant
