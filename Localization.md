@@ -1,6 +1,7 @@
 ## Localization Step
 * Read how to [Build Notepad2 and metapath](https://github.com/zufuliu/notepad2/wiki/Build-Notepad2).
 * Read the document for [Resource Files](https://docs.microsoft.com/en-us/windows/win32/menurc/about-resource-files).
+* 🙏 *[Recommend]* Set `NP2_ENABLE_APP_LOCALIZATION_DLL` (in config.h) to 1 to enable using external localized resource DLLs. Please open a new issue when you want to localize for a new language, I will add required files in https://github.com/zufuliu/notepad2/tree/master/locale folder.
 * Change language `LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US` to [target language](https://docs.microsoft.com/en-us/windows/win32/menurc/language-statement).
 * DON'T change the code page (`#pragma code_page(65001)`) to [target code page](https://docs.microsoft.com/en-us/windows/win32/menurc/pragma-directives) like `#pragma code_page(1252)`. The file MUST be saved in UTF-8 (without BOM). Some notes:
   * Visual C++'s [rc.exe](https://docs.microsoft.com/en-us/windows/win32/menurc/resource-compiler) supports ANSI, UTF-8 (without BOM), UTF-16LE (with BOM), while GCC's [windres.exe](https://sourceware.org/binutils/docs/binutils/windres.html) supports ANSI, UTF-8 (with or without BOM). For portable reason, it's not suggested to save file in ANSI encoding.
@@ -10,7 +11,6 @@
   * Change `0x409` in `VALUE "Translation", 0x409, 1200` to target language id found on https://docs.microsoft.com/en-us/windows/win32/menurc/versioninfo-resource;
   * Change `0409` in `BLOCK "040904b0"` to target language id without `0x` prefix.
 * *[Optional]* you can enable `NP2_ENABLE_CUSTOMIZE_TOOLBAR_LABELS` (in config.h), but I think it's not useful for localized program.
-* *[Optional]* Set `NP2_ENABLE_APP_LOCALIZATION_DLL` (in config.h) to 1 to enable using external localized resource DLLs.
 * After translated all strings, build and test each program, ensure translated strings not been truncated. You may need to re-translate those long string or adjust UI control's width.
 * Fix bugs you found. It's better to make a issue when you find a bug.
 
