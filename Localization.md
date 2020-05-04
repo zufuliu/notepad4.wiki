@@ -37,7 +37,7 @@ BEGIN
     // string table for styles, see EditLexers/EditStyleX.h
     NP2STYLE_MarginLineNumber   "Margin and Line Number"
     // others
-    NP2STYLE_CallTips           "CallTips"
+    NP2STYLE_CallTip            "CallTip"
 
     NP2STYLE_Default            "Default"
     NP2STYLE_Comment            "Comment"
@@ -61,6 +61,7 @@ String like `%d` or `%s` are [format specifiers](https://docs.microsoft.com/en-u
 ## Available Localization
 After you localized Notepad2 and/or metapath, you can make a new issue to add link for you localization to here and in readme.md.
 
-* 한국어 at https://teus.me/category/IT/Notepad2
 * 简体中文 at https://github.com/zufuliu/notepad2/tree/master/locale/zh-Hans
 * 繁體中文 at https://github.com/zufuliu/notepad2/tree/master/locale/zh-Hant
+* 日本語 at https://github.com/maboroshin/notepad2
+* 한국어 at https://teus.me/category/IT/Notepad2
