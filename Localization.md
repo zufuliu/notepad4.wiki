@@ -25,7 +25,7 @@
 
 STRINGTABLE
 BEGIN
-    // string table for lexers
+    // string table for lexers,see EditLexer.h
     NP2LEX_TEXTFILE             "Text File"
     NP2LEX_CPP                  "C/C++ Source"
     // others
