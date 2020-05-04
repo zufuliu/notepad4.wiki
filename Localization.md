@@ -15,7 +15,7 @@
 * Fix bugs you found. It's better to make a issue when you find a bug.
 
 ## Localize Lexer and Style Names
-* *[Optional]* enable `NP2_ENABLE_LEXER_NAME_LOCALIZATION` and/or `NP2_ENABLE_STYLE_NAME_LOCALIZATION` (in config.h), add string table for lexers and styles with corresponding resource id like `NP2LEX_CPP` (in EditLexer.h) or `NP2STYLE_Keyword` (in EditStyle.h). EditLexer.h contains all lexer name, EditStyleX.h contains all style name.
+* *[Optional]* enable `NP2_ENABLE_LEXER_NAME_LOCALIZE` and/or `NP2_ENABLE_STYLE_NAME_LOCALIZE` (in config.h), add string table for lexers and styles with corresponding resource id like `NP2LEX_CPP` (in EditLexer.h) or `NP2STYLE_Keyword` (in EditStyle.h). EditLexer.h contains all lexer name, EditStyleX.h contains all style name.
 ```cpp
 // Microsoft Visual C++ generated resource script.
 //
