@@ -53,8 +53,8 @@ String like `%d` or `%s` are [format specifiers](https://docs.microsoft.com/en-u
 
 ## Locale Dependent
 * Localization for Arabic and Hebrew may need re-layout all dialogs.
+* Change some keyboard bindings according to the keyboard layout used in target locale.
 * Enable some locale-dependent settings by default. e.g.:
-  * Change some keyboard bindings according to the keyboard layout used in your locale.
   * Localization for Korean may change default caret style to line width 2 instead of line width 1.
   * Localization for Arabic and Hebrew need add code to automatically enable bidirectional or RTL layout.
 
