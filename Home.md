@@ -14,4 +14,5 @@ Contents:
 * [Notepad2 FAQs](http://www.flos-freeware.ch/doc/notepad2-FAQs.html) by Florian, may outdated.
 * [Notepad2 Development Releases FAQs](http://www.flos-freeware.ch/development-releases/notepad2-FAQs.html) by Florian, may outdated.
 * [Notepad2 Encoding Tutorial](http://www.flos-freeware.ch/doc/notepad2-Encoding.html) by Florian, may outdated.
+* [Notepad2 ― Replacing Windows Notepad](http://www.flos-freeware.ch/doc/notepad2-Replacement.html) by by Florian.
 
