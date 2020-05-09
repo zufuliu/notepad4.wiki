@@ -46,8 +46,6 @@ BEGIN
 END
 ```
 
-* *[Optional]* add string table for hard-coded lexers name in `Style_GetCurrentLexerName()` function (in Styles.c).
-
 ## Format Specifiers
 String like `%d` or `%s` are [format specifiers](https://docs.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-wsprintfa), don't translate them. Exchange order of format specifiers will need to change corresponding code that use the string, otherwise program may crash or produce undesired result.
 
