@@ -1,5 +1,7 @@
 ⚠*WARNING: system integration requires Administrator privileges. after run Notepad2.exe or metapath.exe as Administrator:
+	
 For Notepad2, click menu "Settngs" ->  "Advanced Settings" or "System Integration...".
+
 For metapath, open "Options", then click "Locations" (the last tab).
 
 ![System Integration](screenshots/SystemIntegration.png)
@@ -10,19 +12,19 @@ System integration is based on the article [Notepad2 ― Replacing Windows Notep
 For Notepad2, when checked, following registries are added:
 ```text
 HKEY_CLASSES_ROOT\*\shell\Notepad2
-	(Default)				REG_SZ		Edit with Notepad2
-	icon					REG_SZ		Notepad2.exe
-	command
-		(Default)			REG_SZ		"Notepad2.exe" "%1"
+    (Default)               REG_SZ      Edit with Notepad2
+    icon                    REG_SZ      Notepad2.exe
+    command
+        (Default)           REG_SZ      "Notepad2.exe" "%1"
 ```
 
 for metapath, when checked, following registries are added:
 ```text
 HKEY_CLASSES_ROOT\Folder\shell\metapath
-	(Default)				REG_SZ		Open in metapath
-	icon					REG_SZ		metapath.exe
-	command
-		(Default)			REG_SZ		"metapath.exe" "%1"
+    (Default)               REG_SZ      Open in metapath
+    icon                    REG_SZ      metapath.exe
+    command
+        (Default)           REG_SZ      "metapath.exe" "%1"
 ```
 
 where `Edit with Notepad2` or `Open in metapath` is the "Context menu text" field on System Integration dialog; Notepad2.exe or metapath.exe is the full path to Notepad2.exe or metapath.exe.
@@ -35,19 +37,19 @@ where `Edit with Notepad2` or `Open in metapath` is the "Context menu text" fiel
 For Notepad2, when checked, following registries are added:
 ```text
 HKEY_CLASSES_ROOT\Applications\Notepad2.exe
-	AppUserModelID			REG_SZ		Notepad2 Text Editor
-	FriendlyAppName			REG_SZ		Notepad2 Text Editor
-	shell\open\command
-		(Default)			REG_SZ		"Notepad2.exe" "%1"
+    AppUserModelID          REG_SZ      Notepad2 Text Editor
+    FriendlyAppName         REG_SZ      Notepad2 Text Editor
+    shell\open\command
+        (Default)           REG_SZ      "Notepad2.exe" "%1"
 ```
 
 for metapath, when checked, following registries are added:
 ```text
 HKEY_CLASSES_ROOT\Applications\metapath.exe
-	AppUserModelID			REG_SZ		metapath File Browser
-	FriendlyAppName			REG_SZ		metapath File Browser
-	shell\open\command
-		(Default)			REG_SZ		"metapath.exe" "%1"
+    AppUserModelID          REG_SZ      metapath File Browser
+    FriendlyAppName         REG_SZ      metapath File Browser
+    shell\open\command
+        (Default)           REG_SZ      "metapath.exe" "%1"
 ```
 
 where `AppUserModelID` is the `ShellAppUserModelID` preference (in `Settings2`), see https://docs.microsoft.com/en-us/windows/win32/shell/appids for the usage. `FriendlyAppName` is the localized "Application Name" field on System Integration dialog.
@@ -60,5 +62,5 @@ where `AppUserModelID` is the `ShellAppUserModelID` preference (in `Settings2`),
 For Notepad2 only, when checked, following registries are added:
 ```text
 HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Image File Execution Options\notepad.exe
-	Debugger				REG_SZ		"Notepad2.exe" /z
+    Debugger                REG_SZ      "Notepad2.exe" /z
 ```
