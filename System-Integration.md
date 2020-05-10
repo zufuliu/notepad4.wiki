@@ -1,4 +1,4 @@
-⚠WARNING: system integration requires Administrator privileges. after run Notepad2.exe or metapath.exe as Administrator:
+⚠WARNING: modify system integration requires Administrator privileges. after run Notepad2.exe or metapath.exe as Administrator:
 
 For Notepad2, click menu "Settngs" ->  "Advanced Settings" -> "System Integration...".
 
