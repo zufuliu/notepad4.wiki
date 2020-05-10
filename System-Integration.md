@@ -1,12 +1,12 @@
-⚠*WARNING: system integration requires Administrator privileges. after run Notepad2.exe or metapath.exe as Administrator:
+⚠WARNING: system integration requires Administrator privileges. after run Notepad2.exe or metapath.exe as Administrator:
 
-For Notepad2, click menu "Settngs" ->  "Advanced Settings" or "System Integration...".
+For Notepad2, click menu "Settngs" ->  "Advanced Settings" -> "System Integration...".
 
 For metapath, click context menu "Options", then click "Locations" (the last tab).
 
 ![System Integration](screenshots/SystemIntegration.png)
 
-System integration is based on the article [Notepad2 ― Replacing Windows Notepad](http://www.flos-freeware.ch/doc/notepad2-Replacement.html) by Florian, following are what each option performances.
+Following system integration are based on the article [Notepad2 ― Replacing Windows Notepad](http://www.flos-freeware.ch/doc/notepad2-Replacement.html) by Florian. See [Command Line Switches](https://github.com/zufuliu/notepad2/wiki/Command-Line-Switches) for how to configure Motepad2 as external tool for other applications.
 
 ## Add Notepad2 or metapath to Windows Explorer's Context Menu
 For Notepad2, when checked, following registries are added:
