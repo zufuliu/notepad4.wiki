@@ -1,8 +1,8 @@
 ⚠*WARNING: system integration requires Administrator privileges. after run Notepad2.exe or metapath.exe as Administrator:
-	
+
 For Notepad2, click menu "Settngs" ->  "Advanced Settings" or "System Integration...".
 
-For metapath, open "Options", then click "Locations" (the last tab).
+For metapath, click context menu "Options", then click "Locations" (the last tab).
 
 ![System Integration](screenshots/SystemIntegration.png)
 
