@@ -29,9 +29,9 @@ HKEY_CLASSES_ROOT\Folder\shell\metapath
 
 where `Edit with Notepad2` or `Open in metapath` is the "Context menu text" field on System Integration dialog; Notepad2.exe or metapath.exe is the full path to Notepad2.exe or metapath.exe.
 
-💡Note 1: official Notepad2 and Notepad2-mod adds registries to `HKEY_CLASSES_ROOT\*\shell\Notepad2.exe`, which has `.exe` suffix.
+💡Note 1: Official Notepad2 and Notepad2-mod adds registries to `HKEY_CLASSES_ROOT\*\shell\Notepad2.exe`, which has `.exe` suffix.
 
-💡Note 2: On Windows XP, app may fails to remove this integration when this option is unchecked, in this case, please run regedit.exe, manually delete `HKEY_CLASSES_ROOT\*\shell\Notepad2` or `HKEY_CLASSES_ROOT\Folder\shell\metapath`.
+💡Note 2: On Windows XP, app may fails to remove this integration when this option is unchecked, in this case, please run regedit.exe manually, delete `HKEY_CLASSES_ROOT\*\shell\Notepad2` or `HKEY_CLASSES_ROOT\Folder\shell\metapath`.
 
 ## Enable Taskbar Jump List
 For Notepad2, when checked, following registries are added:
@@ -52,11 +52,13 @@ HKEY_CLASSES_ROOT\Applications\metapath.exe
         (Default)           REG_SZ      "metapath.exe" "%1"
 ```
 
-where `AppUserModelID` is the `ShellAppUserModelID` preference (in `Settings2`), see https://docs.microsoft.com/en-us/windows/win32/shell/appids for the usage. `FriendlyAppName` is the localized "Application Name" field on System Integration dialog.
+where `AppUserModelID` is the `ShellAppUserModelID` preference (in `Settings2` section), see https://docs.microsoft.com/en-us/windows/win32/shell/appids for the usage. `FriendlyAppName` is the localized "Application Name" field on System Integration dialog.
 
-💡Note 1: Taskbar Jump List for metapath currently not work, but this option can be used to change app name for metapath's taskbar icon.
+💡Note 1: For Notepad2, enable Jump List will enable using system MRU (the `ShellUseSystemMRU` preference in `Settings2` section, default enabled).
 
-💡Note 2: On Windows XP, app may fails to remove this integration when this option is unchecked, in this case, please run regedit.exe, manually delete `HKEY_CLASSES_ROOT\Applications\Notepad2.exe` or `HKEY_CLASSES_ROOT\Applications\metapath.exe`.
+💡Note 2: Taskbar Jump List for metapath currently not work, but this option can be used to change app name for metapath's taskbar icon.
+
+💡Note 3: On Windows XP, app may fails to remove this integration when this option is unchecked, in this case, please run regedit.exe manually, delete `HKEY_CLASSES_ROOT\Applications\Notepad2.exe` or `HKEY_CLASSES_ROOT\Applications\metapath.exe`.
 
 ## Replace Windows Notepad via registry
 For Notepad2 only, when checked, following registries are added:
