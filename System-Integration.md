@@ -1,8 +1,8 @@
 ⚠WARNING: modify system integration requires Administrator privileges. after run Notepad2.exe or metapath.exe as Administrator:
 
-For Notepad2, click menu "Settngs" ->  "Advanced Settings" -> "System Integration...".
+For Notepad2, click menu "Settings" ->  "Advanced Settings" -> "System Integration...".
 
-For metapath, click context menu "Options", then click "Locations" (the last tab).
+For metapath, click context menu "Options...", then click "Locations" (the last tab).
 
 ![System Integration](screenshots/SystemIntegration.png)
 
@@ -52,7 +52,7 @@ HKEY_CLASSES_ROOT\Applications\metapath.exe
         (Default)           REG_SZ      "metapath.exe" "%1"
 ```
 
-where `AppUserModelID` is the `ShellAppUserModelID` preference (in `Settings2` section), see https://docs.microsoft.com/en-us/windows/win32/shell/appids for the usage. `FriendlyAppName` is the localized "Application Name" field on System Integration dialog.
+where `AppUserModelID` is the `ShellAppUserModelID` preference (in `Settings2` section), see https://docs.microsoft.com/en-us/windows/win32/shell/appids for the usage. `FriendlyAppName` is the "Application name" field on System Integration dialog.
 
 💡Note 1: For Notepad2, enable Jump List will enable using system MRU (the `ShellUseSystemMRU` preference in `Settings2` section, default enabled).
 
