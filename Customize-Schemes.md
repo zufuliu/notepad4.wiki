@@ -38,7 +38,7 @@ Style format:
 
 | Property | Description |
 | --- | -- |
-| font<sup>[1]</sup> | case insensitive font face name like `Source Code Pro Semibold` or `DejaVu Serif Condensed`. `$(Code)` and `$(Text)` can be used to refer global default font set in `Default Code Style` and `Default Text Style`. |
+| font<sup>[1]</sup> | case insensitive font/typeface name like `Source Code Pro Semibold` or `DejaVu Serif Condensed`. `$(Code)` and `$(Text)` can be used to refer global default font set in `Default Code Style` and `Default Text Style`. |
 | size<sup>[1]</sup> | font size in point like 11.5. When prefixed by plus or minus sign, the value is a relative value to font size set in scheme's Default style. See below for other usages in global styles. |
 | weight<sup>[1]</sup> | font weight. see `lfWeight` at https://docs.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-logfonta for typical values (some of them don't apply to CJK fonts). |
 | bold<sup>[1]</sup> | bold font weight, equals to `weight:700`. |
@@ -61,7 +61,7 @@ Style format:
 
 ### Style Groups
 1. Font Styles: `font`, `size`, `weight`, `bold`, `italic`, `underline`, `strike`, `charset` and `locale`.
-Font quality is set via `View -> Font Quality`, default is ClearType.
+Font quality is set via `Settings -> Advanced Settings -> Font Quality`, default is ClearType.
 2. Indicator Styles: `fore`, `alpha` and `outline`.
 Indicator is draw over or under text, `fore` and `alpha` set the foreground color and transparency; `outline` set the transparency for outline (border).
 
