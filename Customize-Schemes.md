@@ -38,8 +38,8 @@ Style format:
 
 | Property | Description |
 | --- | -- |
-| font<sup>[1]</sup> | case insensitive font/typeface name such as `Source Code Pro Semibold` or `DejaVu Serif Condensed`. `$(Code)` and `$(Text)` can be used to refer global default font set in `Default Code Style` and `Default Text Style`. |
-| size<sup>[1]</sup> | font size in point like 11.5. When prefixed by plus or minus sign, the value is a relative value to font size set in scheme's Default style. See below for other usages in global styles. |
+| font<sup>[1]</sup> | case insensitive font/typeface name, such as `Source Code Pro Semibold` or `DejaVu Serif Condensed`. `$(Code)` and `$(Text)` can be used to refer global default font set in `Default Code Style` and `Default Text Style`. |
+| size<sup>[1]</sup> | font size in point, such as 11.5 (on some systems, fractional font size need be typed manually). When prefixed by plus or minus sign, the value is a relative value to font size set in scheme's Default style. See below for other usages in global styles. |
 | weight<sup>[1]</sup> | font weight. see `lfWeight` at https://docs.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-logfonta for typical values (some of them don't apply to CJK fonts). |
 | bold<sup>[1]</sup> | bold font weight, equals to `weight:700`. |
 | italic<sup>[1]</sup> | italic font style. |
