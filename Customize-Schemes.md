@@ -76,7 +76,7 @@ Following table shows global styles, individual styles are defined by it's lexer
 | Style| Description |
 | --- | -- |
 | Default Code Style | Used as global style when `Scheme -> Use Default Code Style` is checked. |
-| Default Text Style | Used as global style when `Scheme -> Use Default Code Style` is not checked. |
+| Default Text Style | Used as global style when `Scheme -> Use Default Code Style` is not checked. The font is also used to print header and footer. |
 | Margin and Line Number | Styles (font styles, foreground and background colors) for line number margin. |
 | Matching Brace | Indicator styles for paired braces, brackets or angles. |
 | Matching Brace Error | Indicator styles for unpaired braces, brackets or angles. |
