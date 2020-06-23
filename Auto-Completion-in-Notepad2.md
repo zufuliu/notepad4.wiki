@@ -6,26 +6,26 @@ Open menu "Settings" -> "Auto Completion Settings".
 ![Auto Completion Settings](screenshots/AutoCompletion.png)
 
 ## Auto Indent Text
-1. Auto move caret to next line with same indentation after pressing <kbd>Enter</kbd>. If current line ends with `{`, `[`, `(` or `:` or it starts with keywords that start a code block (such as `if` and `function` in many language), caret in next line is indented one level more than current line, keywords that used to end the code block may added in third line in later case.
+1. Auto move caret to next line with same indentation after pressing <kbd>Enter</kbd>. If current line ends with `{`, `[`, `(` or `:` or it starts with keywords that start a code block (such as `if` and `function` in many languages), caret in next line is indented one level more than current line, keywords that used to end the code block maybe added in third line in later case.
 2. Auto continue next line for document comment block starts with `/**` or `/*!`.
 
-## Auto Close HTML and XML Tags
-Auto complete none void tag's end tag after typing start tag's `>`. e.g. after type <kbd>&gt;</kbd> in body tag (`<body>`), the end tag `</body>` will be added after `>`.
-
-In C family languages, it only has effects in comment and string.
-
 ## Auto Insert Text
-1. Auto add `)` after typing <kbd>(</kbd>.
-2. Auto add `}` after typing <kbd>{</kbd>.
-3. Auto add `]` after typing <kbd>[</kbd> in languages except Android Smali and Java bytecode (Jasmin and javap), where `[` is used to indicate array type.
-4. Auto add `>` in C++, C#, Java after typing <kbd>&lt;</kbd> when `<>` is used in generics / template.
-5. Auto add `"` after typing <kbd>"</kbd> when `""` is used to quote string / bytes.
-6. Auto add `'` after typing <kbd>'</kbd> when `''` is used to quote string / bytes. ***This need some improvements.***
-7. Auto add &grave; after typing <kbd>&grave;</kbd>.
-8. Auto insert space after typing <kbd>,</kbd> when appropriate. **This need improved to handle digit group sign.**
+
+1. Auto close none void tag's end tag after typing start tag's `>`. e.g. after type <kbd>&gt;</kbd> in body tag (`<body>`), the end tag `</body>` will be added after `>`. In some languages, this only has effects in comment and string.
+2. Auto insert space after typing <kbd>,</kbd> when appropriate. *This need some improvements, see TODO below.*
+
+### Auto Complete Braces and Quotes
+
+1. Parentheses, auto insert `)` after typing <kbd>(</kbd>.
+2. Braces, auto insert `}` after typing <kbd>{</kbd>.
+3. Square brackets, auto insert `]` after typing <kbd>[</kbd> in languages except Android Smali and JVM bytecode (Jasmin and javap), where the unpaired `[` is used to indicate array type.
+4. Angle brackets, auto insert `>` after typing <kbd>&lt;</kbd>, mostly when `<` and `>` are used in generics / template in C++, C#, Java, etc.
+5. Double quotes, auto insert `"` after typing <kbd>"</kbd> when `"` and `"` are used to quote string, bytes, etc.
+6. Single quotes, auto insert `'` after typing <kbd>'</kbd> when `'` and `'` are used to quote string, bytes, etc. *This need some improvements, see TODO below.*
+7. Backticks, auto insert <code>&grave;</code> after typing <kbd>&grave;</kbd>.
 
 ## Auto Complete Words and Functions
-Auto show word list that match current input, not every word bundled with current scheme (keywords, types, functions, etc.) is shown, assembler instructions and registers in C/C++ and D is ignored.
+Auto show word list that match current input, not every word bundled with current scheme (keywords, types, functions, etc.) is shown, assembler instructions and registers in C/C++ and D are ignored.
 
 If "Minimum length for number" is zero, then number is ignored.
 
@@ -33,13 +33,13 @@ If "Scan words in current document" is checked, words in current document will b
 
 If word `foo` is followed by left parenthesis and `foo` is not a type, and not inside preprocessor line, then `foo()` will be listed in the auto-completion list instead of `foo`.
 
-## Auto Complete Words in English IME Mode Only
-Modern IME in native mode (Chinese, Japanese, Korean, etc.) may let user select English words, when this option is enabled, the selected word will NOT trigger auto-completion.
+### Auto Complete Words in English IME Mode Only
+Modern IME in native mode (Chinese, Japanese, Korean, etc.) may let user select English words, when this option is enabled, the selected English word will NOT trigger auto-completion.
 
-## Case Insensitive Auto Completion
-Check "Settings" -> "Auto Completion Ignore Case".
+### Case Insensitive Auto Completion
+Check "Settings" -> "Auto Completion Ignore Case" or "Auto completion is case insensitive.".
 
-## Context-Based Auto Completion
+### Context-Based Auto Completion
 1. Only list preprocessor directives after the starting character, that is <kbd>#</kbd> in most languages.
 2. Only list Objective C/C++ keywords, Java/Kotlin annotations, Julia macros, Python decorators, Cobra directives after <kbd>@</kbd>.
 3. Only list HTML and XML tags after <kbd>&lt;</kbd> or <kbd>&lt;/</kbd>.
@@ -50,8 +50,8 @@ Check "Settings" -> "Auto Completion Ignore Case".
 8. Only list variables in Makefile, Perl, PHP, Ruby, TCL, etc. after <kbd>$</kbd>.
 
 ## TODO
-1. Handle auto insertion when comma is used as digit group sign.
-2. Improve auto insertion for single quote.
+1. Improve auto insertion space after comma when comma is used as digit group sign.
+2. Improve auto insertion for single quote when it's used as apostrophe (right single quotation mark).
 3. Use contains method to match input other than starts with method, this feature is found in many modern IDEs.
 4. Support external API files like SciTE and many other editors.
 5. Use approximate string match method, the is future is found in many modern powerful IDEs.
