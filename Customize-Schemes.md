@@ -82,7 +82,7 @@ Following table shows global styles, individual styles are defined by it's lexer
 | Matching Brace Error | Indicator styles for unpaired braces, brackets or angles. |
 | Control Character | Set font styles for control character (drawn with inverted text and background color, e.g. white on black or black on white based on theme.). |
 | Indentation Guide | Set foreground and background colors for indentation guide dash line. |
-| Selected Text | `back` and `alpha` set background color and transparency for main selection; `fore` and `outline` set background color and transparency for additional selection in multiple selections. `eolfilled ` is supported on this style. |
+| Selected Text | `back` and `alpha` set background color and transparency for main selection; `fore` and `outline` set background color and transparency for additional selection in multiple selections. `eolfilled` is supported on this style. `size` (in percentage to average character width, default is 100, i.e. one character width) set the extra fill width for line EOL is selected state when `eolfilled` is disabled. |
 | Whitespace | Set size (in pixel), foreground and background colors for space (drawn as dot) and tab (drawn as right arrow). The foreground color is also used to draw line warp symbol. |
 | Current Block | set line color for current block highlighting on folding margin, default is red. |
 | Current Line | `back` and `alpha` set current line background color and transparency when `View -> Highlight Line -> Background Color` is checked; `size`, `fore` and `outline` set outline frame size, color and transparency when `View -> Highlight Line -> Outline Frame` is checked. |
