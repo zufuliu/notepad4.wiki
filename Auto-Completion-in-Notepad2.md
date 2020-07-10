@@ -16,9 +16,9 @@ Open menu "Settings" -> "Auto Completion Settings".
 
 ### Auto Complete Braces and Quotes
 
-1. Parentheses, auto insert `)` after typing <kbd>(</kbd>.
-2. Braces, auto insert `}` after typing <kbd>{</kbd>.
-3. Square brackets, auto insert `]` after typing <kbd>[</kbd> in languages except Android Smali and JVM bytecode (Jasmin and javap), where the unpaired `[` is used to indicate array type.
+1. Parentheses, auto insert `)` after typing <kbd>(</kbd> when appropriate.
+2. Braces, auto insert `}` after typing <kbd>{</kbd> when appropriate.
+3. Square brackets, auto insert `]` after typing <kbd>[</kbd> when appropriate.
 4. Angle brackets, auto insert `>` after typing <kbd>&lt;</kbd>, mostly when `<` and `>` are used in generics / template in C++, C#, Java, etc.
 5. Double quotes, auto insert `"` after typing <kbd>"</kbd> when `"` and `"` are used to quote string, bytes, etc.
 6. Single quotes, auto insert `'` after typing <kbd>'</kbd> when `'` and `'` are used to quote string, bytes, etc. *This need some improvements, see TODO below.*
