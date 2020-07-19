@@ -1,7 +1,7 @@
 ## Localization Steps
 * Please open a new issue when you want to localize for a new language, I will add required files for you, or you can add these files directly by using https://github.com/zufuliu/notepad2/tree/master/locale/Locale.py.
 * If you have knowledge about Windows [Resource Files](https://docs.microsoft.com/en-us/windows/win32/menurc/about-resource-files), clone this repository locally (or download Notepad2.rc and metapath.rc directly from https://github.com/zufuliu/notepad2/tree/master/locale folder). After translated strings in the two resource file, open a pull request or attach translated files to the issue.
-* Else, you can use https://github.com/zufuliu/notepad2/tree/master/locale/Locale.py to extract resource strings, then translate extracted string files (don't translate escape sequence and format specifiers).
+* Else, you can use https://github.com/zufuliu/notepad2/tree/master/locale/Locale.py to extract resource strings, then translate extracted string files (please don't translate escape sequence or format specifiers).
 
 ## Localization Steps for Self Build
 * Read how to [Build Notepad2 and metapath](https://github.com/zufuliu/notepad2/wiki/Build-Notepad2).
