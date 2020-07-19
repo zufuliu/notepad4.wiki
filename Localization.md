@@ -1,7 +1,12 @@
-## Localization Step
+## Localization Steps
+* Please open a new issue when you want to localize for a new language, I will add required files for you, or you can add these files directly by using https://github.com/zufuliu/notepad2/tree/master/locale/Locale.py.
+* If you have knowledge about Windows [Resource Files](https://docs.microsoft.com/en-us/windows/win32/menurc/about-resource-files), clone this repository locally (or download Notepad2.rc and metapath.rc directly from https://github.com/zufuliu/notepad2/tree/master/locale folder). After translated strings in the two resource file, open a pull request or attach translated files to the issue.
+* Else, you can use https://github.com/zufuliu/notepad2/tree/master/locale/Locale.py to extract resource strings, then translate extracted string files (don't translate escape sequence and format specifiers).
+
+## Localization Steps for Self Build
 * Read how to [Build Notepad2 and metapath](https://github.com/zufuliu/notepad2/wiki/Build-Notepad2).
 * Read the document for [Resource Files](https://docs.microsoft.com/en-us/windows/win32/menurc/about-resource-files).
-* 🙏 *[Recommend]* Set `NP2_ENABLE_APP_LOCALIZATION_DLL` (in config.h) to 1 to enable using external localized resource DLLs. Please open a new issue when you want to localize for a new language, I will add required files for you in https://github.com/zufuliu/notepad2/tree/master/locale folder.
+* 🙏 *[Recommend]* Set `NP2_ENABLE_APP_LOCALIZATION_DLL` (in config.h) to 1 to enable using external localized resource DLLs.
 * Change language `LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US` to [target language](https://docs.microsoft.com/en-us/windows/win32/menurc/language-statement).
 * DON'T change the code page (`#pragma code_page(65001)`) to [target code page](https://docs.microsoft.com/en-us/windows/win32/menurc/pragma-directives) like `#pragma code_page(1252)`. The file MUST be saved in UTF-8 (without BOM). Some notes:
   * Visual C++'s [rc.exe](https://docs.microsoft.com/en-us/windows/win32/menurc/resource-compiler) supports ANSI, UTF-8 (without BOM), UTF-16LE (with BOM), while GCC's [windres.exe](https://sourceware.org/binutils/docs/binutils/windres.html) supports ANSI, UTF-8 (with or without BOM). For portable reason, it's not suggested to save file in ANSI encoding.
