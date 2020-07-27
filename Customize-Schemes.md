@@ -89,6 +89,7 @@ Following table shows global styles, individual styles are defined by it's lexer
 | Caret | `fore` set foreground color for main caret. `back` set foreground color for additional caret in multiple selections. Caret styles are set via `View -> Caret Style`. Caret blink time can be configured by `CaretBlinkPeriod` property (in milliseconds) in `Settings` section in *Notepad2.ini*; when the value is negative, system default blink time will be used; when it's zero, caret will not blinking; when the value is positive, caret will blinking with this value as period. 💡Tips: you can set caret width in system settings, see Microsoft document at https://support.microsoft.com/en-us/help/27928/windows-10-make-windows-easier-to-see |
 | Long Line Marker | `fore` set foreground when `Show edge line` is enabled on long line settings dialog. `back` set background color when `Change background color` is enabled. |
 | Extra Line Spacing | size in pixel, set extra ascent to `size - size/2`, extra descent to `size/2`. |
+| Fold Margin | `back` set background color for fold margin, which default to background color of text window. |
 | Folding Marker | `fore` set line color, `back` set fill color for plus/minus box. |
 | Mark Occurrences | Indicator styles. |
 | Fold Ellipsis | Styles for ellipsis draw after folded text. |
