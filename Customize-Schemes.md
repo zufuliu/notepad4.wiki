@@ -84,15 +84,14 @@ Following table shows global styles, individual styles are defined by it's lexer
 | Indentation Guide | Set foreground and background colors for indentation guide dash line. |
 | Selected Text | `back` and `alpha` set background color and transparency for main selection; `fore` and `outline` set background color and transparency for additional selection in multiple selections. `eolfilled` is supported on this style. `size` (in percentage to average character width, default is 100, i.e. one character width) set the extra fill width for line EOL is selected state when `eolfilled` is disabled. |
 | Whitespace | Set size (in pixel), foreground and background colors for space (drawn as dot) and tab (drawn as right arrow). The foreground color is also used to draw line warp symbol. |
-| Current Block | set line color for current block highlighting on folding margin, default is red. |
 | Current Line | `back` and `alpha` set current line background color and transparency when `View -> Highlight Line -> Background Color` is checked; `size`, `fore` and `outline` set outline frame size, color and transparency when `View -> Highlight Line -> Outline Frame` is checked. |
 | Caret | `fore` set foreground color for main caret. `back` set foreground color for additional caret in multiple selections. Caret styles are set via `View -> Caret Style`. Caret blink time can be configured by `CaretBlinkPeriod` property (in milliseconds) in `Settings` section in *Notepad2.ini*; when the value is negative, system default blink time will be used; when it's zero, caret will not blinking; when the value is positive, caret will blinking with this value as period. 💡Tips: you can set caret width in system settings, see Microsoft document at https://support.microsoft.com/en-us/help/27928/windows-10-make-windows-easier-to-see |
 | Long Line Marker | `fore` set foreground when `Show edge line` is enabled on long line settings dialog. `back` set background color when `Change background color` is enabled. |
 | Extra Line Spacing | size in pixel, set extra ascent to `size - size/2`, extra descent to `size/2`. |
-| Fold Margin | `back` set background color for fold margin, which default to background color of text window. |
+| Code Folding | `fore` set line color for current block highlighting on fold margin, default is red. `back` set background color for fold margin, default is background color for text window. |
 | Folding Marker | `fore` set line color, `back` set fill color for plus/minus box. |
-| Mark Occurrences | Indicator styles. |
 | Fold Ellipsis | Styles for ellipsis draw after folded text. |
+| Mark Occurrences | Indicator styles. |
 | IME Indicator | Set foreground color for inline IME indicators.  |
 | Bookmark | `fore` set bookmark symbol color on bookmark margin; `back` and `alpha` set background color and transparency for bookmarked lines when bookmark margin is hidden. |
 | CallTip | Styles for CallTip. CallTip (function, variables, etc.) is not yet implemented, currently used for notifications like the notification when a binary file is accidentally opened. |
