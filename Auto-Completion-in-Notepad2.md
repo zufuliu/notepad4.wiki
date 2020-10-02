@@ -27,9 +27,9 @@ Open menu "Settings" -> "Auto Completion Settings".
 ## Auto Complete Words and Functions
 Auto show word list that match current input, not every word bundled with current scheme (keywords, types, functions, etc.) is shown, assembler instructions and registers in C/C++ and D are ignored.
 
-If "Minimum length for number" is zero, then number is ignored.
+When "Minimum length for number" is zero, numbers are ignored.
 
-If "Scan words in current document" is checked, words in current document will be scanned to find matching words.
+When "Scanning words in current document" is checked, words in current document will be scanned to find matching words. The default scanning timeout is 500 ms.
 
 If word `foo` is followed by left parenthesis and `foo` is not a type, and not inside preprocessor line, then `foo()` will be listed in the auto-completion list instead of `foo`.
 
