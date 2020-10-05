@@ -50,9 +50,9 @@ You can also use other ready for use standalone GCC/Clang packages, e.g.: https:
 
 llvm-mingw is required to build for ARM64 and ARM. Old mingw-w64 GCC (before v6.0.0, released on 2018-09-17) will cause SIGSEGV when you try to enable bidirectional (see [issue #16](https://github.com/zufuliu/notepad2/issues/16)).
 
-Options (all are optional) for Makefile (in `build\mingw\` folder):
+Following table are options (all are optional) for Makefile (in `build\mingw\` folder). The build output directory is `Debug_<ARCH>`, `Release_<ARCH>` (or `ClangDebug_<ARCH>`, `ClangRelease_<ARCH>` when Clang is used).
 
-| Makefile Option | Description |
+| Option | Description |
 |----------|-------|
 | DEBUG | Debug build, default is release build |
 | TRIPLET | Target triplet (x86_64-w64-mingw32, i686-w64-mingw32, aarch64-w64-mingw32, armv7-w64-mingw32, etc.) |
@@ -65,7 +65,7 @@ Options (all are optional) for Makefile (in `build\mingw\` folder):
 ## CodeLite
 Download and install CodeLite from https://www.codelite.org/. Add GCC (and/or Clang) to build settings (`Menu -> Settings -> Build Settings`).
 
-Open `build/CodeLite/Notepad2.workspace`, in Workspace panel, select appreciate project and configuration to build. The output directory is `build/bin/$(Configuration)_$(Platform)` or `build/CodeLite/build_$(Configuration)_$(Platform)/bin`, depends on CodeLite version. You can change project settings by right-click project folder in Workspace panel, then click "Settings...". More document for CodeLite can be fount at https://wiki.codelite.org/.
+Open `build/CodeLite/Notepad2.workspace`, in Workspace panel, select appreciate project and configuration to build. The build output directory is `build/bin/$(Configuration)_$(Platform)` or `build/CodeLite/build_$(Configuration)_$(Platform)/bin`, depends on CodeLite version. You can change project settings by right-click project folder in Workspace panel, then click "Settings...". More document for CodeLite can be fount at https://wiki.codelite.org/.
 
 Note: C and C++ language standard is not specified in `C Compiler Options` and `C++ Compiler Options`, if you GCC's default C standard is not gnu99 or later, default C++ standard is not gnu++17 or later, please add language standard (such as `-std=gnu11` for C and `-std=gnu++17` for C++) to compiler options in `Project Settings`.
 
