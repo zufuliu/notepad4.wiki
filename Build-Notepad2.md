@@ -31,26 +31,36 @@ If you already installed "C++ Clang-cl for v142 build tools" for Visual Studio 2
 Right-click "Solution 'Notepad2'" in Solution Explorer or click Visual Studio's Project menu, then click Intel Compiler -> Use Intel C++.
 
 ## GCC and Clang
-Suggest using latest MinGW-w64 GCC (7.1.0 or later) `x86_64-posix-seh` for x64 build and `i686-posix-dwarf` for Win32 build. They can be downloaded directly from SourceForge https://sourceforge.net/projects/mingw-w64/files/ or installed inside MSYS2 using [pacman](https://github.com/msys2/msys2/wiki/Using-packages):
+Suggest using latest mingw-w64 GCC (7.1.0 or later) `x86_64-posix-seh` for x64 build and `i686-posix-dwarf` for Win32 build. They can be installed inside MSYS2 using [pacman](https://github.com/msys2/msys2/wiki/Using-packages):
 
 ```shell
 pacman -Syuu
 # x64 build
-pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-gdb mingw-w64-x86_64-make mingw-w64-x86_64-tools-git
+pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-make mingw-w64-x86_64-tools-git
 # x64 build with Clang
 pacman -S mingw-w64-x86_64-clang mingw-w64-x86_64-lld
 
 # Win32 build
-pacman -S mingw-w64-i686-gcc mingw-w64-i686-gdb mingw-w64-i686-make mingw-w64-i686-tools-git
+pacman -S mingw-w64-i686-gcc mingw-w64-i686-make mingw-w64-i686-tools-git
 # Win32 build with Clang
 pacman -S mingw-w64-i686-clang mingw-w64-i686-lld
 ```
 
-Old MinGW-w64 GCC (before v6.0.0, released on 2018-09-17) will cause SIGSEGV when you try to enable bidirectional (see [issue #16](https://github.com/zufuliu/notepad2/issues/16)).
+You can also use other ready for use standalone GCC/Clang packages, e.g.: https://github.com/mstorsjo/llvm-mingw, https://github.com/brechtsanders/winlibs_mingw, https://sourceforge.net/projects/mingw-w64/files/, https://jmeubank.github.io/tdm-gcc/, etc.
 
-LTO (Link Time Optimization) can improve performance and reduce binary size, you can add `-flto` and `-fuse-linker-plugin` (possible, `-fno-devirtualize` too) to compiler and linker options to use it, but they will cause very long link time and huge memory usage on linking. GCC LTO (with `-static-libstdc++`) is unreliable for building 64-bit binary (see https://sourceforge.net/p/mingw-w64/bugs/644/ and https://sourceforge.net/p/mingw-w64/bugs/557/), they are removed by commit [c02cedb](https://github.com/zufuliu/notepad2/commit/c02cedb49671d96ab2bfba9a290f557bef941a76).
+llvm-mingw is required to build for ARM64 and ARM. Old mingw-w64 GCC (before v6.0.0, released on 2018-09-17) will cause SIGSEGV when you try to enable bidirectional (see [issue #16](https://github.com/zufuliu/notepad2/issues/16)).
 
-To use Clang with LTO, `-flto` and `-fuse-ld=lld` is required for compiler and linker, `--output-format=res` is required for resource compiler (windres).
+Options (all are optional) for Makefile (in `build\mingw\` folder):
+
+| Makefile Option | Description |
+|----------|-------|
+| DEBUG | Debug build, default is release build |
+| TRIPLET | Target triplet (x86_64-w64-mingw32, i686-w64-mingw32, aarch64-w64-mingw32, armv7-w64-mingw32, etc.) |
+| ARCH | target architecture (x64, AVX2, Win32, ARM64, ARM, x86_64, i686, aarch64, armv7, etc.), default auto detection |
+| Clang | Use clang/clang++ instead of gcc/g++ |
+| LLD | Use lld as the linker |
+| LTO | Enable LTO for release build |
+| WIN7 | Set x64/Win32 builds to target Window 7 instead of Window XP |
 
 ## CodeLite
 Download and install CodeLite from https://www.codelite.org/. Add GCC (and/or Clang) to build settings (`Menu -> Settings -> Build Settings`).
