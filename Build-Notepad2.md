@@ -48,16 +48,16 @@ pacman -S mingw-w64-i686-clang mingw-w64-i686-lld
 
 You can also use other ready for use standalone GCC/Clang packages, e.g.: https://github.com/mstorsjo/llvm-mingw, https://github.com/brechtsanders/winlibs_mingw, https://sourceforge.net/projects/mingw-w64/files/, https://jmeubank.github.io/tdm-gcc/, etc.
 
-llvm-mingw is required to build for ARM64 and ARM. Old mingw-w64 GCC (before v6.0.0, released on 2018-09-17) will cause SIGSEGV when you try to enable bidirectional (see [issue #16](https://github.com/zufuliu/notepad2/issues/16)).
+[llvm-mingw](https://github.com/mstorsjo/llvm-mingw) is required to build for ARM64 and ARM. Old mingw-w64 GCC (before v6.0.0, released on 2018-09-17) will cause SIGSEGV when you try to enable bidirectional (see [issue #16](https://github.com/zufuliu/notepad2/issues/16)).
 
-Following table are options (all are optional) for Makefile (in `build\mingw\` folder). The build output directory is `Debug_<ARCH>`, `Release_<ARCH>` (or `ClangDebug_<ARCH>`, `ClangRelease_<ARCH>` when Clang is used).
+Following table are options (all are optional) for Makefile (in `build\mingw\` folder). The build output directory is `build\bin\Debug_<ARCH>`, `build\bin\Release_<ARCH>` (or `build\bin\ClangDebug_<ARCH>`, `build\bin\ClangRelease_<ARCH>` when Clang is used).
 
 | Option | Description |
 |----------|-------|
 | DEBUG | Debug build, default is release build |
 | TRIPLET | Target triplet (x86_64-w64-mingw32, i686-w64-mingw32, aarch64-w64-mingw32, armv7-w64-mingw32, etc.) |
-| ARCH | target architecture (x64, AVX2, Win32, ARM64, ARM, x86_64, i686, aarch64, armv7, etc.), default auto detection |
-| CLANG | Use clang/clang++ instead of gcc/g++ |
+| ARCH | Target architecture (x64, AVX2, Win32, ARM64, ARM, x86_64, i686, aarch64, armv7, etc.), default auto detection |
+| CLANG | Use clang and clang++ instead of gcc and g++ |
 | LLD | Use lld as the linker |
 | LTO | Enable LTO for release build |
 | WIN7 | Set x64/Win32 builds to target Window 7 instead of Window XP |
