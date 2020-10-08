@@ -55,12 +55,12 @@ Following table are options (all are optional) for Makefile (in `build\mingw\` f
 | Option | Description |
 |----------|-------|
 | DEBUG | Debug build, default is release build |
-| TRIPLET | Target triplet (x86_64-w64-mingw32, i686-w64-mingw32, aarch64-w64-mingw32, armv7-w64-mingw32, etc.) |
-| ARCH | Target architecture (x64, AVX2, Win32, ARM64, ARM, x86_64, i686, aarch64, armv7, etc.), default auto detection |
+| TRIPLET | Cross compiling target triplet (x86_64-w64-mingw32, i686-w64-mingw32, aarch64-w64-mingw32, armv7-w64-mingw32, etc.) |
+| ARCH | Cross compiling target architecture (x64, AVX2, Win32, ARM64 and ARM), default auto detection |
 | CLANG | Use clang and clang++ instead of gcc and g++ |
 | LLD | Use lld as the linker |
 | LTO | Enable LTO for release build |
-| WIN7 | Set x64/Win32 builds to target Window 7 instead of Window XP |
+| WIN7 | Set x64 or Win32 build to target Windows 7 instead of Windows XP |
 
 ## CodeLite
 Download and install CodeLite from https://www.codelite.org/. Add GCC (and/or Clang) to build settings (`Menu -> Settings -> Build Settings`).
