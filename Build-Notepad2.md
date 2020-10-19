@@ -35,9 +35,9 @@ Suggest using latest mingw-w64 GCC (7.1.0 or later) `x86_64-posix-seh` for x64 b
 
 ```shell
 pacman -Syuu
-# x64 build
+# x64, AVX2 build
 pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-make mingw-w64-x86_64-tools-git
-# x64 build with Clang
+# x64, AVX2 build with Clang
 pacman -S mingw-w64-x86_64-clang mingw-w64-x86_64-lld
 
 # Win32 build
@@ -46,7 +46,7 @@ pacman -S mingw-w64-i686-gcc mingw-w64-i686-make mingw-w64-i686-tools-git
 pacman -S mingw-w64-i686-clang mingw-w64-i686-lld
 ```
 
-You can also use other ready for use standalone GCC/Clang packages, e.g.: https://github.com/mstorsjo/llvm-mingw, https://github.com/brechtsanders/winlibs_mingw, https://sourceforge.net/projects/mingw-w64/files/, https://jmeubank.github.io/tdm-gcc/, etc.
+You can also use other ready for use standalone GCC/Clang packages, such as https://github.com/mstorsjo/llvm-mingw, https://github.com/brechtsanders/winlibs_mingw, https://sourceforge.net/projects/mingw-w64/files/, https://jmeubank.github.io/tdm-gcc/, etc.
 
 [llvm-mingw](https://github.com/mstorsjo/llvm-mingw) is required to build for ARM64 and ARM. Old mingw-w64 GCC (before v6.0.0, released on 2018-09-17) will cause SIGSEGV when you try to enable bidirectional (see [issue #16](https://github.com/zufuliu/notepad2/issues/16)).
 
