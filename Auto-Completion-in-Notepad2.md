@@ -23,6 +23,7 @@ Open menu "Settings" -> "Auto Completion Settings".
 5. Double quotes, auto insert `"` after typing <kbd>"</kbd> when `"` and `"` are used to quote string, bytes, etc.
 6. Single quotes, auto insert `'` after typing <kbd>'</kbd> when `'` and `'` are used to quote string, bytes, etc. *This need some improvements, see TODO below.*
 7. Backticks, auto insert <code>&grave;</code> after typing <kbd>&grave;</kbd>.
+8. Enclose current selection on typing punctuation (<kbd>({[&lt;'"`*/:_|~=</kbd>), see [issue #255](https://github.com/zufuliu/notepad2/issues/255).
 
 ## Auto Complete Words and Functions
 Auto show word list that match current input, not every word bundled with current scheme (keywords, types, functions, etc.) is shown, assembler instructions and registers in C/C++ and D are ignored.
