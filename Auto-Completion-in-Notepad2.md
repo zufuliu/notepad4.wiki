@@ -46,6 +46,11 @@ Modern IME in native mode (Chinese, Japanese, Korean, etc.) may let user select 
 ### Case Insensitive Auto Completion
 Check "Settings" -> "Auto Completion Ignore Case" or "Auto completion is case insensitive.".
 
+### TeX Tab Completion
+Convert LaTeX-like abbreviations into Unicode character on pressing <kbd>Tab</kbd>, e.g., `\sum` to ∑, `\:laughing:` to 😆.
+
+See https://docs.julialang.org/en/v1/manual/unicode-input/ for supported Unicode characters .
+
 ### Context-Based Auto Completion
 1. Only list preprocessor directives after the starting character, that is <kbd>#</kbd> in most languages.
 2. Only list Objective C/C++ keywords, Java/Kotlin annotations, Julia macros, Python decorators, Cobra directives after <kbd>@</kbd>.
