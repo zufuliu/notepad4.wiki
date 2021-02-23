@@ -46,11 +46,6 @@ Modern IME in native mode (Chinese, Japanese, Korean, etc.) may let user select 
 ### Case Insensitive Auto Completion
 Check "Settings" -> "Auto Completion Ignore Case" or "Auto completion is case insensitive.".
 
-### TeX Tab Completion
-Convert LaTeX-like abbreviations into Unicode character on pressing <kbd>Tab</kbd>, e.g., `\sum` to ∑, `\:laughing:` to 😆.
-
-See https://docs.julialang.org/en/v1/manual/unicode-input/ for supported Unicode characters .
-
 ### Context-Based Auto Completion
 1. Only list preprocessor directives after the starting character, that is <kbd>#</kbd> in most languages.
 2. Only list Objective C/C++ keywords, Java/Kotlin annotations, Julia macros, Python decorators, Cobra directives after <kbd>@</kbd>.
@@ -60,6 +55,11 @@ See https://docs.julialang.org/en/v1/manual/unicode-input/ for supported Unicode
 6. Only list Doxygen document tags after <kbd>@</kbd> or <kbd>\\</kbd>.
 7. Only list C# document comment tags after <kbd>&lt;</kbd>.
 8. Only list variables in Makefile, Perl, PHP, Ruby, TCL, etc. after <kbd>$</kbd>.
+
+### LaTeX Input Method
+Convert LaTeX-like abbreviations into Unicode character on pressing <kbd>Tab</kbd>, e.g., `\sum` to ∑, `\:laughing:` to 😆.
+
+See https://docs.julialang.org/en/v1/manual/unicode-input/ for supported Unicode characters .
 
 ## TODO
 1. Improve auto insertion space after comma when comma is used as digit group sign.
