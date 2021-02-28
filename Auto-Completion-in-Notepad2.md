@@ -57,7 +57,7 @@ Check "Settings" -> "Auto Completion Ignore Case" or "Auto completion is case in
 8. Only list variables in Makefile, Perl, PHP, Ruby, TCL, etc. after <kbd>$</kbd>.
 
 ### LaTeX Input Method
-Convert LaTeX-like abbreviations into Unicode characters on pressing <kbd>Tab</kbd>, e.g., `\sum` to ∑, `\:laughing:` to 😆.
+Convert LaTeX-like abbreviations into Unicode characters on pressing <kbd>Tab</kbd>, e.g., `\sum` to ∑, `\:smile:` to 😄.
 
 See https://docs.julialang.org/en/v1/manual/unicode-input/ for supported Unicode characters .
 
