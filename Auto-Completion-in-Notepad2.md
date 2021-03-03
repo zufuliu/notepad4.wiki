@@ -59,7 +59,7 @@ Check "Settings" -> "Auto Completion Ignore Case" or "Auto completion is case in
 ### LaTeX Input Method
 Convert LaTeX-like abbreviations into Unicode characters on pressing <kbd>Tab</kbd>, e.g., `\sum` to ∑, `\:smile:` to 😄.
 
-See https://docs.julialang.org/en/v1/manual/unicode-input/ for all supported LaTeX sequences, and https://github.com/iamcal/emoji-data for all supported emoji sequences.
+See https://docs.julialang.org/en/v1/manual/unicode-input/ and https://github.com/iamcal/emoji-data for all supported LaTeX and emoji sequences.
 
 ## TODO
 1. Improve auto insertion space after comma when comma is used as digit group sign.
