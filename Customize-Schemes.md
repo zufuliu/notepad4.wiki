@@ -33,7 +33,7 @@ The "Style format" text on Customize Schemes dialog is copyable.
 Style format:
 	font:Name; size:[+|-]nn.mm; weight:nnn; bold; italic; underline; strike;
 	charset:dd; locale:Name; case:[Upper|Lower|Camel];
-	fore:#ffffff; back:#bbbbbb; alpha:aa; outline:aa; eolfilled;
+	fore:#RRGGBB; back:#RRGGBB; alpha:aa; outline:aa; eolfilled;
 ```
 
 | Property | Description |
