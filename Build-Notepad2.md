@@ -1,12 +1,12 @@
 # Build Notepad2 and metapath
 
-## Visual Studio 2017 and 2019
+## Visual Studio 2017, 2019 and 2022
 Open `build/VS2017/Notepad2.sln`, select appreciate project, configuration and platform to build. The build output directory is `build/bin/${Configuration}/${Platform}`.
 
 Please install "Windows XP support for C++" or change *Platform Toolset* in *Project Property Pages* to other none XP one if you want to build Win32 program.
 
 ## Visual C++ Command Line Build (MSBuild)
-For Visual Studio 2017 or 2019, `VS_PATH` environment variable may need manually set to the installation path (e.g.: `C:\Program Files (x86)\Microsoft Visual Studio\2017\Community`).
+For Visual Studio 2017, 2019 or 2022, `VS_PATH` environment variable may need manually set to the installation path (e.g.: `C:\Program Files (x86)\Microsoft Visual Studio\2017\Community`).
 
 | Batch File | Usage |
 |----------|-------|
@@ -23,9 +23,9 @@ For Visual Studio 2017 or 2019, `VS_PATH` environment variable may need manually
 ## Visual Studio and LLVM clang-cl
 Install LLVM (7.0.0 and later) from https://releases.llvm.org/ or https://llvm.org/builds/. For Visual Studio 2017 and 2019, install *LLVM for Visual Studio* from https://github.com/zufuliu/llvm-utils. Then select `LLVMDebug`, `LLVMRelease`, `AVX2LLVMDebug` or `AVX2LLVMRelease` build configuration to build. The build output directory is `build/bin/LLVM$(Configuration)/$(Platform)`.
 
-If you already installed "LLVM Compiler Toolchain" from [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=LLVMExtensions.llvm-toolchain), you can change "Platform Toolset" from "LLVM for Visual Studio 2019 (`LLVM_v142`)", "LLVM for Visual Studio 2017 (`LLVM_v141`)" or "LLVM for Visual Studio 2017 - Windows XP (`LLVM_v141_xp`)" to `LLVM` to use this extension.
+If you already installed "LLVM Compiler Toolchain" from [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=LLVMExtensions.llvm-toolchain), you can change "Platform Toolset" from "LLVM for Visual Studio 2022 (`LLVM_v143`)", "LLVM for Visual Studio 2019 (`LLVM_v142`)", "LLVM for Visual Studio 2017 (`LLVM_v141`)" or "LLVM for Visual Studio 2017 - Windows XP (`LLVM_v141_xp`)" to `LLVM` to use this extension.
 
-If you already installed "C++ Clang-cl for v142 build tools" for Visual Studio 2019, you can change "Platform Toolset" to `LLVM (clang-cl)` to use it. See the document at https://docs.microsoft.com/en-us/cpp/build/clang-support-msbuild.
+If you already installed "C++ Clang-cl for v143 build tools (x64/x86)" (Visual Studio 2022) or "C++ Clang-cl for v142 build tools" (Visual Studio 2019), you can change "Platform Toolset" to `LLVM (clang-cl)` to use it. See the document at https://docs.microsoft.com/en-us/cpp/build/clang-support-msbuild.
 
 ## Visual Studio and Intel C++ Compiler
 Right-click "Solution 'Notepad2'" in Solution Explorer or click Visual Studio's Project menu, then click Intel Compiler -> Use Intel C++.
