@@ -64,8 +64,18 @@ where `AppUserModelID` is the `ShellAppUserModelID` preference (in `Settings2` s
 For Notepad2 only, when checked, following registries are added:
 ```text
 HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Image File Execution Options\notepad.exe
-    Debugger                REG_SZ      "Notepad2.exe" /z
-    UseFilter               REG_DWORD   0
+    Debugger                                REG_SZ      "Notepad2.exe" /z
+    UseFilter                               REG_DWORD   0
+    0
+        AppExecutionAliasRedirect           REG_DWORD   1
+        AppExecutionAliasRedirectPackages   REG_SZ      *
+        FilterFullPath                      REG_SZ      "Notepad2.exe"
+    1
+        AppExecutionAliasRedirect           REG_DWORD   1
+        AppExecutionAliasRedirectPackages   REG_SZ      *
+        FilterFullPath                      REG_SZ      "Notepad2.exe"
+    2
+        AppExecutionAliasRedirect           REG_DWORD   1
+        AppExecutionAliasRedirectPackages   REG_SZ      *
+        FilterFullPath                      REG_SZ      "Notepad2.exe"
 ```
-
-However, on Windows 11 to make it works, you will need to uninstall the UWP-based Notepad app first, see https://github.com/zufuliu/notepad2/issues/347.
