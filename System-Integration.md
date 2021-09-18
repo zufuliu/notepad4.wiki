@@ -79,3 +79,5 @@ HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Image File Execu
         AppExecutionAliasRedirectPackages   REG_SZ      *
         FilterFullPath                      REG_SZ      "Notepad2.exe"
 ```
+
+💡Note: on Windows 11 you may need to uninstall the UWP-based Notepad app first, see https://github.com/zufuliu/notepad2/issues/347 and https://github.com/zufuliu/notepad2/issues/367.
