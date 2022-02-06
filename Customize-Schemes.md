@@ -12,7 +12,7 @@ When "Auto-select by filename extension." is enabled, filename extension is matc
 1. Text File
 2. 2nd Text File
 3. Favorite schemes, in the order configured on this dialog
-4. Other general schemes, in alphabetical order (case insensitive) 
+4. Other general schemes, in alphabetical order (case insensitive)
 
 Because Notepad2 supports many schemes, some of them you may never use, it's better to select your own favorite schemes (maximum 31). You can click checkbox before each scheme to add or remove it from Favorite Schemes.
 
@@ -31,8 +31,8 @@ Drag & drop is supported on scheme tree, you can copy style settings to other st
 The "Style format" text on Customize Schemes dialog is copyable.
 ```
 Style format:
-	font:Name; size:[+|-]nn.mm; weight:nnn; bold; italic; underline; strike;
-	charset:dd; locale:Name;
+	font:Name; size:[+|-]nn.mm; weight:nnn; bold; italic;
+	underline; strike; overline; charset:dd; locale:Name;
 	fore:#RRGGBB; back:#RRGGBB; alpha:aa; outline:aa; eolfilled;
 ```
 
@@ -44,7 +44,8 @@ Style format:
 | bold<sup>[1]</sup> | bold font weight, equals to `weight:700`. |
 | italic<sup>[1]</sup> | italic font style. |
 | underline<sup>[1]</sup> | underline font style. |
-| strike<sup>[1]</sup> | strike through font style. Strike through is ignored when `underline` is also set. |
+| strike<sup>[1]</sup> | strikethrough font style. Strikethrough is ignored when `underline` is set. |
+| overline<sup>[1]</sup> | overline font style. Overline is ignored when `underline` or `strike` is set. |
 | charset<sup>[1]</sup> | [font character set](https://docs.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-logfonta), default to `DEFAULT_CHARSET`. ⚠*WARNING: set `charset` to character set other than `DEFAULT_CHARSET` may cause strange behavior or data loss when document encoding is ANSI.* |
 | locale | case insensitive [locale name](https://docs.microsoft.com/en-us/windows/win32/intl/locale-names) like `zh-CN`, `zh-TW`, `ja-JP`, `ko-KR`, etc. Used in Direct2D mode for [language dependent glyphs](https://linguistics.stackexchange.com/questions/12251/language-dependent-glyphs-other-than-cjk), default to current user default locale. Noticeable usage is to view document contains [CJK characters](https://en.wikipedia.org/wiki/Han_unification) with appropriate glyphs in specific locale other than current locale. |
 | fore<sup>[2]</sup> | text foreground color. See below for other usages in global styles. |
@@ -59,14 +60,14 @@ Style format:
 * [4] property name is case sensitive, must in lower case. property value (font name, locale name, text case, etc.) is case insensitive.
 
 ### Style Groups
-1. Font Styles: `font`, `size`, `weight`, `bold`, `italic`, `underline`, `strike`, `charset` and `locale`.
+1. Font Styles: `font`, `size`, `weight`, `bold`, `italic`, `underline`, `strike`, `overline`, `charset` and `locale`.
 Font quality is set via `Settings -> Advanced Settings -> Font Quality`, default is ClearType.
 2. Indicator Styles: `fore`, `alpha` and `outline`.
 Indicator is draw over or under text, `fore` and `alpha` set the foreground color and transparency; `outline` set the transparency for outline (border).
 
 ## Global Styles
 Styles are applied in inherited order:
-1. One of `Default Code Style` and `Default Text Style` from `Global Styles`. 
+1. One of `Default Code Style` and `Default Text Style` from `Global Styles`.
 2. The Default style for current scheme,
 3. Other individual styles in current scheme.
 
