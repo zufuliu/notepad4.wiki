@@ -28,7 +28,7 @@ Open menu "Settings" -> "Auto Completion Settings".
 | key | result | key | result | key | result |
 |--|--|--|--|--|--|
 | <kbd>(</kbd> | `(selection)` | <kbd>{</kbd> | `{selection}` |<kbd>[</kbd> | `[selection]` |
-| <kbd>'</kbd> | `'selection'` | <kbd>"</kbd> | `"selection"` | <kbd>`</kbd> | <code>\`selection\`</code> |
+| <kbd>'</kbd> | `'selection'` | <kbd>"</kbd> | `"selection"` | <kbd>\`</kbd> | <code>\`selection\`</code> |
 | <kbd>Ctrl + 3</kbd> | `'''selection'''` | <kbd>Ctrl + 6</kbd> | `"""selection"""` | <kbd>Ctrl + 9</kbd> | <code>\`\`\`selection\`\`\`</code> |
 
 ## Auto Complete Words and Functions
