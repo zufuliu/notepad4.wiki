@@ -64,6 +64,7 @@ String like `%d` or `%s` are [format specifiers](https://docs.microsoft.com/en-u
 ## Available Localization
 After you localized Notepad2 and/or metapath, you can make a new issue to add link for you localization to here and in readme.md.
 
+* Italiano at https://github.com/Matteo-Nigro/notepad2
 * 日本語 at https://github.com/maboroshin/notepad2
 * 中文 (简体) at https://github.com/zufuliu/notepad2/tree/main/locale/zh-Hans
 * 中文 (繁體) at https://github.com/zufuliu/notepad2/tree/main/locale/zh-Hant
