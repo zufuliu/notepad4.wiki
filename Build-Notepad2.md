@@ -75,7 +75,7 @@ Currently compiler supporting for C99 and C++17 (which implied C11) is required.
 ## SSE2 and AVX2
 Some functions (encoding validating, line endings detection, etc.) in Notepad2 are optimized for [SSE2](https://en.wikipedia.org/wiki/SSE2) and [AVX2](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions), they can be enabled by editing `scintilla\include\VectorISA.h`, and set `NP2_USE_SSE2` or `NP2_USE_AVX2` to 1.
 
-The AVX2 build works for Windows 7 SP1 (or Windows Server 2008 R2 SP1) and above (64-bit only), requires target CPU additional support for [POPCNT](https://en.wikipedia.org/wiki/Bit_Manipulation_Instruction_Sets) (included in [SSE4.2](http://en.wikipedia.org/wiki/SSE4)), e.g. CPU sold since 2013, such as Intel Core i3, i5, i7, i9 or AMD Excavator, Zen, and more.
+The AVX2 build works for Windows 7 SP1 (or Windows Server 2008 R2 SP1) and above (64-bit only), requires target CPU additional support for [POPCNT](https://en.wikipedia.org/wiki/Bit_Manipulation_Instruction_Sets) (included in [SSE4.2](https://en.wikipedia.org/wiki/SSE4)), e.g. CPU sold since 2013, such as Intel Core i3, i5, i7, i9 or AMD Excavator, Zen, and more.
 
 Clang and GCC need using `-mavx2 -mpopcnt` (see https://gcc.gnu.org/onlinedocs/gcc/x86-Options.html) compiler options to enable full AVX2 build. `-mbmi` can also be used to get [TZCNT](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions) instead of [_BitScanForward()](https://docs.microsoft.com/en-us/cpp/intrinsics/bitscanforward-bitscanforward64).
 
@@ -101,5 +101,5 @@ Tweak current code for Windows 2000 need more work and test, though used Windows
 
 Other broken changes for Windows 2000:
 * *uxtheme.dll* (not available on Windows 2000) is directly linked instead of dynamic loaded at runtime since commit [c951b0b](https://github.com/zufuliu/notepad2/commit/c951b0b7fffc8c6137955dced69c754880e1517c).
-* [GdiAlphaBlend()](https://docs.microsoft.com/en-us/windows/desktop/api/wingdi/nf-wingdi-gdialphablend) is used other than [AlphaBlend()](https://docs.microsoft.com/en-us/windows/desktop/api/wingdi/nf-wingdi-alphablend), some old compiler (such as originally [MinGW](http://mingw.org/), see https://sourceforge.net/p/scintilla/bugs/1923/) may not has this function in SDK headers.
+* [GdiAlphaBlend()](https://docs.microsoft.com/en-us/windows/desktop/api/wingdi/nf-wingdi-gdialphablend) is used other than [AlphaBlend()](https://docs.microsoft.com/en-us/windows/desktop/api/wingdi/nf-wingdi-alphablend), some old compiler (such as originally [MinGW](https://osdn.net/projects/mingw/), see https://sourceforge.net/p/scintilla/bugs/1923/) may not has this function in SDK headers.
 

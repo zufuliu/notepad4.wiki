@@ -6,7 +6,7 @@ For metapath, click context menu "Options...", then click "Locations" (the last 
 
 ![System Integration](screenshots/SystemIntegration.png)
 
-Following system integration are based on the article [Notepad2 ― Replacing Windows Notepad](http://www.flos-freeware.ch/doc/notepad2-Replacement.html) by Florian. See [Command Line Switches](https://github.com/zufuliu/notepad2/wiki/Command-Line-Switches) for how to configure Notepad2 as external tool for other applications.
+Following system integration are based on the article [Notepad2 ― Replacing Windows Notepad](https://www.flos-freeware.ch/doc/notepad2-Replacement.html) by Florian. See [Command Line Switches](https://github.com/zufuliu/notepad2/wiki/Command-Line-Switches) for how to configure Notepad2 as external tool for other applications.
 
 ## Add Notepad2 or metapath to Windows Explorer's Context Menu
 For Notepad2, when checked, following registries are added:
