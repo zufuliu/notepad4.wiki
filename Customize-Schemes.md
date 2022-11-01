@@ -80,7 +80,7 @@ Following table shows global styles, individual styles are defined by it's lexer
 | Margin and Line Number | Styles (font styles, foreground and background colors) for line number margin. |
 | Matching Brace | Indicator styles for paired braces, brackets or angles. |
 | Matching Brace Error | Indicator styles for unpaired braces, brackets or angles. |
-| Control Character | Set font styles for control character (drawn with inverted text and background color, e.g. white on black or black on white based on theme.). |
+| Control Character | Set font styles for control character (drawn with inverted text and background color, e.g. white on black or black on white based on theme.). `fore` can be used to change *background* color. |
 | Indentation Guide | Set foreground and background colors for indentation guide dash line. |
 | Selected Text | `back` and `alpha` set background color and transparency for main selection; `fore` and `outline` set background color and transparency for additional selection in multiple selections. `eolfilled` is supported on this style. `size` (in percentage to average character width, default is 100, i.e. one character width) set the extra fill width for line EOL is selected state when `eolfilled` is disabled. |
 | Whitespace | Set size (in pixel), foreground and background colors for space (drawn as dot) and tab (drawn as right arrow). The foreground color is also used to draw line warp symbol. |
