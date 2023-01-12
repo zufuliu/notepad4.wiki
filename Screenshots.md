@@ -2,7 +2,8 @@ Most screenshots are made by Notepad2 [v4.19.01r1786](https://github.com/zufuliu
 * The "Toggle Folds" toolbar button is changed to a drop-down button, with menu items from *View* -> *Toggle Folds*.
 * Zoom level is displayed at right bottom corner (clickable, see [issue #69](https://github.com/zufuliu/notepad2/issues/69)).
 * Folding marker is changed to filled, folder line is changed to use light blue color (configurable).
-* Since [v4.20.04](https://github.com/zufuliu/notepad2/releases), matching brace and matching brace error are changed to indicators; color for highlighting current code block is customizable. 
+* Since [v4.23.01](https://github.com/zufuliu/notepad2/releases), new toolbar image is used.
+* Since [v4.20.04](https://github.com/zufuliu/notepad2/releases), matching brace and matching brace error are changed to indicators; color for highlighting current code block is customizable.
 * Since [v4.19.04](https://github.com/zufuliu/notepad2/releases), horizontal folding line is default hidden, instead boxed ellipsis is shown at right of folded text. Since [v4.20.04](https://github.com/zufuliu/notepad2/releases) horizontal folding line is no longer shown, and boxed ellipsis is always shown, see [issue #174](https://github.com/zufuliu/notepad2/issues/174).
 * Since [v4.19.06](https://github.com/zufuliu/notepad2/releases), long line marker is default hidden.
 
@@ -31,9 +32,9 @@ Most screenshots are made by Notepad2 [v4.19.01r1786](https://github.com/zufuliu
 21. [TCL](#tcl)
 
 ## C/C++
-C++ screenshot by v4.20.04 with dark theme.
-![C++ v4.20.04](screenshots/v4.20.04.png)
-Note: Color font is only supported on Windows 8.1 and above in Direct2D mode. Bookmark symbol is only visible when "View -> Bookmark Margin" is checked, otherwise line background color is used. 
+C++ screenshot by v4.23.01 HD version with dark theme.
+![C++ v4.23.01](screenshots/v4.23.01HD.png)
+Note: Color font is only supported on Windows 8.1 and above in Direct2D mode. Bookmark symbol is only visible when "View -> Bookmark Margin" is checked, otherwise line background color is used.
 
 C++ screenshots by v4.19.01.
 ![C++](screenshots/CPP1.png)
