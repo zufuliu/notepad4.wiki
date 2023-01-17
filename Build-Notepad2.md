@@ -16,9 +16,10 @@ For Visual Studio 2017, 2019 or 2022, `VS_PATH` environment variable may need ma
 | build_arm64.bat | build ARM64 release |
 | build_avx2.bat | build x64 release with AVX2 instructions |
 | build.bat | build.bat [Action] [Platform] [Configuration] |
-| | Action: Help, Build (the default), Clean, Rebuild |
-| | Platform: all (the default), x86, Win32, x64, AVX2, ARM64, ARM |
-| | Configuration: all (Release and Debug), Release (the default), Debug, LLVMDebug, LLVMRelease |
+| - | - |
+| Action | Help, Build (the default), Clean, Rebuild |
+| Platform | all (the default), x86, Win32, x64, AVX2, ARM64, ARM, NoARM (all except 32-bit ARM) |
+| Configuration | all (Release and Debug), Release (the default), Debug, LLVMDebug, LLVMRelease |
 
 ## Visual Studio and LLVM clang-cl
 Install LLVM (7.0.0 and later) from https://github.com/llvm/llvm-project/releases, https://releases.llvm.org/ or https://llvm.org/builds/ and install *LLVM for Visual Studio* from https://github.com/zufuliu/llvm-utils. Then select `LLVMDebug`, `LLVMRelease`, `AVX2LLVMDebug` or `AVX2LLVMRelease` build configuration to build. The build output directory is `build/bin/LLVM$(Configuration)/$(Platform)`.
