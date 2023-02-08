@@ -18,7 +18,7 @@ For Visual Studio 2017, 2019 or 2022, `VS_PATH` environment variable may need ma
 | build.bat | build.bat [Action] [Platform] [Configuration] |
 | - | - |
 | Action | Help, Build (the default), Clean, Rebuild |
-| Platform | all (the default), x86, Win32, x64, AVX2, ARM64, ARM, NoARM (all except 32-bit ARM) |
+| Platform | all (the default), x86, Win32, x64, AVX2, ARM64, ARM, <br>NoARM (all except 32-bit ARM), <br>No32bit (x64, AVX2 and ARM64) |
 | Configuration | all (Release and Debug), Release (the default), Debug, LLVMDebug, LLVMRelease |
 
 ## Visual Studio and LLVM clang-cl
