@@ -22,7 +22,7 @@ For Visual Studio 2017, 2019 or 2022, `VS_PATH` environment variable may need ma
 | Configuration | all (Release and Debug), Release (the default), Debug, LLVMDebug, LLVMRelease |
 
 ## Visual Studio and LLVM clang-cl
-Install LLVM (7.0.0 and later) from https://github.com/llvm/llvm-project/releases, https://releases.llvm.org/ or https://llvm.org/builds/ and install *LLVM for Visual Studio* from https://github.com/zufuliu/llvm-utils. Then select `LLVMDebug`, `LLVMRelease`, `AVX2LLVMDebug` or `AVX2LLVMRelease` build configuration to build. The build output directory is `build/bin/LLVM$(Configuration)/$(Platform)`.
+Install LLVM (7.0.0 and later) from https://github.com/llvm/llvm-project/releases or https://releases.llvm.org/ and install *LLVM for Visual Studio* from https://github.com/zufuliu/llvm-utils. Then select `LLVMDebug`, `LLVMRelease`, `AVX2LLVMDebug` or `AVX2LLVMRelease` build configuration to build. The build output directory is `build/bin/LLVM$(Configuration)/$(Platform)`.
 
 If you already installed "LLVM Compiler Toolchain" from [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=LLVMExtensions.llvm-toolchain), you can change "Platform Toolset" to `LLVM` to use this extension.
 
@@ -64,7 +64,7 @@ Following table are options (all are optional) for Makefile (in `build\mingw\` f
 | WIN7 | Set x64 or Win32 build to target Windows 7 instead of Windows XP |
 
 ## CodeLite
-Download and install CodeLite from https://www.codelite.org/. Add GCC (and/or Clang) to build settings (`Menu -> Settings -> Build Settings`).
+Download and install [CodeLite](https://github.com/eranif/codelite) from https://codelite.org/. Add GCC (and/or Clang) to build settings (`Menu -> Settings -> Build Settings`).
 
 Open `build/CodeLite/Notepad2.workspace`, in Workspace panel, select appreciate project and configuration to build. The build output directory is `build/bin/$(Configuration)_$(Platform)` or `build/CodeLite/build_$(Configuration)_$(Platform)/bin`, depends on CodeLite version. You can change project settings by right-click project folder in Workspace panel, then click "Settings...". More document for CodeLite can be fount at https://wiki.codelite.org/.
 
