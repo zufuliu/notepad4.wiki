@@ -6,6 +6,7 @@ Contents:
 * [Customize Schemes](https://github.com/zufuliu/notepad2/wiki/Customize-Schemes)
 * [Windows System Integration](https://github.com/zufuliu/notepad2/wiki/System-Integration)
 * [Auto Completion in Notepad2](https://github.com/zufuliu/notepad2/wiki/Auto-Completion-in-Notepad2)
+* [CallTip](https://github.com/zufuliu/notepad2/wiki/CallTip)
 * [Command Line Switches](https://github.com/zufuliu/notepad2/wiki/Command-Line-Switches)
 * [Screenshots](https://github.com/zufuliu/notepad2/wiki/Screenshots)
 * [Original Notepad2 and metapath website](https://www.flos-freeware.ch/)
@@ -14,4 +15,3 @@ Contents:
 * [Notepad2 FAQs](https://www.flos-freeware.ch/doc/notepad2-FAQs.html) by Florian, may outdated.
 * [Notepad2 Development Releases FAQs](https://www.flos-freeware.ch/development-releases/notepad2-FAQs.html) by Florian, may outdated.
 * [Notepad2 Encoding Tutorial](https://www.flos-freeware.ch/doc/notepad2-Encoding.html) by Florian, may outdated.
-
