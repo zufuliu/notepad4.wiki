@@ -25,7 +25,12 @@ Click menu "Schemes" ->  "Customize Schemes..." or "Customize Schemes" toolbar b
 
 ![Customize Schemes](screenshots/CustomizeSchemes.png)
 
-Drag & drop is supported on scheme tree, you can copy style settings to other styles by drag & drop.
+Drag & drop is supported on scheme tree, you can copy style settings to other styles by drag & drop. to use custom theme files, you can change following settings in [Notepad2.ini](https://github.com/zufuliu/notepad2/blob/main/doc/Notepad2.ini):
+```ini
+[Notepad2]
+;Notepad2.ini=%LOCALAPPDATA%\Notepad2\Notepad2.ini
+;DarkTheme.ini=%LOCALAPPDATA%\Notepad2\Notepad2 DarkTheme.ini
+```
 
 ## Scheme Style Format
 The "Style format" text on Customize Schemes dialog is copyable.
@@ -99,5 +104,5 @@ Following table shows global styles, individual styles are defined by it's lexer
 ## How to Add New Scheme
 TBD.
 
-See changes on adding GN build configuration file (issue [#164](https://github.com/zufuliu/notepad2/issues/164), [c8a291b](https://github.com/zufuliu/notepad2/commit/c8a291b577c053e6d35b9448698f2acd9ed4efe1)).
+See changes on adding Nim script (issue [#371](https://github.com/zufuliu/notepad2/issues/371), [995eb3](https://github.com/zufuliu/notepad2/commit/995eb35b6c6cba02197eeb6ae16cf17be87149d7)).
 
