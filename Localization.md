@@ -13,20 +13,20 @@
   * When building with MSYS2's Clang with LTO, resource files MUST be compiled (by `windres.exe`) with `--output-format=res` flag.
 * *[Optional]* Localize Version Information Resource: Notepad2.ver and metapath.ver
   * Localize hard-coded string in version.h
-  * Change `0x409` in `VALUE "Translation", 0x409, 1200` to target language id found on https://docs.microsoft.com/en-us/windows/win32/menurc/versioninfo-resource;
-  * Change `0409` in `BLOCK "040904b0"` to target language id without `0x` prefix.
+  * Change `0x409` in `VALUE "Translation", 0x409, 1200` to target language ID found on https://docs.microsoft.com/en-us/windows/win32/menurc/versioninfo-resource;
+  * Change `0409` in `BLOCK "040904b0"` to target language ID without `0x` prefix.
 * *[Optional]* you can enable `NP2_ENABLE_CUSTOMIZE_TOOLBAR_LABELS` (in config.h), but I think it's not useful for localized program.
-* After translated all strings, build and test each program, ensure translated strings not been truncated. You may need to re-translate those long string or adjust UI control's width.
-* Fix bugs you found. It's better to make a issue when you find a bug.
+* After translated all strings, build and test each program, ensure translated strings not been truncated. You may need to re-translate those long strings or adjust UI control's width.
+* Fix bugs you found. It's better to make an issue when you find a bug.
 
 ## Localize Lexer and Style Names
-* *[Optional]* enable `NP2_ENABLE_LOCALIZE_LEXER_NAME` and/or `NP2_ENABLE_LOCALIZE_STYLE_NAME` (in config.h), add string table for lexers and styles with corresponding resource id like `NP2LEX_CPP` (in EditLexer.h) or `NP2STYLE_Keyword` (in EditStyle.h). EditLexer.h contains all lexer name, EditStyleX.h contains all style name.
+* *[Optional]* enable `NP2_ENABLE_LOCALIZE_LEXER_NAME` and/or `NP2_ENABLE_LOCALIZE_STYLE_NAME` (in config.h), add string table for lexers and styles with corresponding resource ID like `NP2LEX_CPP` (in EditLexer.h) or `NP2STYLE_Keyword` (in EditStyle.h). EditLexer.h contains all lexer name, EditStyleX.h contains all style name.
 ```cpp
 // Microsoft Visual C++ generated resource script.
 //
 #include "resource.h"
-#include "EditLexer.h"              // resource id for lexers
-#include "EditLexers/EditStyle.h"   // resource id for styles
+#include "EditLexer.h"              // resource ID for lexers
+#include "EditLexers/EditStyle.h"   // resource ID for styles
 
 STRINGTABLE
 BEGIN
@@ -59,10 +59,10 @@ String like `%d` or `%s` are [format specifiers](https://docs.microsoft.com/en-u
 * Change some keyboard bindings according to the keyboard layout used in target locale.
 * Enable some locale-dependent settings by default. e.g.:
   * Localization for Korean may change default caret style to line width 2 instead of line width 1.
-  * Localization for Arabic and Hebrew need add code to automatically enable bidirectional or RTL layout.
+  * Localization for Arabic and Hebrew need to add code to automatically enable bidirectional or RTL layout.
 
 ## Available Localization
-After you localized Notepad2 and/or metapath, you can make a new issue to add link for you localization to here and in readme.md.
+After you localized Notepad2 and/or metapath, you can make a new issue to add link for your localization to here and in readme.md.
 
 * French (France) at https://github.com/VoilierBleu/notepad2
 * Italiano at https://github.com/Matteo-Nigro/notepad2

@@ -1,4 +1,4 @@
-⚠WARNING: modify system integration requires Administrator privileges. after run Notepad2.exe or metapath.exe as Administrator:
+⚠WARNING: modify system integration requires Administrator privileges. After run Notepad2.exe or metapath.exe as Administrator:
 
 For Notepad2, click menu "Settings" ->  "Advanced Settings" -> "System Integration...".
 
@@ -31,7 +31,7 @@ where `Edit with Notepad2` or `Open in metapath` is the "Context menu text" fiel
 
 💡Note 1: Official Notepad2 and Notepad2-mod adds registries to `HKEY_CLASSES_ROOT\*\shell\Notepad2.exe`, which has `.exe` suffix. If you installed them before, you may end up with two "Edit with Notepad2" context menus.
 
-💡Note 2: On Windows XP, app may fails to remove this integration when this option is unchecked, in this case, please run regedit.exe manually, then delete `HKEY_CLASSES_ROOT\*\shell\Notepad2` or `HKEY_CLASSES_ROOT\Folder\shell\metapath`.
+💡Note 2: On Windows XP, app may fail to remove this integration when this option is unchecked, in this case, please run regedit.exe manually, then delete `HKEY_CLASSES_ROOT\*\shell\Notepad2` or `HKEY_CLASSES_ROOT\Folder\shell\metapath`.
 
 ## Enable Taskbar Jump List
 For Notepad2, when checked, following registries are added:
@@ -58,7 +58,7 @@ where `AppUserModelID` is the `ShellAppUserModelID` preference (in `Settings2` s
 
 💡Note 2: Taskbar Jump List for metapath currently not work, but this option can be used to change app name for metapath's taskbar icon.
 
-💡Note 3: On Windows XP, app may fails to remove this integration when this option is unchecked, in this case, please run regedit.exe manually, then delete `HKEY_CLASSES_ROOT\Applications\Notepad2.exe` or `HKEY_CLASSES_ROOT\Applications\metapath.exe`.
+💡Note 3: On Windows XP, app may fail to remove this integration when this option is unchecked, in this case, please run regedit.exe manually, then delete `HKEY_CLASSES_ROOT\Applications\Notepad2.exe` or `HKEY_CLASSES_ROOT\Applications\metapath.exe`.
 
 ## Replace Windows Notepad via registry
 For Notepad2 only, when checked, following registries are added:

@@ -25,7 +25,7 @@ Click menu "Schemes" ->  "Customize Schemes..." or "Customize Schemes" toolbar b
 
 ![Customize Schemes](screenshots/CustomizeSchemes.png)
 
-Drag & drop is supported on scheme tree, you can copy style settings to other styles by drag & drop. to use custom theme files, you can change following settings in [Notepad2.ini](https://github.com/zufuliu/notepad2/blob/main/doc/Notepad2.ini):
+Drag & drop is supported on scheme tree, you can copy style settings to other styles by drag & drop. To use custom theme files, you can change following settings in [Notepad2.ini](https://github.com/zufuliu/notepad2/blob/main/doc/Notepad2.ini):
 ```ini
 [Notepad2]
 ;Notepad2.ini=%LOCALAPPDATA%\Notepad2\Notepad2.ini
@@ -45,7 +45,7 @@ Style format:
 | --- | -- |
 | font<sup>[1]</sup> | case insensitive font/typeface name, such as `Source Code Pro Semibold` or `DejaVu Serif Condensed`. `$(Code)` and `$(Text)` can be used to refer global default font set in `Default Code Style` and `Default Text Style`. |
 | size<sup>[1]</sup> | font size in point, such as 11.5 (on some systems, fractional font size need be typed manually). When prefixed by plus or minus sign, the value is a relative value to font size set in scheme's Default style. See below for other usages in global styles. |
-| weight<sup>[1]</sup> | font weight. see `lfWeight` at https://docs.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-logfonta for typical values (some of them don't apply to CJK fonts). |
+| weight<sup>[1]</sup> | font weight, see `lfWeight` at https://docs.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-logfonta for typical values (some of them don't apply to CJK fonts). |
 | bold<sup>[1]</sup> | bold font weight, equals to `weight:700`. |
 | italic<sup>[1]</sup> | italic font style. |
 | underline<sup>[1]</sup> | underline font style. |
@@ -62,13 +62,13 @@ Style format:
 * [1] values for these basic font properties are set automatically after choosing a font.
 * [2] color value is in hexadecimal format `#RRGGBB`, and is set automatically after pick a color.
 * [3] transparency value is between 0 (completely transparent) and 255 (opaque); 256 is for no transparency.
-* [4] property name is case sensitive, must in lower case. property value (font name, locale name, text case, etc.) is case insensitive.
+* [4] property name is case sensitive, must in lower case; property value (font name, locale name, text case, etc.) is case insensitive.
 
 ### Style Groups
 1. Font Styles: `font`, `size`, `weight`, `bold`, `italic`, `underline`, `strike`, `overline`, `charset` and `locale`.
 Font quality is set via `Settings -> Advanced Settings -> Font Quality`, default is ClearType.
 2. Indicator Styles: `fore`, `alpha` and `outline`.
-Indicator is draw over or under text, `fore` and `alpha` set the foreground color and transparency; `outline` set the transparency for outline (border).
+Indicator is drawn over or under text, `fore` and `alpha` set the foreground color and transparency; `outline` set the transparency for outline (border).
 
 ## Global Styles
 Styles are applied in inherited order:
@@ -76,7 +76,7 @@ Styles are applied in inherited order:
 2. The Default style for current scheme,
 3. Other individual styles in current scheme.
 
-Following table shows global styles, individual styles are defined by it's lexer.
+Following table shows global styles, individual styles are defined by corresponding lexer.
 
 | Style| Description |
 | --- | -- |
@@ -90,7 +90,7 @@ Following table shows global styles, individual styles are defined by it's lexer
 | Selected Text | `back` and `alpha` set background color and transparency for main selection; `fore` and `outline` set background color and transparency for additional selection in multiple selections. `eolfilled` is supported on this style. `size` (in percentage to average character width, default is 100, i.e. one character width) set the extra fill width for line EOL is selected state when `eolfilled` is disabled. |
 | Whitespace | Set size (in pixel), foreground and background colors for space (drawn as dot) and tab (drawn as right arrow). The foreground color is also used to draw line warp symbol. |
 | Current Line | `back` and `alpha` set current line background color and transparency when `View -> Highlight Line -> Background Color` is checked; `size`, `fore` and `outline` set outline frame size, color and transparency when `View -> Highlight Line -> Outline Frame` is checked. |
-| Caret | `fore` set foreground color for main caret. `back` set foreground color for additional caret in multiple selections. Caret styles are set via `View -> Caret Style`. Caret blink time can be configured by `CaretBlinkPeriod` property (in milliseconds) in `Settings` section in *Notepad2.ini*; when the value is negative, system default blink time will be used; when it's zero, caret will not blinking; when the value is positive, caret will blinking with this value as period. 💡Tips: you can set caret width in system settings, see Microsoft document at https://support.microsoft.com/en-us/help/27928/windows-10-make-windows-easier-to-see |
+| Caret | `fore` set foreground color for main caret. `back` set foreground color for additional caret in multiple selections. Caret styles are set via `View -> Caret Style`. Caret blink time can be configured by `CaretBlinkPeriod` property (in milliseconds) in `Settings` section in *Notepad2.ini*; when the value is negative, system default blink time will be used; when it's zero, caret will not blink; when the value is positive, caret will blink with this value as period. 💡Tips: you can set caret width in system settings, see Microsoft document at https://support.microsoft.com/en-us/help/27928/windows-10-make-windows-easier-to-see |
 | Long Line Marker | `fore` set foreground when `Show edge line` is enabled on long line settings dialog. `back` set background color when `Change background color` is enabled. |
 | Extra Line Spacing | size in pixel, set extra ascent to `size - size/2`, extra descent to `size/2`. |
 | Code Folding | `fore` set line color for current block highlighting on fold margin, default is red. `back` set background color for fold margin, default is background color for text window. |
