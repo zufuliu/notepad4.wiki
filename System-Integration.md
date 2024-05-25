@@ -1,14 +1,14 @@
-⚠WARNING: modify system integration requires Administrator privileges. After run Notepad2.exe or metapath.exe as Administrator:
+⚠WARNING: modify system integration requires Administrator privileges. After run Notepad2.exe or matepath.exe as Administrator:
 
 For Notepad2, click menu "Settings" ->  "Advanced Settings" -> "System Integration...".
 
-For metapath, click context menu "Options...", then click "Locations" (the last tab).
+For matepath, click context menu "Options...", then click "Locations" (the last tab).
 
 ![System Integration](screenshots/SystemIntegration.png)
 
 Following system integration are based on the article [Notepad2 ― Replacing Windows Notepad](https://www.flos-freeware.ch/doc/notepad2-Replacement.html) by Florian. See [Command Line Switches](https://github.com/zufuliu/notepad4/wiki/Command-Line-Switches) for how to configure Notepad2 as external tool for other applications.
 
-## Add Notepad2 or metapath to Windows Explorer's Context Menu
+## Add Notepad2 or matepath to Windows Explorer's Context Menu
 For Notepad2, when checked, following registries are added:
 ```text
 HKEY_CLASSES_ROOT\*\shell\Notepad2
@@ -18,20 +18,20 @@ HKEY_CLASSES_ROOT\*\shell\Notepad2
         (Default)           REG_SZ      "Notepad2.exe" "%1"
 ```
 
-for metapath, when checked, following registries are added:
+for matepath, when checked, following registries are added:
 ```text
-HKEY_CLASSES_ROOT\Folder\shell\metapath
-    (Default)               REG_SZ      Open in metapath
-    icon                    REG_SZ      metapath.exe
+HKEY_CLASSES_ROOT\Folder\shell\matepath
+    (Default)               REG_SZ      Open in matepath
+    icon                    REG_SZ      matepath.exe
     command
-        (Default)           REG_SZ      "metapath.exe" "%1"
+        (Default)           REG_SZ      "matepath.exe" "%1"
 ```
 
-where `Edit with Notepad2` or `Open in metapath` is the "Context menu text" field on System Integration dialog; Notepad2.exe or metapath.exe is the full path to Notepad2.exe or metapath.exe.
+where `Edit with Notepad2` or `Open in matepath` is the "Context menu text" field on System Integration dialog; Notepad2.exe or matepath.exe is the full path to Notepad2.exe or matepath.exe.
 
 💡Note 1: Official Notepad2 and Notepad2-mod adds registries to `HKEY_CLASSES_ROOT\*\shell\Notepad2.exe`, which has `.exe` suffix. If you installed them before, you may end up with two "Edit with Notepad2" context menus.
 
-💡Note 2: On Windows XP, app may fail to remove this integration when this option is unchecked, in this case, please run regedit.exe manually, then delete `HKEY_CLASSES_ROOT\*\shell\Notepad2` or `HKEY_CLASSES_ROOT\Folder\shell\metapath`.
+💡Note 2: On Windows XP, app may fail to remove this integration when this option is unchecked, in this case, please run regedit.exe manually, then delete `HKEY_CLASSES_ROOT\*\shell\Notepad2` or `HKEY_CLASSES_ROOT\Folder\shell\matepath`.
 
 ## Enable Taskbar Jump List
 For Notepad2, when checked, following registries are added:
@@ -43,22 +43,22 @@ HKEY_CLASSES_ROOT\Applications\Notepad2.exe
         (Default)           REG_SZ      "Notepad2.exe" "%1"
 ```
 
-for metapath, when checked, following registries are added:
+for matepath, when checked, following registries are added:
 ```text
-HKEY_CLASSES_ROOT\Applications\metapath.exe
-    AppUserModelID          REG_SZ      metapath File Browser
-    FriendlyAppName         REG_SZ      metapath File Browser
+HKEY_CLASSES_ROOT\Applications\matepath.exe
+    AppUserModelID          REG_SZ      matepath File Browser
+    FriendlyAppName         REG_SZ      matepath File Browser
     shell\open\command
-        (Default)           REG_SZ      "metapath.exe" "%1"
+        (Default)           REG_SZ      "matepath.exe" "%1"
 ```
 
 where `AppUserModelID` is the `ShellAppUserModelID` preference (in `Settings2` section), see https://docs.microsoft.com/en-us/windows/win32/shell/appids for the usage. `FriendlyAppName` is the "Application name" field on System Integration dialog.
 
 💡Note 1: For Notepad2, enable Jump List will enable using system MRU (the `ShellUseSystemMRU` preference in `Settings2` section, default enabled).
 
-💡Note 2: Taskbar Jump List for metapath currently not work, but this option can be used to change app name for metapath's taskbar icon.
+💡Note 2: Taskbar Jump List for matepath currently not work, but this option can be used to change app name for matepath's taskbar icon.
 
-💡Note 3: On Windows XP, app may fail to remove this integration when this option is unchecked, in this case, please run regedit.exe manually, then delete `HKEY_CLASSES_ROOT\Applications\Notepad2.exe` or `HKEY_CLASSES_ROOT\Applications\metapath.exe`.
+💡Note 3: On Windows XP, app may fail to remove this integration when this option is unchecked, in this case, please run regedit.exe manually, then delete `HKEY_CLASSES_ROOT\Applications\Notepad2.exe` or `HKEY_CLASSES_ROOT\Applications\matepath.exe`.
 
 ## Replace Windows Notepad via registry
 For Notepad2 only, when checked, following registries are added:

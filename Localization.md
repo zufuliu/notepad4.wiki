@@ -1,6 +1,6 @@
 ## Localization Steps
 * Please open a new issue when you want to localize for a new language, I will add required files for you, or you can add these files directly by using https://github.com/zufuliu/notepad4/tree/main/locale/Locale.py with command `python Locale.py new <locale-name>` where `<locale-name>` is locale name for the language, such as `fr` (French), fr-CA (Canadian French), etc.
-* If you have knowledge about Windows [Resource Files](https://docs.microsoft.com/en-us/windows/win32/menurc/about-resource-files), clone this repository locally (or download Notepad2.rc and metapath.rc directly from https://github.com/zufuliu/notepad4/tree/main/locale folder). After translated strings in the two resource file, open a pull request or attach translated files to the issue.
+* If you have knowledge about Windows [Resource Files](https://docs.microsoft.com/en-us/windows/win32/menurc/about-resource-files), clone this repository locally (or download Notepad2.rc and matepath.rc directly from https://github.com/zufuliu/notepad4/tree/main/locale folder). After translated strings in the two resource file, open a pull request or attach translated files to the issue.
 * Else, you can use https://github.com/zufuliu/notepad4/tree/main/locale/Locale.py to extract resource strings (with command `python Locale.py string`), then translate extracted string files (please don't translate escape sequence and format specifiers).
 
 ## Localization Steps for Self Build
@@ -11,7 +11,7 @@
 * DON'T change the code page (`#pragma code_page(65001)`) to [target code page](https://docs.microsoft.com/en-us/windows/win32/menurc/pragma-directives) like `#pragma code_page(1252)`. The file MUST be saved in UTF-8 (without BOM). Some notes:
   * Visual C++'s [rc.exe](https://docs.microsoft.com/en-us/windows/win32/menurc/resource-compiler) supports ANSI, UTF-8 (without BOM), UTF-16LE (with BOM), while GCC's [windres.exe](https://sourceware.org/binutils/docs/binutils/windres.html) supports ANSI, UTF-8 (with or without BOM). For portable reason, it's not suggested to save file in ANSI encoding.
   * When building with MSYS2's Clang with LTO, resource files MUST be compiled (by `windres.exe`) with `--output-format=res` flag.
-* *[Optional]* Localize Version Information Resource: Notepad2.ver and metapath.ver
+* *[Optional]* Localize Version Information Resource: Notepad2.ver and matepath.ver
   * Localize hard-coded string in version.h
   * Change `0x409` in `VALUE "Translation", 0x409, 1200` to target language ID found on https://docs.microsoft.com/en-us/windows/win32/menurc/versioninfo-resource;
   * Change `0409` in `BLOCK "040904b0"` to target language ID without `0x` prefix.
@@ -62,7 +62,7 @@ String like `%d` or `%s` are [format specifiers](https://docs.microsoft.com/en-u
   * Localization for Arabic and Hebrew need to add code to automatically enable bidirectional or RTL layout.
 
 ## Available Localization
-After you localized Notepad2 and/or metapath, you can make a new issue to add link for your localization to here and in readme.md.
+After you localized Notepad2 and/or matepath, you can make a new issue to add link for your localization to here and in readme.md.
 
 * French (France) at https://github.com/zufuliu/notepad4/tree/main/locale/fr
 * Italiano at https://github.com/zufuliu/notepad4/tree/main/locale/it

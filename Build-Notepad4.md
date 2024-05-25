@@ -88,12 +88,12 @@ MSVC need to enable `/arch:AVX2` (in project *Property Pages*, C/C++ -> Code Gen
 ### Visual Studio Solution
 Open project *Property Pages* for *Release* configuration for *Win32* platform, click "C/C++", then "Code Generation", Change "Enable Enhanced Instruction Set" to "Not Set" or "Streaming SIMD Extensions (/arch:SSE)".
 
-Or you can open *Notepad2.vcxproj* and *metapath.vcxproj* using some text editor, remove the line `<EnableEnhancedInstructionSet>StreamingSIMDExtensions2</EnableEnhancedInstructionSet>` directly from the project file.
+Or you can open *Notepad2.vcxproj* and *matepath.vcxproj* using some text editor, remove the line `<EnableEnhancedInstructionSet>StreamingSIMDExtensions2</EnableEnhancedInstructionSet>` directly from the project file.
 
 ### CodeLite Workspace
-Open the *Project Settings* dialog for Notepad2 and metapath, Select "Release_Win32", click "Compiler", In "C++ Compiler Options" and "C Compiler Options" fields, remove `-msse2;-mfpmath=sse;`.
+Open the *Project Settings* dialog for Notepad2 and matepath, Select "Release_Win32", click "Compiler", In "C++ Compiler Options" and "C Compiler Options" fields, remove `-msse2;-mfpmath=sse;`.
 
-Or you can open *Notepad2.project* and *metapath.project* using some text editor, remove `-msse2;-mfpmath=sse;` directly from the project file.
+Or you can open *Notepad2.project* and *matepath.project* using some text editor, remove `-msse2;-mfpmath=sse;` directly from the project file.
 
 ## Windows 2000
 Code before [Cleanup LoadLibrary() and GetModuleHandle() for Windows 2000](https://github.com/zufuliu/notepad4/commit/69fe4435b0bc42910e63fa15d83e6fec4e6cb060) support build for Window 2000 (may require some tweaks). Legacy code for Windows 2000 is completely removed by commit [626becd](https://github.com/zufuliu/notepad4/commit/626becdbc1362709fa3e539954ef1a630f485289).
