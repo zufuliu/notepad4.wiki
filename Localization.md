@@ -4,7 +4,7 @@
 * Else, you can use https://github.com/zufuliu/notepad4/tree/main/locale/Locale.py to extract resource strings (with command `python Locale.py string`), then translate extracted string files (please don't translate escape sequence and format specifiers).
 
 ## Localization Steps for Self Build
-* Read how to [Build Notepad2 and metapath](https://github.com/zufuliu/notepad4/wiki/Build-Notepad2).
+* Read how to [Build Notepad4 and matepath](https://github.com/zufuliu/notepad4/wiki/Build-Notepad4).
 * Read the document for [Resource Files](https://docs.microsoft.com/en-us/windows/win32/menurc/about-resource-files).
 * 🙏 *[Recommend]* Set `NP2_ENABLE_APP_LOCALIZATION_DLL` (in config.h) to 1 to enable using external localized resource DLLs.
 * Change language `LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US` to [target language](https://docs.microsoft.com/en-us/windows/win32/menurc/language-statement).

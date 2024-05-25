@@ -1,4 +1,4 @@
-# Build Notepad2 and metapath
+# Build Notepad4 and matepath
 
 ## Visual Studio 2017, 2019 and 2022
 Open `build/VS2017/Notepad2.sln`, select appreciate project, configuration and platform to build. The build output directory is `build/bin/${Configuration}/${Platform}`.

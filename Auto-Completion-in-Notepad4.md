@@ -1,4 +1,4 @@
-# Auto Completion in Notepad2
+# Auto Completion in Notepad4
 
 ## Settings
 Open menu "Settings" -> "Auto Completion Settings".
