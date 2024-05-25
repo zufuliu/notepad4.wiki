@@ -49,7 +49,7 @@ pacman -S mingw-w64-i686-clang mingw-w64-i686-lld
 
 You can also use other ready for use standalone GCC/Clang packages, such as https://github.com/mstorsjo/llvm-mingw, https://github.com/brechtsanders/winlibs_mingw, https://sourceforge.net/projects/mingw-w64/files/, https://jmeubank.github.io/tdm-gcc/, etc.
 
-[llvm-mingw](https://github.com/mstorsjo/llvm-mingw) is required to build for ARM64 and ARM. Old mingw-w64 GCC (before v6.0.0, released on 2018-09-17) will cause SIGSEGV when you try to enable bidirectional (see [issue #16](https://github.com/zufuliu/notepad2/issues/16)).
+[llvm-mingw](https://github.com/mstorsjo/llvm-mingw) is required to build for ARM64 and ARM. Old mingw-w64 GCC (before v6.0.0, released on 2018-09-17) will cause SIGSEGV when you try to enable bidirectional (see [issue #16](https://github.com/zufuliu/notepad4/issues/16)).
 
 Following table are options (all are optional) for Makefile (in `build\mingw\` folder). The build output directory is `build\bin\Debug_<ARCH>`, `build\bin\Release_<ARCH>` (or `build\bin\ClangDebug_<ARCH>`, `build\bin\ClangRelease_<ARCH>` when Clang is used).
 
@@ -96,11 +96,11 @@ Open the *Project Settings* dialog for Notepad2 and metapath, Select "Release_Wi
 Or you can open *Notepad2.project* and *metapath.project* using some text editor, remove `-msse2;-mfpmath=sse;` directly from the project file.
 
 ## Windows 2000
-Code before [Cleanup LoadLibrary() and GetModuleHandle() for Windows 2000](https://github.com/zufuliu/notepad2/commit/69fe4435b0bc42910e63fa15d83e6fec4e6cb060) support build for Window 2000 (may require some tweaks). Legacy code for Windows 2000 is completely removed by commit [626becd](https://github.com/zufuliu/notepad2/commit/626becdbc1362709fa3e539954ef1a630f485289).
+Code before [Cleanup LoadLibrary() and GetModuleHandle() for Windows 2000](https://github.com/zufuliu/notepad4/commit/69fe4435b0bc42910e63fa15d83e6fec4e6cb060) support build for Window 2000 (may require some tweaks). Legacy code for Windows 2000 is completely removed by commit [626becd](https://github.com/zufuliu/notepad4/commit/626becdbc1362709fa3e539954ef1a630f485289).
 
 Tweak current code for Windows 2000 need more work and test, though used Windows XP and above only function is very small.
 
 Other broken changes for Windows 2000:
-* *uxtheme.dll* (not available on Windows 2000) is directly linked instead of dynamic loaded at runtime since commit [c951b0b](https://github.com/zufuliu/notepad2/commit/c951b0b7fffc8c6137955dced69c754880e1517c).
+* *uxtheme.dll* (not available on Windows 2000) is directly linked instead of dynamic loaded at runtime since commit [c951b0b](https://github.com/zufuliu/notepad4/commit/c951b0b7fffc8c6137955dced69c754880e1517c).
 * [GdiAlphaBlend()](https://docs.microsoft.com/en-us/windows/desktop/api/wingdi/nf-wingdi-gdialphablend) is used other than [AlphaBlend()](https://docs.microsoft.com/en-us/windows/desktop/api/wingdi/nf-wingdi-alphablend), some old compiler (such as originally [MinGW](https://osdn.net/projects/mingw/), see https://sourceforge.net/p/scintilla/bugs/1923/) may not have this function in SDK headers.
 
