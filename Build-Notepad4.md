@@ -1,7 +1,7 @@
 # Build Notepad4 and matepath
 
 ## Visual Studio 2017, 2019 and 2022
-Open `build/VS2017/Notepad2.sln`, select appreciate project, configuration and platform to build. The build output directory is `build/bin/${Configuration}/${Platform}`.
+Open `build/VS2017/Notepad4.sln`, select appreciate project, configuration and platform to build. The build output directory is `build/bin/${Configuration}/${Platform}`.
 
 Please install "Windows XP support for C++" or change *Platform Toolset* in *Project Property Pages* to other none XP one if you want to build Win32 program.
 
@@ -29,7 +29,7 @@ If you already installed "LLVM Compiler Toolchain" from [Visual Studio Marketpla
 If you already installed "C++ Clang-cl for v14* build tools (x64/x86)" (Visual Studio 2019 v142 or 2022 v143), you can change "Platform Toolset" to `LLVM (clang-cl)` to use it. See the document at https://docs.microsoft.com/en-us/cpp/build/clang-support-msbuild.
 
 ## Visual Studio and Intel C++ Compiler
-Right-click "Solution 'Notepad2'" in Solution Explorer or click Visual Studio's Project menu, then click Intel Compiler -> Use Intel C++.
+Right-click "Solution 'Notepad4'" in Solution Explorer or click Visual Studio's Project menu, then click Intel Compiler -> Use Intel C++.
 
 ## GCC and Clang
 Suggest using latest mingw-w64 GCC (7.1.0 or later) `x86_64-posix-seh` for x64 build and `i686-posix-dwarf` for Win32 build. They can be installed inside MSYS2 using [pacman](https://github.com/msys2/msys2/wiki/Using-packages):
@@ -66,7 +66,7 @@ Following table are options (all are optional) for Makefile (in `build\mingw\` f
 ## CodeLite
 Download and install [CodeLite](https://github.com/eranif/codelite) from https://codelite.org/. Add GCC (and/or Clang) to build settings (`Menu -> Settings -> Build Settings`).
 
-Open `build/CodeLite/Notepad2.workspace`, in Workspace panel, select appreciate project and configuration to build. The build output directory is `build/bin/$(Configuration)_$(Platform)` or `build/CodeLite/build_$(Configuration)_$(Platform)/bin`, depends on CodeLite version. You can change project settings by right-click project folder in Workspace panel, then click "Settings...". More document for CodeLite can be found at https://wiki.codelite.org/.
+Open `build/CodeLite/Notepad4.workspace`, in Workspace panel, select appreciate project and configuration to build. The build output directory is `build/bin/$(Configuration)_$(Platform)` or `build/CodeLite/build_$(Configuration)_$(Platform)/bin`, depends on CodeLite version. You can change project settings by right-click project folder in Workspace panel, then click "Settings...". More document for CodeLite can be found at https://wiki.codelite.org/.
 
 Note: C and C++ language standard is not specified in `C Compiler Options` and `C++ Compiler Options`, if you GCC's default C standard is not gnu99 or later, default C++ standard is not gnu++17 or later, please add language standard (such as `-std=gnu11` for C and `-std=gnu++17` for C++) to compiler options in `Project Settings`.
 
@@ -74,7 +74,7 @@ Note: C and C++ language standard is not specified in `C Compiler Options` and `
 Currently compiler supporting for C99 and C++17 (which implied C11) is required.
 
 ## SSE2 and AVX2
-Some functions (encoding validating, line endings detection, etc.) in Notepad2 are optimized for [SSE2](https://en.wikipedia.org/wiki/SSE2) and [AVX2](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions), they can be enabled by editing `scintilla\include\VectorISA.h`, and set `NP2_USE_SSE2` or `NP2_USE_AVX2` to 1.
+Some functions (encoding validating, line endings detection, etc.) in Notepad4 are optimized for [SSE2](https://en.wikipedia.org/wiki/SSE2) and [AVX2](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions), they can be enabled by editing `scintilla\include\VectorISA.h`, and set `NP2_USE_SSE2` or `NP2_USE_AVX2` to 1.
 
 The AVX2 build works for Windows 7 SP1 (or Windows Server 2008 R2 SP1) and above (64-bit only), requires target CPU additional support for [POPCNT](https://en.wikipedia.org/wiki/Bit_Manipulation_Instruction_Sets) (included in [SSE4.2](https://en.wikipedia.org/wiki/SSE4)), e.g. CPU sold since 2013, such as Intel Core i3, i5, i7, i9 or AMD Excavator, Zen, and more.
 
@@ -83,17 +83,17 @@ Clang and GCC need using `-mavx2 -mpopcnt` (see https://gcc.gnu.org/onlinedocs/g
 MSVC need to enable `/arch:AVX2` (in project *Property Pages*, C/C++ -> Code Generation -> Enable Enhanced Instruction Set) when build for AVX2.
 
 ## Old CPU without SSE2
-[SSE2](https://en.wikipedia.org/wiki/SSE2) is introduced since Pentium 4 in 2000, [SSE](https://en.wikipedia.org/wiki/SSE) is introduced since Pentium III in 1999. If you need to use Notepad2 and matapath on system with old CPUs that do not support them, you need to build Notepad2 and matapath manually by set `NP2_USE_SSE2` to 0 and change project files before build.
+[SSE2](https://en.wikipedia.org/wiki/SSE2) is introduced since Pentium 4 in 2000, [SSE](https://en.wikipedia.org/wiki/SSE) is introduced since Pentium III in 1999. If you need to use Notepad4 and matapath on system with old CPUs that do not support them, you need to build Notepad4 and matapath manually by set `NP2_USE_SSE2` to 0 and change project files before build.
 
 ### Visual Studio Solution
 Open project *Property Pages* for *Release* configuration for *Win32* platform, click "C/C++", then "Code Generation", Change "Enable Enhanced Instruction Set" to "Not Set" or "Streaming SIMD Extensions (/arch:SSE)".
 
-Or you can open *Notepad2.vcxproj* and *matepath.vcxproj* using some text editor, remove the line `<EnableEnhancedInstructionSet>StreamingSIMDExtensions2</EnableEnhancedInstructionSet>` directly from the project file.
+Or you can open *Notepad4.vcxproj* and *matepath.vcxproj* using some text editor, remove the line `<EnableEnhancedInstructionSet>StreamingSIMDExtensions2</EnableEnhancedInstructionSet>` directly from the project file.
 
 ### CodeLite Workspace
-Open the *Project Settings* dialog for Notepad2 and matepath, Select "Release_Win32", click "Compiler", In "C++ Compiler Options" and "C Compiler Options" fields, remove `-msse2;-mfpmath=sse;`.
+Open the *Project Settings* dialog for Notepad4 and matepath, Select "Release_Win32", click "Compiler", In "C++ Compiler Options" and "C Compiler Options" fields, remove `-msse2;-mfpmath=sse;`.
 
-Or you can open *Notepad2.project* and *matepath.project* using some text editor, remove `-msse2;-mfpmath=sse;` directly from the project file.
+Or you can open *Notepad4.project* and *matepath.project* using some text editor, remove `-msse2;-mfpmath=sse;` directly from the project file.
 
 ## Windows 2000
 Code before [Cleanup LoadLibrary() and GetModuleHandle() for Windows 2000](https://github.com/zufuliu/notepad4/commit/69fe4435b0bc42910e63fa15d83e6fec4e6cb060) support build for Window 2000 (may require some tweaks). Legacy code for Windows 2000 is completely removed by commit [626becd](https://github.com/zufuliu/notepad4/commit/626becdbc1362709fa3e539954ef1a630f485289).
