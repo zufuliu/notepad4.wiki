@@ -68,10 +68,10 @@ Download and install [CodeLite](https://github.com/eranif/codelite) from https:/
 
 Open `build/CodeLite/Notepad4.workspace`, in Workspace panel, select appreciate project and configuration to build. The build output directory is `build/bin/$(Configuration)_$(Platform)` or `build/CodeLite/build_$(Configuration)_$(Platform)/bin`, depends on CodeLite version. You can change project settings by right-click project folder in Workspace panel, then click "Settings...". More document for CodeLite can be found at https://wiki.codelite.org/.
 
-Note: C and C++ language standard is not specified in `C Compiler Options` and `C++ Compiler Options`, if you GCC's default C standard is not gnu99 or later, default C++ standard is not gnu++17 or later, please add language standard (such as `-std=gnu11` for C and `-std=gnu++17` for C++) to compiler options in `Project Settings`.
+Note: C++ language standard is not specified in `C++ Compiler Options`, if you GCC's default C++ standard is not gnu++17 or later, please add language standard (such as `-std=gnu++17` for C++) to compiler options in `Project Settings`.
 
 ## Other Systems
-Currently compiler supporting for C99 and C++17 (which implied C11) is required.
+Currently compiler supporting for C++17 is required.
 
 ## SSE2 and AVX2
 Some functions (encoding validating, line endings detection, etc.) in Notepad4 are optimized for [SSE2](https://en.wikipedia.org/wiki/SSE2) and [AVX2](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions), they can be enabled by editing `scintilla\include\VectorISA.h`, and set `NP2_USE_SSE2` or `NP2_USE_AVX2` to 1.

@@ -70,4 +70,4 @@ After you localized Notepad4 and/or matepath, you can make a new issue to add li
 * 中文 (简体) at https://github.com/zufuliu/notepad4/tree/main/locale/zh-Hans
 * 中文 (繁體) at https://github.com/zufuliu/notepad4/tree/main/locale/zh-Hant
 * 한국어 at https://github.com/zufuliu/notepad4/tree/main/locale/ko
-* 한국어 at https://teus.me/category/IT/Notepad2
+* 한국어 at https://teus.me/Notepad4
