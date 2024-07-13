@@ -22,7 +22,7 @@ Open menu "Settings" -> "Auto Completion Settings".
 4. Angle brackets, auto insert `>` after typing <kbd>&lt;</kbd>, mostly when `<` and `>` are used in generics / template in C++, C#, Java, etc.
 5. Double quotes, auto insert `"` after typing <kbd>"</kbd> when `"` and `"` are used to quote string, bytes, etc.
 6. Single quotes, auto insert `'` after typing <kbd>'</kbd> when `'` and `'` are used to quote string, bytes, etc. *This need some improvements, see TODO below.*
-7. Backticks, auto insert <code>&grave;</code> after typing <kbd>&grave;</kbd>.
+7. Backticks, auto insert <code>&grave;</code> after typing <kbd>&grave;</kbd> when appropriate.
 8. Enclose current selection by typing corresponding punctuation, see following table.
 
 | key | result | key | result | key | result |
@@ -47,14 +47,13 @@ Modern IME in native mode (Chinese, Japanese, Korean, etc.) may let user select 
 Check "Settings" -> "Auto Completion Ignore Case" or "Auto completion is case insensitive.".
 
 ### Context-Based Auto Completion
-1. Only list preprocessor directives after the starting character, that is <kbd>#</kbd> in most languages.
-2. Only list Objective C/C++ keywords, Java/Kotlin annotations, Julia macros, Python decorators, Cobra directives after <kbd>@</kbd>.
-3. Only list HTML and XML tags after <kbd>&lt;</kbd> or <kbd>&lt;/</kbd>.
-4. Only list LaTex and Texinfo commands after <kbd>\\</kbd>.
-5. Only list Java, Kotlin and PHP document comment tags after <kbd>@</kbd>.
-6. Only list Doxygen document tags after <kbd>@</kbd> or <kbd>\\</kbd>.
-7. Only list C# document comment tags after <kbd>&lt;</kbd>.
-8. Only list variables in Makefile, Perl, PHP, Ruby, TCL, etc. after <kbd>$</kbd>.
+Only list relevant words after:
+* <kbd>#</kbd>: `#preprocessor`, `#directive`, `#macro`, etc.
+* <kbd>\$</kbd> or <kbd>\$^</kbd>: `$variable`, `$task`, `$^variable`, etc.
+* <kbd>@</kbd>: `@annotation`, `@attribute`, `@directive`, `@decorator`, `@command`, `@tag`, `@macro`, `@metadata`, `@variable`, etc.
+* <kbd>&lt;</kbd> or <kbd>&lt;/</kbd>: `<tag>` and `</tag>`.
+* <kbd>\\</kbd>, <kbd>\\^</kbd>, <kbd>\\:</kbd>: `\tag`, `\command`, `\^command`, `\:emoji`, etc.
+* Other punctuation when word after them has special meaning in current language.
 
 ### LaTeX Input Method
 Convert LaTeX-like abbreviations into Unicode characters on pressing <kbd>Tab</kbd>, e.g., `\sum` to ∑, `\:smile:` to 😄.
