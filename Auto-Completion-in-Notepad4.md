@@ -44,7 +44,7 @@ If word `foo` is followed by left parenthesis and `foo` is not a type, and not i
 Modern IME in native mode (Chinese, Japanese, Korean, etc.) may let user select English words, when this option is enabled, the selected English word will NOT trigger auto-completion.
 
 ### Case Insensitive Auto Completion
-Check "Settings" -> "Auto Completion Ignore Case" or "Auto completion is case insensitive.".
+Check "Settings" -> "Auto Completion Ignore Case".
 
 ### Context-Based Auto Completion
 Only list relevant words after:
