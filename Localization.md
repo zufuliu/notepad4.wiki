@@ -64,6 +64,7 @@ String like `%d` or `%s` are [format specifiers](https://docs.microsoft.com/en-u
 ## Available Localization
 After you localized Notepad4 and/or matepath, you can make a new issue to add link for your localization to here and in readme.md.
 
+* Deutsch at https://github.com/zufuliu/notepad4/tree/main/locale/de
 * French at https://github.com/zufuliu/notepad4/tree/main/locale/fr
 * Italiano at https://github.com/zufuliu/notepad4/tree/main/locale/it
 * 日本語 at (https://github.com/zufuliu/notepad4/tree/main/locale/ja
