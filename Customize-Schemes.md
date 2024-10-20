@@ -99,6 +99,7 @@ Following table shows global styles, individual styles are defined by correspond
 | Mark Occurrences | Indicator styles. |
 | IME Indicator | Set foreground color for inline IME indicators.  |
 | Bookmark | `fore` set bookmark symbol color on bookmark margin; `back` and `alpha` set background color and transparency for bookmarked lines when bookmark margin is hidden. |
+| Change History Marker | `fore` color for saved changes, `back` color for unsaved changes. |
 | CallTip | Styles for CallTip. CallTip (function, variables, etc.) is not yet implemented, currently used for notifications like the notification when a binary file is accidentally opened. |
 
 ## How to Add New Scheme

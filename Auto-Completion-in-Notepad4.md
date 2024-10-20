@@ -56,7 +56,7 @@ Only list relevant words after:
 * Other punctuation when word after them has special meaning in current language.
 
 ### LaTeX Input Method
-Convert LaTeX-like abbreviations into Unicode characters on pressing <kbd>Tab</kbd>, e.g., `\sum` to ∑, `\:smile:` to 😄.
+Convert LaTeX-like abbreviations into Unicode characters on pressing <kbd>Tab</kbd>, e.g., `\sum` to ∑, and `\:smile:` to 😄 when Notepad4 is built with `NP2_ENABLE_LATEX_LIKE_EMOJI_INPUT` set to 1.
 
 See https://docs.julialang.org/en/v1/manual/unicode-input/ and https://github.com/iamcal/emoji-data for all supported LaTeX and emoji sequences.
 
