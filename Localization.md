@@ -1,6 +1,6 @@
 ## Localization Steps
 * Please open a new issue when you want to localize for a new language, I will add required files for you, or you can add these files directly by using https://github.com/zufuliu/notepad4/tree/main/locale/Locale.py with command `python Locale.py new <locale-name>` where `<locale-name>` is locale name for the language, such as `fr` (French), `pt-BR` (Portuguese - Brazil), etc.
-* If you have knowledge about Windows [Resource Files](https://docs.microsoft.com/en-us/windows/win32/menurc/about-resource-files), clone this repository locally (or download Notepad4.rc and matepath.rc directly from https://github.com/zufuliu/notepad4/tree/main/locale folder). After translated strings in the two resource file, open a pull request or attach translated files to the issue.
+* If you have knowledge about Windows [Resource Files](https://docs.microsoft.com/en-us/windows/win32/menurc/about-resource-files), clone this repository locally (or download Notepad4.rc and matepath.rc directly from https://github.com/zufuliu/notepad4/tree/main/locale folder). After translated strings in resource files, open a pull request or attach translated files to the issue.
 * Else, you can use https://github.com/zufuliu/notepad4/tree/main/locale/Locale.py to extract resource strings (with command `python Locale.py string`), then translate extracted string files (please don't translate escape sequence and format specifiers).
 
 ## Localization Steps for Self Build
@@ -36,7 +36,6 @@ BEGIN
     // others
     NP2LEX_2NDTEXTFILE          "2nd Text File"
     NP2LEX_ANSI                 "ANSI Art"
-    NP2LEX_2NDGLOBAL            "2nd Global Styles"
     NP2LEX_GLOBAL               "Global Styles"
 
     // string table for styles, see EditLexers/EditStyleX.h
@@ -68,7 +67,7 @@ After you localized Notepad4 and/or matepath, you can make a new issue to add li
 * French at https://github.com/zufuliu/notepad4/tree/main/locale/fr
 * Italiano at https://github.com/zufuliu/notepad4/tree/main/locale/it
 * Русский at https://github.com/zufuliu/notepad4/tree/main/locale/ru
-* 日本語 at (https://github.com/zufuliu/notepad4/tree/main/locale/ja
+* 日本語 at https://github.com/zufuliu/notepad4/tree/main/locale/ja
 * 中文 (简体) at https://github.com/zufuliu/notepad4/tree/main/locale/zh-Hans
 * 中文 (繁體) at https://github.com/zufuliu/notepad4/tree/main/locale/zh-Hant
 * 한국어 at https://github.com/zufuliu/notepad4/tree/main/locale/ko

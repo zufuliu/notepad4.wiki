@@ -1,6 +1,6 @@
 ⚠WARNING: modify system integration requires Administrator privileges. After run Notepad4.exe or matepath.exe as Administrator:
 
-For Notepad4, click menu "Settings" ->  "Advanced Settings" -> "System Integration...".
+For Notepad4, click menu "Settings" -> "Advanced Settings" -> "System Integration...".
 
 For matepath, click context menu "Options...", then click "Locations" (the last tab).
 
@@ -29,9 +29,7 @@ HKEY_CLASSES_ROOT\Folder\shell\matepath
 
 where `Edit with Notepad4` or `Open in matepath` is the "Context menu text" field on System Integration dialog; Notepad4.exe or matepath.exe is the full path to Notepad4.exe or matepath.exe.
 
-💡Note 1: Notepad2 and Notepad2-mod adds registries to `HKEY_CLASSES_ROOT\*\shell\Notepad2.exe`, which has `.exe` suffix. If you installed them before, you may end up with two "Edit with Notepad2" context menus.
-
-💡Note 2: On Windows XP, app may fail to remove this integration when this option is unchecked, in this case, please run regedit.exe manually, then delete `HKEY_CLASSES_ROOT\*\shell\Notepad4` or `HKEY_CLASSES_ROOT\Folder\shell\matepath`.
+💡Note: On Windows XP, app may fail to remove this integration when this option is unchecked, in this case, please run regedit.exe manually, then delete `HKEY_CLASSES_ROOT\*\shell\Notepad4` or `HKEY_CLASSES_ROOT\Folder\shell\matepath`.
 
 ## Enable Taskbar Jump List
 For Notepad4, when checked, following registries are added:

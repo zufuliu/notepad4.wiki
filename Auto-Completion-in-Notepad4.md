@@ -12,7 +12,7 @@ Open menu "Settings" -> "Auto Completion Settings".
 ## Auto Insert Text
 
 1. Auto close none void tag's end tag after typing start tag's `>`. e.g. after type <kbd>&gt;</kbd> in body tag (`<body>`), the end tag `</body>` will be added after `>`. In some languages, this only has effects in comment and string.
-2. Auto insert space after typing <kbd>,</kbd> when appropriate. *This need some improvements, see TODO below.*
+2. Auto insert space after typing <kbd>,</kbd> when appropriate. *This needs improvements, see TODO below.*
 
 ### Auto Complete Braces and Quotes
 
@@ -21,7 +21,7 @@ Open menu "Settings" -> "Auto Completion Settings".
 3. Square brackets, auto insert `]` after typing <kbd>[</kbd> when appropriate.
 4. Angle brackets, auto insert `>` after typing <kbd>&lt;</kbd>, mostly when `<` and `>` are used in generics / template in C++, C#, Java, etc.
 5. Double quotes, auto insert `"` after typing <kbd>"</kbd> when `"` and `"` are used to quote string, bytes, etc.
-6. Single quotes, auto insert `'` after typing <kbd>'</kbd> when `'` and `'` are used to quote string, bytes, etc. *This need some improvements, see TODO below.*
+6. Single quotes, auto insert `'` after typing <kbd>'</kbd> when `'` and `'` are used to quote string, bytes, etc. *This needs improvements, see TODO below.*
 7. Backticks, auto insert <code>&grave;</code> after typing <kbd>&grave;</kbd> when appropriate.
 8. Enclose current selection by typing corresponding punctuation, see following table.
 
@@ -32,7 +32,7 @@ Open menu "Settings" -> "Auto Completion Settings".
 | <kbd>Ctrl + 3</kbd> | `'''selection'''` | <kbd>Ctrl + 6</kbd> | `"""selection"""` | <kbd>Ctrl + 9</kbd> | <code>\`\`\`selection\`\`\`</code> |
 
 ## Auto Complete Words and Functions
-Auto show word list that match current input, not every word bundled with current scheme (keywords, types, functions, etc.) is shown, assembler instructions and registers in C/C++ and D are ignored.
+Auto show word list that matches current input, not every word bundled with current scheme (keywords, types, functions, etc.) is shown, assembler instructions and registers in C/C++ and D are ignored.
 
 When "Minimum length for number" is zero, numbers are ignored.
 

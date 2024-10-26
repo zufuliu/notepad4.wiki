@@ -3,7 +3,7 @@
 ## Visual Studio 2017, 2019 and 2022
 Open `build/VS2017/Notepad4.sln`, select appreciate project, configuration and platform to build. The build output directory is `build/bin/${Configuration}/${Platform}`.
 
-Please install "Windows XP support for C++" or change *Platform Toolset* in *Project Property Pages* to other none XP one if you want to build Win32 program.
+Please install "Windows XP support for C++" or change *Platform Toolset* in *Project Property Pages* to other non-XP one if you want to build Win32 program.
 
 ## Visual C++ Command Line Build (MSBuild)
 For Visual Studio 2017, 2019 or 2022, `VS_PATH` environment variable may need manually set to the installation path (e.g.: `C:\Program Files (x86)\Microsoft Visual Studio\2017\Community`).
@@ -83,7 +83,7 @@ Clang and GCC need using `-mavx2 -mpopcnt` (see https://gcc.gnu.org/onlinedocs/g
 MSVC need to enable `/arch:AVX2` (in project *Property Pages*, C/C++ -> Code Generation -> Enable Enhanced Instruction Set) when build for AVX2.
 
 ## Old CPU without SSE2
-[SSE2](https://en.wikipedia.org/wiki/SSE2) is introduced since Pentium 4 in 2000, [SSE](https://en.wikipedia.org/wiki/SSE) is introduced since Pentium III in 1999. If you need to use Notepad4 and matapath on system with old CPUs that do not support them, you need to build Notepad4 and matapath manually by set `NP2_USE_SSE2` to 0 and change project files before build.
+[SSE2](https://en.wikipedia.org/wiki/SSE2) is introduced since Pentium 4 in 2000, [SSE](https://en.wikipedia.org/wiki/SSE) is introduced since Pentium III in 1999. If you need to use Notepad4 and matepath on system with old CPUs that do not support them, you need to build Notepad4 and matepath manually by set `NP2_USE_SSE2` to 0 and change project files before build.
 
 ### Visual Studio Solution
 Open project *Property Pages* for *Release* configuration for *Win32* platform, click "C/C++", then "Code Generation", Change "Enable Enhanced Instruction Set" to "Not Set" or "Streaming SIMD Extensions (/arch:SSE)".

@@ -1,10 +1,10 @@
 ## Select Scheme
-Click menu "Schemes" ->  "Select Scheme..." or "Select Scheme" toolbar button.
+Click menu "Schemes" -> "Select Scheme..." or "Select Scheme" toolbar button.
 
 ![Select Scheme](screenshots/SelectScheme.png)
 
 ## Favorite Schemes
-Click menu "Schemes" ->  "Favorite Schemes...".
+Click menu "Schemes" -> "Favorite Schemes...".
 
 ![Favorite Schemes](screenshots/FavoriteSchemes.png)
 
@@ -21,7 +21,7 @@ Drag & drop is supported on scheme tree, you can drag schemes into Favorite Sche
 ![Drag & Drop for Favorite Schemes](screenshots/FavoriteSchemes_DragDrop.gif)
 
 ## Customize Schemes
-Click menu "Schemes" ->  "Customize Schemes..." or "Customize Schemes" toolbar button.
+Click menu "Schemes" -> "Customize Schemes..." or "Customize Schemes" toolbar button.
 
 ![Customize Schemes](screenshots/CustomizeSchemes.png)
 
@@ -60,7 +60,7 @@ Style format:
 | eolfilled | color background to right edge (near scroll bar) of editor window. Only a few styles support this property. |
 
 * [1] values for these basic font properties are set automatically after choosing a font.
-* [2] color value is in hexadecimal format `#RRGGBB`, and is set automatically after pick a color.
+* [2] color value is in hexadecimal format `#RRGGBB` and is set automatically after pick a color.
 * [3] transparency value is between 0 (completely transparent) and 255 (opaque); 256 is for no transparency.
 * [4] property name is case sensitive, must in lower case; property value (font name, locale name, text case, etc.) is case insensitive.
 
@@ -97,7 +97,7 @@ Following table shows global styles, individual styles are defined by correspond
 | Folding Marker | `fore` set line color, `back` set fill color for plus/minus box. |
 | Fold Ellipsis | Styles for ellipsis draw after folded text. |
 | Mark Occurrences | Indicator styles. |
-| IME Indicator | Set foreground color for inline IME indicators.  |
+| IME Indicator | Set foreground color for inline IME indicators. |
 | Bookmark | `fore` set bookmark symbol color on bookmark margin; `back` and `alpha` set background color and transparency for bookmarked lines when bookmark margin is hidden. |
 | Change History Marker | `fore` color for saved changes, `back` color for unsaved changes. |
 | CallTip | Styles for CallTip. CallTip (function, variables, etc.) is not yet implemented, currently used for notifications like the notification when a binary file is accidentally opened. |
