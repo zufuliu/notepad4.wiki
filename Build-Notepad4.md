@@ -1,10 +1,10 @@
 # Build Notepad4 and matepath
 
-## Visual Studio 2019 and 2022
+## Visual Studio 2019, 2022 and 2026
 Open `build/VisualStudio/Notepad4.sln`, select appreciate project, configuration and platform to build. The build output directory is `build/bin/${Configuration}/${Platform}`.
 
 ## Visual C++ Command Line Build (MSBuild)
-For Visual Studio 2019 or 2022, `VS_PATH` environment variable may need manually set to the installation path (e.g.: `C:\Program Files\Microsoft Visual Studio\2022\Community`).
+For Visual Studio 2019, 2022 or 2026, `VS_PATH` environment variable may need manually set to the installation path (e.g.: `C:\Program Files\Microsoft Visual Studio\2022\Community`).
 
 | Batch File | Usage |
 |----------|-------|
@@ -22,7 +22,7 @@ For Visual Studio 2019 or 2022, `VS_PATH` environment variable may need manually
 ## Visual Studio and LLVM clang-cl
 Install LLVM from https://github.com/llvm/llvm-project/releases and install *LLVM for Visual Studio* from https://github.com/zufuliu/llvm-utils. Then select `*LLVM*` configuration to build. The build output directory is `build/bin/LLVM$(Configuration)/$(Platform)`.
 
-If you already installed "C++ Clang-cl for v14* build tools (x64/x86)" (Visual Studio 2019 v142 or 2022 v143), you can change "Platform Toolset" to `LLVM (clang-cl)` to use it. See the document at https://docs.microsoft.com/en-us/cpp/build/clang-support-msbuild.
+If you already installed "C++ Clang-cl for v14* build tools (x64/x86)" (Visual Studio 2019 v142, 2022 v143 or 2026 v145), you can change "Platform Toolset" to `LLVM (clang-cl)` to use it. See the document at https://docs.microsoft.com/en-us/cpp/build/clang-support-msbuild.
 
 ## Visual Studio and Intel C++ Compiler
 Right-click "Solution 'Notepad4'" in Solution Explorer or click Visual Studio's Project menu, then click Intel Compiler -> Use Intel C++.
