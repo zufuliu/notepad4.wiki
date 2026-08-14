@@ -67,6 +67,7 @@ After you localized Notepad4 and/or matepath, you can make a new issue to add li
 * French at https://github.com/zufuliu/notepad4/tree/main/locale/fr
 * Italiano at https://github.com/zufuliu/notepad4/tree/main/locale/it
 * Polish at https://github.com/zufuliu/notepad4/tree/main/locale/pl
+* Português (Brasil) at https://github.com/zufuliu/notepad4/tree/main/locale/pt-BR
 * Русский at https://github.com/zufuliu/notepad4/tree/main/locale/ru
 * 日本語 at https://github.com/zufuliu/notepad4/tree/main/locale/ja
 * 中文 (简体) at https://github.com/zufuliu/notepad4/tree/main/locale/zh-Hans
