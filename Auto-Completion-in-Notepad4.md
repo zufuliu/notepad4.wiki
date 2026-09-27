@@ -11,7 +11,7 @@ Open menu "Settings" -> "Auto Completion Settings".
 
 ## Auto Insert Text
 
-1. Auto close none void tag's end tag after typing start tag's `>`. e.g. after type <kbd>&gt;</kbd> in body tag (`<body>`), the end tag `</body>` will be added after `>`. In some languages, this only has effects in comment and string.
+1. Auto close non-void tag's end tag after typing start tag's `>`. e.g. after type <kbd>&gt;</kbd> in body tag (`<body>`), the end tag `</body>` will be added after `>`. In some languages, this only has effects in comment and string.
 2. Auto insert space after typing <kbd>,</kbd> when appropriate. *This needs improvements, see TODO below.*
 
 ### Auto Complete Braces and Quotes
@@ -36,7 +36,7 @@ Auto show word list that matches current input, not every word bundled with curr
 
 When "Minimum length for number" is zero, numbers are ignored.
 
-When "Scanning words in current document" is checked, words in current document will be scanned to find matching words. The default scanning timeout is 500 ms.
+When "Scanning words in current document" is checked, words in current document will be scanned to find matching words. The default scanning timeout is 500ms.
 
 If word `foo` is followed by left parenthesis and `foo` is not a type, and not inside preprocessor line, then `foo()` will be listed in the auto-completion list instead of `foo`.
 

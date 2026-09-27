@@ -94,7 +94,7 @@ Open project *Property Pages* for *Release* configuration for *Win32* platform, 
 Or you can open *Notepad4.vcxproj* and *matepath.vcxproj* using some text editor, remove the line `<EnableEnhancedInstructionSet>StreamingSIMDExtensions2</EnableEnhancedInstructionSet>` directly from the project file.
 
 ### CodeLite Workspace
-Open the *Project Settings* dialog for Notepad4 and matepath, Select "Release_Win32", click "Compiler", In "C++ Compiler Options" and "C Compiler Options" fields, remove `-msse2;-mfpmath=sse;`.
+Open the *Project Settings* dialog for Notepad4 and matepath, select "Release_Win32", click "Compiler", In "C++ Compiler Options" and "C Compiler Options" fields, remove `-msse2;-mfpmath=sse;`.
 
 Or you can open *Notepad4.project* and *matepath.project* using some text editor, remove `-msse2;-mfpmath=sse;` directly from the project file.
 
@@ -104,7 +104,7 @@ Or you can open *Notepad4.project* and *matepath.project* using some text editor
 ## Windows 2000
 Code before [Cleanup LoadLibrary() and GetModuleHandle() for Windows 2000](https://github.com/zufuliu/notepad4/commit/69fe4435b0bc42910e63fa15d83e6fec4e6cb060) support build for Window 2000 (may require some tweaks). Legacy code for Windows 2000 is completely removed by commit [626becd](https://github.com/zufuliu/notepad4/commit/626becdbc1362709fa3e539954ef1a630f485289).
 
-Tweak current code for Windows 2000 need more work and test, though used Windows XP and above only function is very small.
+Tweak current code for Windows 2000 needs more work and test, though used Windows XP and above only function is very small.
 
 Other broken changes for Windows 2000:
 * *uxtheme.dll* (not available on Windows 2000) is directly linked instead of dynamic loaded at runtime since commit [c951b0b](https://github.com/zufuliu/notepad4/commit/c951b0b7fffc8c6137955dced69c754880e1517c).
