@@ -33,17 +33,17 @@ Suggest using latest mingw-w64 GCC `x86_64-posix-seh` for x64 build and `i686-po
 ```shell
 pacman -Syuu
 # modern ucrt x64, AVX2, AVX512 build
-pacman -S mingw-w64-ucrt-x86_64-gcc mingw-w64-ucrt-x86_64-make mingw-w64-ucrt-x86_64-tools-git
+pacman -S mingw-w64-ucrt-x86_64-gcc mingw-w64-ucrt-x86_64-make
 # modern ucrt x64, AVX2, AVX512 build with Clang
 pacman -S mingw-w64-ucrt-x86_64-clang mingw-w64-ucrt-x86_64-lld mingw-w64-ucrt-x86_64-llvm-tools
 
 # traditional msvcrt x64, AVX2, AVX512 build
-pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-make mingw-w64-x86_64-tools-git
+pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-make
 # traditional msvcrt x64, AVX2, AVX512 build with Clang
 pacman -S mingw-w64-x86_64-clang mingw-w64-x86_64-lld mingw-w64-x86_64-llvm-tools
 
 # traditional msvcrt Win32 build
-pacman -S mingw-w64-i686-gcc mingw-w64-i686-make mingw-w64-i686-tools-git
+pacman -S mingw-w64-i686-gcc mingw-w64-i686-make
 # traditional msvcrt Win32 build with Clang
 pacman -S mingw-w64-i686-clang mingw-w64-i686-lld mingw-w64-i686-llvm-tools
 ```
