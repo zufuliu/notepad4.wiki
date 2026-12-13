@@ -32,6 +32,9 @@ Most screenshots are made by Notepad4 [v4.19.01r1786](https://github.com/zufuliu
 21. [TCL](#tcl)
 
 ## C/C++
+C++ screenshot by v26.12 HD version with dark theme.
+![C++ v26.12](screenshots/v26.12HD.png)
+
 C++ screenshot by v24.07 HD version with dark theme.
 ![C++ v24.07](screenshots/v24.07HD.png)
 Note: Color font is only supported on Windows 8.1 and above in Direct2D mode. Bookmark symbol is only visible when "View -> Bookmark Margin" is checked, otherwise line background color is used.
